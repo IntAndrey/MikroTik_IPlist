@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=telegram.org address=63.182.133.8} on-error {}
+:do {add list=$AddressList comment=telegram.org address=63.182.16.5} on-error {}
+:do {add list=$AddressList comment=telegram.org address=63.182.19.208} on-error {}
+:do {add list=$AddressList comment=telegram.org address=63.182.25.117} on-error {}
+:do {add list=$AddressList comment=telegram.org address=63.182.6.95} on-error {}
+:do {add list=$AddressList comment=telegram.org address=63.183.127.2} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.183.248.225} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.183.53.48} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.183.86.243} on-error {}

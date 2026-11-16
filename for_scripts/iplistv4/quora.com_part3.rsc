@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=quora.com address=34.206.15.171} on-error {}
+:do {add list=$AddressList comment=quora.com address=34.206.157.213} on-error {}
+:do {add list=$AddressList comment=quora.com address=34.206.159.213} on-error {}
+:do {add list=$AddressList comment=quora.com address=34.206.244.135} on-error {}
+:do {add list=$AddressList comment=quora.com address=34.206.30.130} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.206.85.25} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.206.86.106} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.207.26.66} on-error {}
@@ -33,6 +38,7 @@
 :do {add list=$AddressList comment=quora.com address=34.231.228.21} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.231.43.75} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.231.93.218} on-error {}
+:do {add list=$AddressList comment=quora.com address=34.232.127.60} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.232.16.6} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.232.173.198} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.232.238.170} on-error {}
@@ -64,6 +70,7 @@
 :do {add list=$AddressList comment=quora.com address=34.235.251.27} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.235.33.211} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.235.41.91} on-error {}
+:do {add list=$AddressList comment=quora.com address=34.235.42.222} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.235.6.150} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.235.69.146} on-error {}
 :do {add list=$AddressList comment=quora.com address=34.235.81.5} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=quora.com address=52.203.67.231} on-error {}
 :do {add list=$AddressList comment=quora.com address=52.203.72.6} on-error {}
 :do {add list=$AddressList comment=quora.com address=52.204.179.138} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.204.183.72} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.204.219.21} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.204.229.246} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.204.81.123} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.205.151.33} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.205.165.157} on-error {}
-:do {add list=$AddressList comment=quora.com address=52.205.230.123} on-error {}

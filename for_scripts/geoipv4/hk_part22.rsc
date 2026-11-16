@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=hk address=217.8.194.0/24} on-error {}
+:do {add list=$AddressList comment=hk address=217.8.201.0/24} on-error {}
+:do {add list=$AddressList comment=hk address=218.100.16.0/23} on-error {}
+:do {add list=$AddressList comment=hk address=218.102.0.0/15} on-error {}
+:do {add list=$AddressList comment=hk address=218.188.0.0/18} on-error {}
+:do {add list=$AddressList comment=hk address=218.188.112.0/23} on-error {}
+:do {add list=$AddressList comment=hk address=218.188.116.0/22} on-error {}
+:do {add list=$AddressList comment=hk address=218.188.120.0/21} on-error {}
+:do {add list=$AddressList comment=hk address=218.188.128.0/17} on-error {}
 :do {add list=$AddressList comment=hk address=218.188.64.0/19} on-error {}
 :do {add list=$AddressList comment=hk address=218.188.96.0/20} on-error {}
 :do {add list=$AddressList comment=hk address=218.189.0.0/20} on-error {}
@@ -115,6 +124,7 @@
 :do {add list=$AddressList comment=hk address=223.123.128.0/18} on-error {}
 :do {add list=$AddressList comment=hk address=223.123.192.0/22} on-error {}
 :do {add list=$AddressList comment=hk address=223.123.200.0/22} on-error {}
+:do {add list=$AddressList comment=hk address=223.123.204.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=223.130.32.0/19} on-error {}
 :do {add list=$AddressList comment=hk address=223.16.0.0/14} on-error {}
 :do {add list=$AddressList comment=hk address=223.197.0.0/16} on-error {}
@@ -172,6 +182,7 @@
 :do {add list=$AddressList comment=hk address=23.158.104.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=23.160.152.184/29} on-error {}
 :do {add list=$AddressList comment=hk address=23.161.104.141/32} on-error {}
+:do {add list=$AddressList comment=hk address=23.163.244.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=23.175.201.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=23.187.40.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=23.189.248.0/24} on-error {}
@@ -339,14 +350,3 @@
 :do {add list=$AddressList comment=hk address=24.239.135.16/28} on-error {}
 :do {add list=$AddressList comment=hk address=24.239.135.32/27} on-error {}
 :do {add list=$AddressList comment=hk address=24.239.135.64/26} on-error {}
-:do {add list=$AddressList comment=hk address=24.239.135.8/31} on-error {}
-:do {add list=$AddressList comment=hk address=24.239.149.0/24} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.156.0/23} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.158.128/25} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.158.64/26} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.159.0/24} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.192.0/22} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.232.0/24} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.233.12/32} on-error {}
-:do {add list=$AddressList comment=hk address=27.0.92.0/22} on-error {}
-:do {add list=$AddressList comment=hk address=27.100.16.0/21} on-error {}

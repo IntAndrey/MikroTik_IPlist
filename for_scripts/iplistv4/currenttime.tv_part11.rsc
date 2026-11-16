@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=currenttime.tv address=95.100.158.112} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=95.100.158.113} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=95.100.195.11} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.100.195.140} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.100.195.145} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.100.195.165} on-error {}
@@ -101,11 +104,14 @@
 :do {add list=$AddressList comment=currenttime.tv address=95.101.133.66} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.133.8} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.133.82} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=95.101.142.162} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.143.129} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.143.130} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.143.185} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.143.210} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.143.219} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=95.101.170.199} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=95.101.170.204} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.181.11} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.181.26} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.181.27} on-error {}
@@ -216,6 +222,7 @@
 :do {add list=$AddressList comment=currenttime.tv address=95.101.79.34} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=95.101.79.99} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=96.16.248.148} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=96.16.248.160} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=96.16.248.166} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=96.16.248.169} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=96.16.248.173} on-error {}

@@ -1,6 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=lu address=157.167.239.76/32} on-error {}
 :do {add list=$AddressList comment=lu address=157.167.240.168/32} on-error {}
 :do {add list=$AddressList comment=lu address=157.167.240.75/32} on-error {}
 :do {add list=$AddressList comment=lu address=157.167.240.76/32} on-error {}
@@ -260,11 +259,12 @@
 :do {add list=$AddressList comment=lu address=188.42.232.0/21} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.24.0/24} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.240.0/21} on-error {}
-:do {add list=$AddressList comment=lu address=188.42.26.0/23} on-error {}
+:do {add list=$AddressList comment=lu address=188.42.26.0/24} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.28.0/24} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.31.0/24} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.32.0/19} on-error {}
-:do {add list=$AddressList comment=lu address=188.42.84.0/22} on-error {}
+:do {add list=$AddressList comment=lu address=188.42.84.0/23} on-error {}
+:do {add list=$AddressList comment=lu address=188.42.86.0/24} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.88.0/21} on-error {}
 :do {add list=$AddressList comment=lu address=188.42.96.0/22} on-error {}
 :do {add list=$AddressList comment=lu address=188.93.168.0/21} on-error {}

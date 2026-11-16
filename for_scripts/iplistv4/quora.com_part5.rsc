@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=quora.com address=54.236.237.229} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.236.95.213} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.237.104.255} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.237.135.64} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.237.160.12} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.237.190.148} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.237.206.245} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.237.71.232} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.242.119.124} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.242.72.177} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.243.109.55} on-error {}

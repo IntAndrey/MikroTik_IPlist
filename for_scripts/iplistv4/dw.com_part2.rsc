@@ -143,6 +143,8 @@
 :do {add list=$AddressList comment=dw.com address=2.23.167.24} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.23.167.27} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.23.167.67} on-error {}
+:do {add list=$AddressList comment=dw.com address=2.23.173.147} on-error {}
+:do {add list=$AddressList comment=dw.com address=2.23.173.170} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.23.181.41} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.23.189.86} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.23.205.87} on-error {}
@@ -180,9 +182,11 @@
 :do {add list=$AddressList comment=dw.com address=213.155.157.185} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.211} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.218} on-error {}
+:do {add list=$AddressList comment=dw.com address=213.155.157.24} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.33} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.35} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.59} on-error {}
+:do {add list=$AddressList comment=dw.com address=213.155.157.82} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.91} on-error {}
 :do {add list=$AddressList comment=dw.com address=213.155.157.96} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.0.174.243} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=dw.com address=23.219.234.28} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.219.234.52} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.219.78.40} on-error {}
-:do {add list=$AddressList comment=dw.com address=23.219.78.46} on-error {}
-:do {add list=$AddressList comment=dw.com address=23.220.113.94} on-error {}
-:do {add list=$AddressList comment=dw.com address=23.220.189.58} on-error {}
-:do {add list=$AddressList comment=dw.com address=23.220.251.138} on-error {}

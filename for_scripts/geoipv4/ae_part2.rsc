@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ae address=131.229.194.61/32} on-error {}
 :do {add list=$AddressList comment=ae address=131.229.195.28/32} on-error {}
 :do {add list=$AddressList comment=ae address=131.229.195.61/32} on-error {}
 :do {add list=$AddressList comment=ae address=131.229.196.28/32} on-error {}
@@ -133,7 +134,7 @@
 :do {add list=$AddressList comment=ae address=140.225.204.0/24} on-error {}
 :do {add list=$AddressList comment=ae address=140.225.206.0/23} on-error {}
 :do {add list=$AddressList comment=ae address=140.225.208.0/22} on-error {}
-:do {add list=$AddressList comment=ae address=140.225.215.0/24} on-error {}
+:do {add list=$AddressList comment=ae address=140.225.214.0/23} on-error {}
 :do {add list=$AddressList comment=ae address=140.225.216.0/22} on-error {}
 :do {add list=$AddressList comment=ae address=140.248.28.0/30} on-error {}
 :do {add list=$AddressList comment=ae address=140.248.28.4/31} on-error {}
@@ -224,6 +225,8 @@
 :do {add list=$AddressList comment=ae address=146.75.211.0/30} on-error {}
 :do {add list=$AddressList comment=ae address=146.75.211.4/31} on-error {}
 :do {add list=$AddressList comment=ae address=146.75.64.0/22} on-error {}
+:do {add list=$AddressList comment=ae address=146.92.33.0/24} on-error {}
+:do {add list=$AddressList comment=ae address=146.92.34.0/24} on-error {}
 :do {add list=$AddressList comment=ae address=147.161.160.0/23} on-error {}
 :do {add list=$AddressList comment=ae address=147.243.17.0/26} on-error {}
 :do {add list=$AddressList comment=ae address=147.243.83.128/25} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=ae address=151.241.208.0/24} on-error {}
 :do {add list=$AddressList comment=ae address=151.241.220.0/24} on-error {}
 :do {add list=$AddressList comment=ae address=151.241.223.0/24} on-error {}
-:do {add list=$AddressList comment=ae address=151.241.25.0/24} on-error {}
-:do {add list=$AddressList comment=ae address=151.241.45.0/24} on-error {}
-:do {add list=$AddressList comment=ae address=151.241.6.0/24} on-error {}

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=proton.me address=3.166.14.89} on-error {}
+:do {add list=$AddressList comment=proton.me address=3.169.85.23} on-error {}
+:do {add list=$AddressList comment=proton.me address=3.169.85.48} on-error {}
+:do {add list=$AddressList comment=proton.me address=3.169.85.70} on-error {}
 :do {add list=$AddressList comment=proton.me address=3.169.85.71} on-error {}
 :do {add list=$AddressList comment=proton.me address=3.173.161.11} on-error {}
 :do {add list=$AddressList comment=proton.me address=3.173.161.117} on-error {}

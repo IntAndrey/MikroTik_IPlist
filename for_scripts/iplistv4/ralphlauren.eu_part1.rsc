@@ -30,6 +30,7 @@
 :do {add list=$AddressList comment=ralphlauren.eu address=104.83.4.192} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=104.83.4.34} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=104.83.4.9} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=104.84.152.11} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=104.84.152.187} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=104.84.152.192} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=104.84.152.235} on-error {}
@@ -226,6 +227,7 @@
 :do {add list=$AddressList comment=ralphlauren.eu address=2.20.110.43} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=2.20.110.65} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=2.20.110.91} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=2.20.142.128} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=2.20.142.129} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=2.20.142.138} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=2.20.142.16} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=ralphlauren.eu address=23.195.81.146} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.195.81.152} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.195.81.176} on-error {}
-:do {add list=$AddressList comment=ralphlauren.eu address=23.200.24.102} on-error {}
-:do {add list=$AddressList comment=ralphlauren.eu address=23.200.24.138} on-error {}

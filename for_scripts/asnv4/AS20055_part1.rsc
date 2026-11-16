@@ -199,14 +199,7 @@
 :do {add list=$AddressList comment=AS20055 address=50.38.36.176/28} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.38.36.192/26} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.38.37.0/24} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.0/28} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.128/25} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.16/29} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.24/30} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.28/32} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.30/31} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.32/27} on-error {}
-:do {add list=$AddressList comment=AS20055 address=50.38.38.64/26} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.38.38.0/24} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.38.39.0/25} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.38.39.128/27} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.38.39.160/28} on-error {}
@@ -350,3 +343,10 @@
 :do {add list=$AddressList comment=AS20055 address=50.39.151.192/28} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.39.151.208/29} on-error {}
 :do {add list=$AddressList comment=AS20055 address=50.39.151.216/30} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.220/31} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.223/32} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.224/27} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.32/27} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.4/31} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.64/29} on-error {}
+:do {add list=$AddressList comment=AS20055 address=50.39.151.7/32} on-error {}

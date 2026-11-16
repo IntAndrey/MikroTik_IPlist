@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do {add list=$AddressList comment=AS62313 address=149.5.94.0/24} on-error {}
 :do {add list=$AddressList comment=AS62313 address=185.141.200.0/22} on-error {}
+:do {add list=$AddressList comment=AS62313 address=185.143.156.0/22} on-error {}
 :do {add list=$AddressList comment=AS62313 address=185.168.0.0/22} on-error {}
 :do {add list=$AddressList comment=AS62313 address=185.39.244.0/24} on-error {}
 :do {add list=$AddressList comment=AS62313 address=185.39.246.0/23} on-error {}

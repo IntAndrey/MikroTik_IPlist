@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=bbc.com address=18.245.162.37} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.162.67} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.162.94} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.162.96} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.185.230} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.209.122} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.253.123} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.253.13} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.253.71} on-error {}
+:do {add list=$AddressList comment=bbc.com address=18.245.253.94} on-error {}
 :do {add list=$AddressList comment=bbc.com address=18.245.29.169} on-error {}
 :do {add list=$AddressList comment=bbc.com address=18.245.31.100} on-error {}
 :do {add list=$AddressList comment=bbc.com address=18.245.31.123} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=bbc.com address=2.22.32.65} on-error {}
 :do {add list=$AddressList comment=bbc.com address=2.22.36.143} on-error {}
 :do {add list=$AddressList comment=bbc.com address=2.22.36.28} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.4.147} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.4.171} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.40.178} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.40.26} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.41.198} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.44.117} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.56.155} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.56.32} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.76.135} on-error {}
-:do {add list=$AddressList comment=bbc.com address=2.22.76.68} on-error {}

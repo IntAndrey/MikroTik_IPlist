@@ -43,6 +43,7 @@
 :do {add list=$AddressList comment=itch.io address=104.110.191.142} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.110.191.147} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.110.191.157} on-error {}
+:do {add list=$AddressList comment=itch.io address=104.110.191.162} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.110.191.167} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.110.191.168} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.110.240.211} on-error {}
@@ -67,6 +68,7 @@
 :do {add list=$AddressList comment=itch.io address=104.123.68.130} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.123.68.131} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.123.68.136} on-error {}
+:do {add list=$AddressList comment=itch.io address=104.123.68.139} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.123.68.145} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.123.68.146} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.123.68.152} on-error {}
@@ -128,6 +130,7 @@
 :do {add list=$AddressList comment=itch.io address=104.83.5.186} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.83.5.50} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.83.5.65} on-error {}
+:do {add list=$AddressList comment=itch.io address=104.84.152.66} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.84.153.177} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.93.20.18} on-error {}
 :do {add list=$AddressList comment=itch.io address=104.95.111.57} on-error {}
@@ -149,6 +152,7 @@
 :do {add list=$AddressList comment=itch.io address=173.222.108.240} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.132} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.134} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.24.77.135} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.137} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.139} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.14} on-error {}
@@ -186,6 +190,7 @@
 :do {add list=$AddressList comment=itch.io address=184.24.77.28} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.29} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.31} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.24.77.32} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.33} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.37} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.24.77.45} on-error {}
@@ -217,6 +222,7 @@
 :do {add list=$AddressList comment=itch.io address=184.25.50.115} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.120} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.121} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.25.50.130} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.131} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.137} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.144} on-error {}
@@ -229,6 +235,7 @@
 :do {add list=$AddressList comment=itch.io address=184.25.50.168} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.171} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.179} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.25.50.185} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.187} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.201} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.50.203} on-error {}
@@ -257,6 +264,7 @@
 :do {add list=$AddressList comment=itch.io address=184.25.51.32} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.51.35} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.51.42} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.25.51.51} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.51.59} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.51.72} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.25.51.73} on-error {}
@@ -278,8 +286,10 @@
 :do {add list=$AddressList comment=itch.io address=184.29.38.24} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.29.38.42} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.29.38.65} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.51.252.136} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.139} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.140} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.51.252.148} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.150} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.151} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.154} on-error {}
@@ -288,8 +298,10 @@
 :do {add list=$AddressList comment=itch.io address=184.51.252.171} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.188} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.190} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.51.252.192} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.197} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.198} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.51.252.201} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.202} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.204} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.252.208} on-error {}
@@ -306,6 +318,7 @@
 :do {add list=$AddressList comment=itch.io address=184.51.88.35} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.88.4} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.88.40} on-error {}
+:do {add list=$AddressList comment=itch.io address=184.51.88.45} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.88.51} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.88.53} on-error {}
 :do {add list=$AddressList comment=itch.io address=184.51.88.57} on-error {}
@@ -337,16 +350,3 @@
 :do {add list=$AddressList comment=itch.io address=193.108.153.164} on-error {}
 :do {add list=$AddressList comment=itch.io address=193.108.153.175} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.16.10.101} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.104} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.106} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.109} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.111} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.113} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.114} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.118} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.119} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.120} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.124} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.138} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.139} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.10.140} on-error {}

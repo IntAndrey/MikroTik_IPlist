@@ -3,9 +3,13 @@
 :do {add list=$AddressList comment=golosameriki.com address=13.227.246.68} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.246.7} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.246.70} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=13.227.249.107} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.249.113} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=13.227.249.36} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.249.40} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.249.41} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=13.227.249.82} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=13.227.249.83} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.249.97} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.47.119} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=13.227.47.32} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=golosameriki.com address=18.244.102.111} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=18.244.102.65} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=18.244.102.84} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=18.244.146.44} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=18.244.146.65} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=18.244.146.67} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=18.244.146.95} on-error {}

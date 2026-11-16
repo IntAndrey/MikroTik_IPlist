@@ -163,6 +163,7 @@
 :do {add list=$AddressList comment=quora.com address=54.225.0.0/16} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.227.233.150/32} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.227.247.66/32} on-error {}
+:do {add list=$AddressList comment=quora.com address=54.235.120.232/32} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.235.124.159/32} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.235.182.169/32} on-error {}
 :do {add list=$AddressList comment=quora.com address=54.236.0.0/15} on-error {}

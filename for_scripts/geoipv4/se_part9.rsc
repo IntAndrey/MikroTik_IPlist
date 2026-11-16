@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=se address=185.61.108.0/22} on-error {}
+:do {add list=$AddressList comment=se address=185.61.236.0/22} on-error {}
 :do {add list=$AddressList comment=se address=185.62.2.0/24} on-error {}
 :do {add list=$AddressList comment=se address=185.62.206.0/23} on-error {}
 :do {add list=$AddressList comment=se address=185.62.47.0/24} on-error {}
@@ -80,6 +82,8 @@
 :do {add list=$AddressList comment=se address=187.15.112.0/23} on-error {}
 :do {add list=$AddressList comment=se address=187.15.114.0/24} on-error {}
 :do {add list=$AddressList comment=se address=187.40.20.0/24} on-error {}
+:do {add list=$AddressList comment=se address=187.54.10.0/23} on-error {}
+:do {add list=$AddressList comment=se address=187.54.12.0/23} on-error {}
 :do {add list=$AddressList comment=se address=188.0.0.0/32} on-error {}
 :do {add list=$AddressList comment=se address=188.114.224.0/19} on-error {}
 :do {add list=$AddressList comment=se address=188.120.160.0/19} on-error {}
@@ -119,7 +123,6 @@
 :do {add list=$AddressList comment=se address=189.104.182.0/23} on-error {}
 :do {add list=$AddressList comment=se address=189.104.48.0/23} on-error {}
 :do {add list=$AddressList comment=se address=189.104.78.0/23} on-error {}
-:do {add list=$AddressList comment=se address=189.25.103.251/32} on-error {}
 :do {add list=$AddressList comment=se address=189.81.164.0/23} on-error {}
 :do {add list=$AddressList comment=se address=189.81.8.0/23} on-error {}
 :do {add list=$AddressList comment=se address=191.101.146.0/24} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=se address=192.176.128.0/21} on-error {}
 :do {add list=$AddressList comment=se address=192.176.136.0/24} on-error {}
 :do {add list=$AddressList comment=se address=192.176.138.0/23} on-error {}
-:do {add list=$AddressList comment=se address=192.176.140.0/22} on-error {}
-:do {add list=$AddressList comment=se address=192.176.144.0/20} on-error {}
-:do {add list=$AddressList comment=se address=192.176.16.0/21} on-error {}

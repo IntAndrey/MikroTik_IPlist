@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=bbc.com address=2.22.4.147} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.4.171} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.40.178} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.40.26} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.41.198} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.44.117} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.56.155} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.56.32} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.76.135} on-error {}
+:do {add list=$AddressList comment=bbc.com address=2.22.76.68} on-error {}
 :do {add list=$AddressList comment=bbc.com address=2.22.80.150} on-error {}
 :do {add list=$AddressList comment=bbc.com address=2.22.84.149} on-error {}
 :do {add list=$AddressList comment=bbc.com address=2.22.85.100} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=bbc.com address=23.50.135.91} on-error {}
 :do {add list=$AddressList comment=bbc.com address=23.51.211.128} on-error {}
 :do {add list=$AddressList comment=bbc.com address=23.51.48.151} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.51.48.30} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.51.97.240} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.120.34} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.179.122} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.180.149} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.184.150} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.184.30} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.29.19} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.52.84.31} on-error {}
-:do {add list=$AddressList comment=bbc.com address=23.53.112.149} on-error {}

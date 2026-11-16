@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=tidal.com address=13.33.235.44} on-error {}
+:do {add list=$AddressList comment=tidal.com address=13.33.235.48} on-error {}
+:do {add list=$AddressList comment=tidal.com address=13.33.235.51} on-error {}
+:do {add list=$AddressList comment=tidal.com address=13.33.235.59} on-error {}
 :do {add list=$AddressList comment=tidal.com address=13.33.235.65} on-error {}
 :do {add list=$AddressList comment=tidal.com address=13.33.235.72} on-error {}
 :do {add list=$AddressList comment=tidal.com address=13.33.235.9} on-error {}
@@ -173,6 +177,7 @@
 :do {add list=$AddressList comment=tidal.com address=172.29.208.15} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.208.150} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.208.157} on-error {}
+:do {add list=$AddressList comment=tidal.com address=172.29.208.163} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.208.164} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.208.169} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.208.176} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=tidal.com address=172.29.217.177} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.217.180} on-error {}
 :do {add list=$AddressList comment=tidal.com address=172.29.217.184} on-error {}
-:do {add list=$AddressList comment=tidal.com address=172.29.217.197} on-error {}
-:do {add list=$AddressList comment=tidal.com address=172.29.217.212} on-error {}
-:do {add list=$AddressList comment=tidal.com address=172.29.217.214} on-error {}
-:do {add list=$AddressList comment=tidal.com address=172.29.217.237} on-error {}
-:do {add list=$AddressList comment=tidal.com address=172.29.217.239} on-error {}

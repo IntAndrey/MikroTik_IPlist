@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=google address=136.50.74.128/27} on-error {}
 :do {add list=$AddressList comment=google address=136.50.74.160/29} on-error {}
 :do {add list=$AddressList comment=google address=136.50.74.168/32} on-error {}
 :do {add list=$AddressList comment=google address=136.50.74.170/31} on-error {}
@@ -193,7 +194,7 @@
 :do {add list=$AddressList comment=google address=136.52.123.232/29} on-error {}
 :do {add list=$AddressList comment=google address=136.52.123.240/28} on-error {}
 :do {add list=$AddressList comment=google address=136.52.124.0/22} on-error {}
-:do {add list=$AddressList comment=google address=136.52.128.0/19} on-error {}
+:do {add list=$AddressList comment=google address=136.52.128.0/17} on-error {}
 :do {add list=$AddressList comment=google address=136.52.13.0/26} on-error {}
 :do {add list=$AddressList comment=google address=136.52.13.128/25} on-error {}
 :do {add list=$AddressList comment=google address=136.52.13.64/30} on-error {}
@@ -204,20 +205,6 @@
 :do {add list=$AddressList comment=google address=136.52.13.96/27} on-error {}
 :do {add list=$AddressList comment=google address=136.52.14.0/23} on-error {}
 :do {add list=$AddressList comment=google address=136.52.16.0/21} on-error {}
-:do {add list=$AddressList comment=google address=136.52.160.0/22} on-error {}
-:do {add list=$AddressList comment=google address=136.52.164.0/24} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.0/26} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.128/25} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.64/28} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.80/29} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.88/30} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.93/32} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.94/31} on-error {}
-:do {add list=$AddressList comment=google address=136.52.165.96/27} on-error {}
-:do {add list=$AddressList comment=google address=136.52.166.0/23} on-error {}
-:do {add list=$AddressList comment=google address=136.52.168.0/21} on-error {}
-:do {add list=$AddressList comment=google address=136.52.176.0/20} on-error {}
-:do {add list=$AddressList comment=google address=136.52.192.0/18} on-error {}
 :do {add list=$AddressList comment=google address=136.52.24.0/22} on-error {}
 :do {add list=$AddressList comment=google address=136.52.28.0/23} on-error {}
 :do {add list=$AddressList comment=google address=136.52.30.0/24} on-error {}
@@ -350,3 +337,16 @@
 :do {add list=$AddressList comment=google address=136.58.137.168/29} on-error {}
 :do {add list=$AddressList comment=google address=136.58.137.176/28} on-error {}
 :do {add list=$AddressList comment=google address=136.58.137.192/26} on-error {}
+:do {add list=$AddressList comment=google address=136.58.138.0/23} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.0/25} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.128/28} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.144/29} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.152/30} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.157/32} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.158/31} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.160/27} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.192/26} on-error {}
+:do {add list=$AddressList comment=google address=136.58.140.0/22} on-error {}
+:do {add list=$AddressList comment=google address=136.58.144.0/20} on-error {}
+:do {add list=$AddressList comment=google address=136.58.15.0/24} on-error {}
+:do {add list=$AddressList comment=google address=136.58.16.0/21} on-error {}

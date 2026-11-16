@@ -1,9 +1,32 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=signal.org address=8.6.112.10} on-error {}
+:do {add list=$AddressList comment=signal.org address=8.6.112.4} on-error {}
+:do {add list=$AddressList comment=signal.org address=8.6.112.5} on-error {}
+:do {add list=$AddressList comment=signal.org address=8.6.112.6} on-error {}
+:do {add list=$AddressList comment=signal.org address=8.6.112.7} on-error {}
+:do {add list=$AddressList comment=signal.org address=8.6.112.8} on-error {}
+:do {add list=$AddressList comment=signal.org address=8.6.112.9} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.80.114.19} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.80.24.57} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.80.49.69} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.82.239.140} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.82.45.58} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.82.82.214} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.83.254.212} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.83.47.7} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.84.226.165} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.85.112.113} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.85.121.193} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.85.155.77} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.85.238.145} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.85.60.141} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.85.75.69} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.86.252.126} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.86.60.169} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.86.80.219} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.86.90.163} on-error {}
+:do {add list=$AddressList comment=signal.org address=98.87.100.67} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.87.211.79} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.88.201.125} on-error {}
 :do {add list=$AddressList comment=signal.org address=98.88.4.12} on-error {}

@@ -57,10 +57,7 @@
 :do {add list=$AddressList comment=euronews.com address=52.51.101.213/32} on-error {}
 :do {add list=$AddressList comment=euronews.com address=52.51.143.236/32} on-error {}
 :do {add list=$AddressList comment=euronews.com address=52.51.35.224/32} on-error {}
-:do {add list=$AddressList comment=euronews.com address=54.154.0.0/16} on-error {}
-:do {add list=$AddressList comment=euronews.com address=54.155.149.205/32} on-error {}
-:do {add list=$AddressList comment=euronews.com address=54.155.162.61/32} on-error {}
-:do {add list=$AddressList comment=euronews.com address=54.155.253.53/32} on-error {}
+:do {add list=$AddressList comment=euronews.com address=54.154.0.0/15} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.160.0.0/11} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.194.239.229/32} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.194.9.5/32} on-error {}

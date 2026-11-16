@@ -87,6 +87,7 @@
 :do {add list=$AddressList comment=bn address=185.100.40.0/22} on-error {}
 :do {add list=$AddressList comment=bn address=185.8.100.0/22} on-error {}
 :do {add list=$AddressList comment=bn address=186.247.189.0/24} on-error {}
+:do {add list=$AddressList comment=bn address=187.78.198.0/25} on-error {}
 :do {add list=$AddressList comment=bn address=192.109.41.80/29} on-error {}
 :do {add list=$AddressList comment=bn address=192.23.185.0/24} on-error {}
 :do {add list=$AddressList comment=bn address=192.94.122.0/24} on-error {}

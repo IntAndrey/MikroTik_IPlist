@@ -145,6 +145,7 @@
 :do {add list=$AddressList comment=bbc.com address=108.133.110.245} on-error {}
 :do {add list=$AddressList comment=bbc.com address=108.133.131.102} on-error {}
 :do {add list=$AddressList comment=bbc.com address=108.133.163.202} on-error {}
+:do {add list=$AddressList comment=bbc.com address=108.133.165.60} on-error {}
 :do {add list=$AddressList comment=bbc.com address=108.133.189.240} on-error {}
 :do {add list=$AddressList comment=bbc.com address=108.133.209.254} on-error {}
 :do {add list=$AddressList comment=bbc.com address=108.133.47.88} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=bbc.com address=13.225.35.15} on-error {}
 :do {add list=$AddressList comment=bbc.com address=13.225.35.43} on-error {}
 :do {add list=$AddressList comment=bbc.com address=13.225.35.44} on-error {}
-:do {add list=$AddressList comment=bbc.com address=13.225.79.69} on-error {}

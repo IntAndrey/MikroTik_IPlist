@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=sk address=84.252.116.0/22} on-error {}
+:do {add list=$AddressList comment=sk address=84.47.0.0/17} on-error {}
+:do {add list=$AddressList comment=sk address=85.113.246.160/27} on-error {}
+:do {add list=$AddressList comment=sk address=85.113.246.96/27} on-error {}
 :do {add list=$AddressList comment=sk address=85.135.128.0/17} on-error {}
 :do {add list=$AddressList comment=sk address=85.159.104.0/21} on-error {}
 :do {add list=$AddressList comment=sk address=85.216.128.0/17} on-error {}
@@ -88,7 +92,9 @@
 :do {add list=$AddressList comment=sk address=92.112.81.0/24} on-error {}
 :do {add list=$AddressList comment=sk address=92.180.192.0/18} on-error {}
 :do {add list=$AddressList comment=sk address=92.240.224.0/20} on-error {}
-:do {add list=$AddressList comment=sk address=92.240.245.128/25} on-error {}
+:do {add list=$AddressList comment=sk address=92.240.240.0/23} on-error {}
+:do {add list=$AddressList comment=sk address=92.240.242.0/24} on-error {}
+:do {add list=$AddressList comment=sk address=92.240.244.0/22} on-error {}
 :do {add list=$AddressList comment=sk address=92.240.248.0/21} on-error {}
 :do {add list=$AddressList comment=sk address=92.245.0.0/19} on-error {}
 :do {add list=$AddressList comment=sk address=92.245.192.0/19} on-error {}
@@ -114,9 +120,7 @@
 :do {add list=$AddressList comment=sk address=95.142.115.0/24} on-error {}
 :do {add list=$AddressList comment=sk address=95.142.118.0/24} on-error {}
 :do {add list=$AddressList comment=sk address=95.142.121.0/24} on-error {}
-:do {add list=$AddressList comment=sk address=95.142.124.0/24} on-error {}
 :do {add list=$AddressList comment=sk address=95.168.220.144/29} on-error {}
 :do {add list=$AddressList comment=sk address=95.170.224.0/19} on-error {}
 :do {add list=$AddressList comment=sk address=95.210.78.0/24} on-error {}
 :do {add list=$AddressList comment=sk address=95.210.90.0/24} on-error {}
-:do {add list=$AddressList comment=sk address=95.214.92.0/24} on-error {}

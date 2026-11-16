@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS10753 address=200.186.180.0/24} on-error {}
+:do {add list=$AddressList comment=AS10753 address=200.186.207.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=200.186.251.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=200.186.28.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=200.186.3.0/24} on-error {}
@@ -93,7 +95,6 @@
 :do {add list=$AddressList comment=AS10753 address=212.86.106.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=212.86.96.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=216.111.94.0/24} on-error {}
-:do {add list=$AddressList comment=AS10753 address=216.136.38.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=216.169.118.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=216.206.231.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=216.235.18.0/24} on-error {}
@@ -249,6 +250,7 @@
 :do {add list=$AddressList comment=AS10753 address=67.133.100.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=67.133.114.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=67.133.218.0/24} on-error {}
+:do {add list=$AddressList comment=AS10753 address=67.135.92.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=67.76.96.0/24} on-error {}
 :do {add list=$AddressList comment=AS10753 address=67.77.62.0/23} on-error {}
 :do {add list=$AddressList comment=AS10753 address=68.177.185.0/24} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=AS10753 address=87.98.112.0/21} on-error {}
 :do {add list=$AddressList comment=AS10753 address=87.98.96.0/20} on-error {}
 :do {add list=$AddressList comment=AS10753 address=88.148.107.0/24} on-error {}
-:do {add list=$AddressList comment=AS10753 address=88.148.69.0/24} on-error {}
-:do {add list=$AddressList comment=AS10753 address=88.148.72.0/24} on-error {}

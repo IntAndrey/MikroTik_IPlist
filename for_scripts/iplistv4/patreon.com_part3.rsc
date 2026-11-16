@@ -242,6 +242,10 @@
 :do {add list=$AddressList comment=patreon.com address=65.49.26.98} on-error {}
 :do {add list=$AddressList comment=patreon.com address=65.49.26.99} on-error {}
 :do {add list=$AddressList comment=patreon.com address=65.49.68.152} on-error {}
+:do {add list=$AddressList comment=patreon.com address=65.9.106.109} on-error {}
+:do {add list=$AddressList comment=patreon.com address=65.9.106.27} on-error {}
+:do {add list=$AddressList comment=patreon.com address=65.9.106.68} on-error {}
+:do {add list=$AddressList comment=patreon.com address=65.9.106.74} on-error {}
 :do {add list=$AddressList comment=patreon.com address=65.9.187.54} on-error {}
 :do {add list=$AddressList comment=patreon.com address=65.9.187.64} on-error {}
 :do {add list=$AddressList comment=patreon.com address=65.9.187.76} on-error {}

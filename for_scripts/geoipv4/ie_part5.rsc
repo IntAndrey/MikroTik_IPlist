@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ie address=168.100.102.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.100.114.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.100.69.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.100.76.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.113.12.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.113.77.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.168.0.0/17} on-error {}
+:do {add list=$AddressList comment=ie address=168.199.100.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.199.104.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.199.108.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.199.165.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=168.199.170.0/23} on-error {}
 :do {add list=$AddressList comment=ie address=168.199.172.0/23} on-error {}
 :do {add list=$AddressList comment=ie address=168.199.175.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=168.199.176.0/21} on-error {}
@@ -41,6 +53,7 @@
 :do {add list=$AddressList comment=ie address=17.69.34.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=17.72.128.0/18} on-error {}
 :do {add list=$AddressList comment=ie address=17.79.49.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=170.153.4.5/32} on-error {}
 :do {add list=$AddressList comment=ie address=170.170.121.0/26} on-error {}
 :do {add list=$AddressList comment=ie address=170.170.127.64/26} on-error {}
 :do {add list=$AddressList comment=ie address=170.199.203.0/24} on-error {}
@@ -62,9 +75,6 @@
 :do {add list=$AddressList comment=ie address=172.225.196.112/28} on-error {}
 :do {add list=$AddressList comment=ie address=172.225.196.144/28} on-error {}
 :do {add list=$AddressList comment=ie address=172.225.196.176/28} on-error {}
-:do {add list=$AddressList comment=ie address=172.225.196.200/29} on-error {}
-:do {add list=$AddressList comment=ie address=172.225.196.208/28} on-error {}
-:do {add list=$AddressList comment=ie address=172.225.196.224/27} on-error {}
 :do {add list=$AddressList comment=ie address=172.225.197.128/25} on-error {}
 :do {add list=$AddressList comment=ie address=172.225.197.96/27} on-error {}
 :do {add list=$AddressList comment=ie address=172.225.69.80/28} on-error {}
@@ -264,6 +274,7 @@
 :do {add list=$AddressList comment=ie address=185.236.142.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=185.237.148.0/22} on-error {}
 :do {add list=$AddressList comment=ie address=185.237.52.0/22} on-error {}
+:do {add list=$AddressList comment=ie address=185.238.172.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=185.238.174.0/23} on-error {}
 :do {add list=$AddressList comment=ie address=185.239.173.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=185.240.184.0/22} on-error {}
@@ -339,14 +350,3 @@
 :do {add list=$AddressList comment=ie address=185.67.21.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=185.67.23.0/24} on-error {}
 :do {add list=$AddressList comment=ie address=185.69.212.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.7.184.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.70.28.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.71.160.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.75.144.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.76.224.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.79.160.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.8.112.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.8.192.0/22} on-error {}
-:do {add list=$AddressList comment=ie address=185.81.75.0/24} on-error {}
-:do {add list=$AddressList comment=ie address=185.82.10.224/28} on-error {}
-:do {add list=$AddressList comment=ie address=185.82.10.240/29} on-error {}

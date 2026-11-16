@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=pixiv.net address=18.244.124.65} on-error {}
+:do {add list=$AddressList comment=pixiv.net address=18.244.124.82} on-error {}
+:do {add list=$AddressList comment=pixiv.net address=18.244.146.118} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=18.244.146.28} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=18.244.146.64} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=18.244.146.82} on-error {}
@@ -347,4 +350,3 @@
 :do {add list=$AddressList comment=pixiv.net address=99.86.4.103} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=99.86.4.106} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=99.86.4.118} on-error {}
-:do {add list=$AddressList comment=pixiv.net address=99.86.4.90} on-error {}

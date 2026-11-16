@@ -71,6 +71,7 @@
 :do {add list=$AddressList comment=facebook.com address=184.24.0.0/13} on-error {}
 :do {add list=$AddressList comment=facebook.com address=184.51.0.0/16} on-error {}
 :do {add list=$AddressList comment=facebook.com address=184.72.0.0/15} on-error {}
+:do {add list=$AddressList comment=facebook.com address=184.84.0.0/14} on-error {}
 :do {add list=$AddressList comment=facebook.com address=185.45.4.0/22} on-error {}
 :do {add list=$AddressList comment=facebook.com address=185.60.216.0/22} on-error {}
 :do {add list=$AddressList comment=facebook.com address=190.96.0.0/14} on-error {}

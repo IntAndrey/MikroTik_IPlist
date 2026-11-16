@@ -130,6 +130,7 @@
 :do {add list=$AddressList comment=sentry.io address=172.217.21.179} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.21.211} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.21.243} on-error {}
+:do {add list=$AddressList comment=sentry.io address=172.217.218.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.22.115} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.22.147} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.22.179} on-error {}
@@ -142,14 +143,18 @@
 :do {add list=$AddressList comment=sentry.io address=172.217.23.243} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.23.51} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.217.23.83} on-error {}
+:do {add list=$AddressList comment=sentry.io address=172.217.79.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.253.130.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.253.152.121} on-error {}
+:do {add list=$AddressList comment=sentry.io address=172.253.153.121} on-error {}
+:do {add list=$AddressList comment=sentry.io address=172.253.154.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=172.67.152.165} on-error {}
 :do {add list=$AddressList comment=sentry.io address=173.194.220.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=173.194.221.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=173.194.222.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=173.194.69.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=173.194.73.121} on-error {}
+:do {add list=$AddressList comment=sentry.io address=173.194.79.121} on-error {}
 :do {add list=$AddressList comment=sentry.io address=185.199.108.153} on-error {}
 :do {add list=$AddressList comment=sentry.io address=185.199.109.153} on-error {}
 :do {add list=$AddressList comment=sentry.io address=185.199.110.153} on-error {}

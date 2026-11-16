@@ -85,6 +85,10 @@
 :do {add list=$AddressList comment=krymr.com address=18.244.28.116} on-error {}
 :do {add list=$AddressList comment=krymr.com address=18.244.28.49} on-error {}
 :do {add list=$AddressList comment=krymr.com address=18.244.28.99} on-error {}
+:do {add list=$AddressList comment=krymr.com address=18.244.39.20} on-error {}
+:do {add list=$AddressList comment=krymr.com address=18.244.39.48} on-error {}
+:do {add list=$AddressList comment=krymr.com address=18.244.39.69} on-error {}
+:do {add list=$AddressList comment=krymr.com address=18.244.39.74} on-error {}
 :do {add list=$AddressList comment=krymr.com address=18.244.87.107} on-error {}
 :do {add list=$AddressList comment=krymr.com address=18.244.87.109} on-error {}
 :do {add list=$AddressList comment=krymr.com address=18.244.87.125} on-error {}
@@ -203,6 +207,7 @@
 :do {add list=$AddressList comment=krymr.com address=184.28.6.129} on-error {}
 :do {add list=$AddressList comment=krymr.com address=184.28.6.57} on-error {}
 :do {add list=$AddressList comment=krymr.com address=184.28.6.82} on-error {}
+:do {add list=$AddressList comment=krymr.com address=184.29.141.146} on-error {}
 :do {add list=$AddressList comment=krymr.com address=184.29.141.151} on-error {}
 :do {add list=$AddressList comment=krymr.com address=184.29.141.158} on-error {}
 :do {add list=$AddressList comment=krymr.com address=184.29.181.126} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=krymr.com address=2.17.198.49} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.17.198.58} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.17.198.66} on-error {}
-:do {add list=$AddressList comment=krymr.com address=2.17.211.208} on-error {}
-:do {add list=$AddressList comment=krymr.com address=2.17.22.10} on-error {}
-:do {add list=$AddressList comment=krymr.com address=2.17.22.155} on-error {}
-:do {add list=$AddressList comment=krymr.com address=2.17.22.195} on-error {}
-:do {add list=$AddressList comment=krymr.com address=2.17.22.33} on-error {}

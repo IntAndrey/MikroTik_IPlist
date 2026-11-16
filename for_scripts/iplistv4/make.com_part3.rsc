@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=make.com address=18.160.71.28} on-error {}
+:do {add list=$AddressList comment=make.com address=18.160.71.55} on-error {}
+:do {add list=$AddressList comment=make.com address=18.161.111.109} on-error {}
+:do {add list=$AddressList comment=make.com address=18.161.111.117} on-error {}
+:do {add list=$AddressList comment=make.com address=18.161.111.29} on-error {}
+:do {add list=$AddressList comment=make.com address=18.161.111.50} on-error {}
+:do {add list=$AddressList comment=make.com address=18.161.111.51} on-error {}
+:do {add list=$AddressList comment=make.com address=18.161.111.77} on-error {}
 :do {add list=$AddressList comment=make.com address=18.161.111.91} on-error {}
 :do {add list=$AddressList comment=make.com address=18.161.111.93} on-error {}
 :do {add list=$AddressList comment=make.com address=18.161.6.102} on-error {}
@@ -342,11 +350,3 @@
 :do {add list=$AddressList comment=make.com address=18.239.83.85} on-error {}
 :do {add list=$AddressList comment=make.com address=18.239.83.86} on-error {}
 :do {add list=$AddressList comment=make.com address=18.239.83.90} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.83.97} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.11} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.114} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.115} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.3} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.32} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.33} on-error {}
-:do {add list=$AddressList comment=make.com address=18.239.94.4} on-error {}

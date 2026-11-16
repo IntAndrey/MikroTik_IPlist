@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=kr address=152.70.232.0/21} on-error {}
+:do {add list=$AddressList comment=kr address=152.70.240.0/20} on-error {}
 :do {add list=$AddressList comment=kr address=152.70.36.0/22} on-error {}
 :do {add list=$AddressList comment=kr address=152.70.88.0/21} on-error {}
 :do {add list=$AddressList comment=kr address=152.99.0.0/16} on-error {}
@@ -84,6 +86,7 @@
 :do {add list=$AddressList comment=kr address=156.59.220.0/24} on-error {}
 :do {add list=$AddressList comment=kr address=156.59.40.0/21} on-error {}
 :do {add list=$AddressList comment=kr address=156.59.48.0/23} on-error {}
+:do {add list=$AddressList comment=kr address=156.9.148.0/22} on-error {}
 :do {add list=$AddressList comment=kr address=157.119.32.0/21} on-error {}
 :do {add list=$AddressList comment=kr address=157.167.231.113/32} on-error {}
 :do {add list=$AddressList comment=kr address=157.167.231.114/32} on-error {}
@@ -318,6 +321,7 @@
 :do {add list=$AddressList comment=kr address=168.93.224.0/24} on-error {}
 :do {add list=$AddressList comment=kr address=169.140.0.0/16} on-error {}
 :do {add list=$AddressList comment=kr address=169.208.0.0/12} on-error {}
+:do {add list=$AddressList comment=kr address=169.40.48.0/24} on-error {}
 :do {add list=$AddressList comment=kr address=17.132.90.0/24} on-error {}
 :do {add list=$AddressList comment=kr address=17.23.42.0/26} on-error {}
 :do {add list=$AddressList comment=kr address=17.250.124.0/23} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=kr address=172.120.240.0/24} on-error {}
 :do {add list=$AddressList comment=kr address=172.120.243.0/24} on-error {}
 :do {add list=$AddressList comment=kr address=172.224.209.0/24} on-error {}
-:do {add list=$AddressList comment=kr address=172.224.228.24/31} on-error {}
-:do {add list=$AddressList comment=kr address=172.224.228.32/28} on-error {}
-:do {add list=$AddressList comment=kr address=172.224.228.64/26} on-error {}
-:do {add list=$AddressList comment=kr address=172.224.240.0/28} on-error {}

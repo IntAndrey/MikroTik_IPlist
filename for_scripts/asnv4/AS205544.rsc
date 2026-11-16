@@ -21,11 +21,15 @@
 :do {add list=$AddressList comment=AS205544 address=194.56.232.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=212.135.128.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=212.24.127.0/24} on-error {}
+:do {add list=$AddressList comment=AS205544 address=217.216.221.0/24} on-error {}
+:do {add list=$AddressList comment=AS205544 address=217.216.223.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=23.106.232.0/21} on-error {}
 :do {add list=$AddressList comment=AS205544 address=23.106.32.0/21} on-error {}
 :do {add list=$AddressList comment=AS205544 address=23.106.56.0/21} on-error {}
 :do {add list=$AddressList comment=AS205544 address=23.19.56.0/21} on-error {}
 :do {add list=$AddressList comment=AS205544 address=23.81.32.0/21} on-error {}
+:do {add list=$AddressList comment=AS205544 address=31.56.46.0/24} on-error {}
+:do {add list=$AddressList comment=AS205544 address=31.56.73.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=31.58.18.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=31.58.22.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=31.58.28.0/24} on-error {}
@@ -51,5 +55,8 @@
 :do {add list=$AddressList comment=AS205544 address=84.75.223.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=86.110.33.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=86.110.46.0/24} on-error {}
+:do {add list=$AddressList comment=AS205544 address=89.43.140.0/24} on-error {}
+:do {add list=$AddressList comment=AS205544 address=89.47.125.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=92.249.32.0/22} on-error {}
+:do {add list=$AddressList comment=AS205544 address=93.113.181.0/24} on-error {}
 :do {add list=$AddressList comment=AS205544 address=95.168.176.0/20} on-error {}

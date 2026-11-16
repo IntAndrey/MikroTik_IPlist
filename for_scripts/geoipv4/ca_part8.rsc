@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ca address=144.217.110.64/26} on-error {}
+:do {add list=$AddressList comment=ca address=144.217.111.0/24} on-error {}
+:do {add list=$AddressList comment=ca address=144.217.112.0/23} on-error {}
+:do {add list=$AddressList comment=ca address=144.217.114.0/24} on-error {}
+:do {add list=$AddressList comment=ca address=144.217.116.0/22} on-error {}
 :do {add list=$AddressList comment=ca address=144.217.120.0/21} on-error {}
 :do {add list=$AddressList comment=ca address=144.217.128.0/19} on-error {}
 :do {add list=$AddressList comment=ca address=144.217.160.0/21} on-error {}
@@ -312,7 +317,8 @@
 :do {add list=$AddressList comment=ca address=148.59.39.0/24} on-error {}
 :do {add list=$AddressList comment=ca address=148.59.46.0/24} on-error {}
 :do {add list=$AddressList comment=ca address=148.59.91.0/24} on-error {}
-:do {add list=$AddressList comment=ca address=148.64.21.0/26} on-error {}
+:do {add list=$AddressList comment=ca address=148.64.21.0/24} on-error {}
+:do {add list=$AddressList comment=ca address=148.64.23.0/24} on-error {}
 :do {add list=$AddressList comment=ca address=148.64.64.0/19} on-error {}
 :do {add list=$AddressList comment=ca address=148.66.241.0/24} on-error {}
 :do {add list=$AddressList comment=ca address=148.66.252.0/22} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=ca address=149.115.64.0/19} on-error {}
 :do {add list=$AddressList comment=ca address=149.119.64.0/18} on-error {}
 :do {add list=$AddressList comment=ca address=149.13.64.0/24} on-error {}
-:do {add list=$AddressList comment=ca address=149.13.90.0/24} on-error {}
-:do {add list=$AddressList comment=ca address=149.137.224.0/22} on-error {}
-:do {add list=$AddressList comment=ca address=149.14.48.48/29} on-error {}
-:do {add list=$AddressList comment=ca address=149.143.186.0/24} on-error {}
-:do {add list=$AddressList comment=ca address=149.174.0.0/23} on-error {}
-:do {add list=$AddressList comment=ca address=149.174.108.0/22} on-error {}

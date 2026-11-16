@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=strava.com address=13.224.14.4} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.14.53} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.14.87} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.185.101} on-error {}
@@ -39,8 +40,12 @@
 :do {add list=$AddressList comment=strava.com address=13.224.214.40} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.214.46} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.214.74} on-error {}
+:do {add list=$AddressList comment=strava.com address=13.224.230.110} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.230.126} on-error {}
+:do {add list=$AddressList comment=strava.com address=13.224.230.22} on-error {}
+:do {add list=$AddressList comment=strava.com address=13.224.230.25} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.230.32} on-error {}
+:do {add list=$AddressList comment=strava.com address=13.224.230.42} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.230.49} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.230.7} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.68.100} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=13.33.235.126} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.33.235.127} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.33.235.128} on-error {}
-:do {add list=$AddressList comment=strava.com address=13.33.235.129} on-error {}
-:do {add list=$AddressList comment=strava.com address=13.33.235.20} on-error {}
-:do {add list=$AddressList comment=strava.com address=13.33.235.22} on-error {}
-:do {add list=$AddressList comment=strava.com address=13.33.235.28} on-error {}
-:do {add list=$AddressList comment=strava.com address=13.33.235.29} on-error {}

@@ -17,6 +17,10 @@
 :do {add list=$AddressList comment=canva.com address=108.156.22.51} on-error {}
 :do {add list=$AddressList comment=canva.com address=108.156.22.66} on-error {}
 :do {add list=$AddressList comment=canva.com address=108.156.22.68} on-error {}
+:do {add list=$AddressList comment=canva.com address=108.156.60.116} on-error {}
+:do {add list=$AddressList comment=canva.com address=108.156.60.41} on-error {}
+:do {add list=$AddressList comment=canva.com address=108.156.60.67} on-error {}
+:do {add list=$AddressList comment=canva.com address=108.156.60.68} on-error {}
 :do {add list=$AddressList comment=canva.com address=108.157.113.106} on-error {}
 :do {add list=$AddressList comment=canva.com address=108.157.113.12} on-error {}
 :do {add list=$AddressList comment=canva.com address=108.157.113.50} on-error {}
@@ -178,6 +182,10 @@
 :do {add list=$AddressList comment=canva.com address=18.239.255.13} on-error {}
 :do {add list=$AddressList comment=canva.com address=18.239.255.55} on-error {}
 :do {add list=$AddressList comment=canva.com address=18.239.255.64} on-error {}
+:do {add list=$AddressList comment=canva.com address=18.239.36.11} on-error {}
+:do {add list=$AddressList comment=canva.com address=18.239.36.12} on-error {}
+:do {add list=$AddressList comment=canva.com address=18.239.36.58} on-error {}
+:do {add list=$AddressList comment=canva.com address=18.239.36.88} on-error {}
 :do {add list=$AddressList comment=canva.com address=18.239.50.32} on-error {}
 :do {add list=$AddressList comment=canva.com address=18.239.50.47} on-error {}
 :do {add list=$AddressList comment=canva.com address=18.239.50.57} on-error {}
@@ -342,11 +350,3 @@
 :do {add list=$AddressList comment=canva.com address=52.84.50.48} on-error {}
 :do {add list=$AddressList comment=canva.com address=52.85.118.101} on-error {}
 :do {add list=$AddressList comment=canva.com address=52.85.118.106} on-error {}
-:do {add list=$AddressList comment=canva.com address=52.85.118.117} on-error {}
-:do {add list=$AddressList comment=canva.com address=52.85.118.125} on-error {}
-:do {add list=$AddressList comment=canva.com address=52.85.154.3} on-error {}
-:do {add list=$AddressList comment=canva.com address=52.85.154.31} on-error {}
-:do {add list=$AddressList comment=canva.com address=52.85.154.46} on-error {}
-:do {add list=$AddressList comment=canva.com address=52.85.154.99} on-error {}
-:do {add list=$AddressList comment=canva.com address=54.192.100.112} on-error {}
-:do {add list=$AddressList comment=canva.com address=54.192.100.121} on-error {}

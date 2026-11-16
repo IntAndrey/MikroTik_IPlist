@@ -90,6 +90,7 @@
 :do {add list=$AddressList comment=xhamster.com address=212.102.56.167} on-error {}
 :do {add list=$AddressList comment=xhamster.com address=212.102.56.169} on-error {}
 :do {add list=$AddressList comment=xhamster.com address=212.102.56.170} on-error {}
+:do {add list=$AddressList comment=xhamster.com address=212.102.56.180} on-error {}
 :do {add list=$AddressList comment=xhamster.com address=212.102.56.181} on-error {}
 :do {add list=$AddressList comment=xhamster.com address=212.102.56.182} on-error {}
 :do {add list=$AddressList comment=xhamster.com address=216.18.191.176} on-error {}

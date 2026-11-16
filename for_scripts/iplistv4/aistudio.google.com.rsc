@@ -1,8 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=aistudio.google.com address=108.177.119.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=108.177.127.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=108.177.14.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.250.102.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.250.150.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=142.250.153.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.250.154.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.250.178.106} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.250.178.202} on-error {}
@@ -50,6 +53,7 @@
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.143.10} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.143.138} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.143.234} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=142.251.18.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.20.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.208.106} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.208.138} on-error {}
@@ -57,6 +61,7 @@
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.209.10} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.209.42} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.27.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=142.251.31.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.36.170} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.36.202} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.36.234} on-error {}
@@ -113,6 +118,7 @@
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.21.170} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.21.202} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.21.234} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.218.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.22.10} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.22.138} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.22.202} on-error {}
@@ -127,16 +133,20 @@
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.23.74} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.253.130.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.253.152.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.253.154.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=173.194.220.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=173.194.221.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=173.194.222.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=173.194.69.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=173.194.73.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=173.194.79.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.170.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.183.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.194.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.202.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.203.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.204.95} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=192.178.213.95} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.24.10} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.24.106} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=192.178.24.138} on-error {}

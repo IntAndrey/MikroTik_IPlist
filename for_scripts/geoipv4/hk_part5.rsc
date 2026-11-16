@@ -1,7 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=hk address=103.84.32.0/22} on-error {}
-:do {add list=$AddressList comment=hk address=103.84.44.0/22} on-error {}
 :do {add list=$AddressList comment=hk address=103.84.84.0/22} on-error {}
 :do {add list=$AddressList comment=hk address=103.84.88.0/21} on-error {}
 :do {add list=$AddressList comment=hk address=103.85.188.0/22} on-error {}
@@ -44,7 +42,7 @@
 :do {add list=$AddressList comment=hk address=103.94.103.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=103.94.148.0/22} on-error {}
 :do {add list=$AddressList comment=hk address=103.94.184.0/24} on-error {}
-:do {add list=$AddressList comment=hk address=103.94.214.0/23} on-error {}
+:do {add list=$AddressList comment=hk address=103.94.214.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=103.94.76.0/23} on-error {}
 :do {add list=$AddressList comment=hk address=103.95.103.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=103.95.176.0/22} on-error {}
@@ -311,7 +309,6 @@
 :do {add list=$AddressList comment=hk address=104.30.173.36/32} on-error {}
 :do {add list=$AddressList comment=hk address=104.30.173.90/32} on-error {}
 :do {add list=$AddressList comment=hk address=104.30.175.42/32} on-error {}
-:do {add list=$AddressList comment=hk address=104.30.175.46/32} on-error {}
 :do {add list=$AddressList comment=hk address=104.30.175.58/32} on-error {}
 :do {add list=$AddressList comment=hk address=104.30.176.101/32} on-error {}
 :do {add list=$AddressList comment=hk address=104.30.176.93/32} on-error {}
@@ -350,3 +347,6 @@
 :do {add list=$AddressList comment=hk address=104.70.161.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=104.70.181.0/24} on-error {}
 :do {add list=$AddressList comment=hk address=104.76.128.0/20} on-error {}
+:do {add list=$AddressList comment=hk address=104.84.150.0/24} on-error {}
+:do {add list=$AddressList comment=hk address=104.89.100.0/22} on-error {}
+:do {add list=$AddressList comment=hk address=104.89.104.0/23} on-error {}

@@ -250,7 +250,7 @@
 :do {add list=$AddressList comment=jp address=103.253.84.0/23} on-error {}
 :do {add list=$AddressList comment=jp address=103.254.121.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=103.254.144.0/22} on-error {}
-:do {add list=$AddressList comment=jp address=103.254.61.195/32} on-error {}
+:do {add list=$AddressList comment=jp address=103.254.61.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=103.255.20.0/22} on-error {}
 :do {add list=$AddressList comment=jp address=103.255.244.0/22} on-error {}
 :do {add list=$AddressList comment=jp address=103.26.145.0/28} on-error {}

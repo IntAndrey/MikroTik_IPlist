@@ -1,27 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS20473 address=91.232.136.0/22} on-error {}
-:do {add list=$AddressList comment=AS20473 address=91.238.148.0/23} on-error {}
-:do {add list=$AddressList comment=AS20473 address=91.90.162.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.112.147.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.10.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.127.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.128.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.158.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.170.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.185.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.196.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.229.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.230.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.249.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.43.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.44.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.47.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.74.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.77.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.113.80.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=92.62.253.0/24} on-error {}
-:do {add list=$AddressList comment=AS20473 address=93.114.169.0/24} on-error {}
 :do {add list=$AddressList comment=AS20473 address=93.115.155.0/24} on-error {}
 :do {add list=$AddressList comment=AS20473 address=93.127.156.0/23} on-error {}
 :do {add list=$AddressList comment=AS20473 address=93.177.84.0/22} on-error {}

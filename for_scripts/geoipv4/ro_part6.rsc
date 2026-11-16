@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ro address=195.60.238.0/24} on-error {}
+:do {add list=$AddressList comment=ro address=195.60.72.0/21} on-error {}
+:do {add list=$AddressList comment=ro address=195.62.51.0/24} on-error {}
+:do {add list=$AddressList comment=ro address=195.62.56.0/23} on-error {}
+:do {add list=$AddressList comment=ro address=195.62.94.0/23} on-error {}
+:do {add list=$AddressList comment=ro address=195.64.152.0/23} on-error {}
 :do {add list=$AddressList comment=ro address=195.64.168.0/23} on-error {}
 :do {add list=$AddressList comment=ro address=195.64.178.0/23} on-error {}
 :do {add list=$AddressList comment=ro address=195.66.113.0/24} on-error {}
@@ -68,6 +74,7 @@
 :do {add list=$AddressList comment=ro address=2.57.122.0/23} on-error {}
 :do {add list=$AddressList comment=ro address=2.59.12.0/23} on-error {}
 :do {add list=$AddressList comment=ro address=2.59.15.0/24} on-error {}
+:do {add list=$AddressList comment=ro address=201.8.80.0/24} on-error {}
 :do {add list=$AddressList comment=ro address=202.162.50.66/32} on-error {}
 :do {add list=$AddressList comment=ro address=202.162.50.68/32} on-error {}
 :do {add list=$AddressList comment=ro address=202.181.128.90/31} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=ro address=213.228.244.32/29} on-error {}
 :do {add list=$AddressList comment=ro address=213.228.248.128/28} on-error {}
 :do {add list=$AddressList comment=ro address=213.228.248.176/29} on-error {}
-:do {add list=$AddressList comment=ro address=213.228.250.200/29} on-error {}
-:do {add list=$AddressList comment=ro address=213.228.250.72/29} on-error {}
-:do {add list=$AddressList comment=ro address=213.233.64.0/18} on-error {}
-:do {add list=$AddressList comment=ro address=213.235.24.160/29} on-error {}
-:do {add list=$AddressList comment=ro address=213.235.24.56/29} on-error {}
-:do {add list=$AddressList comment=ro address=213.235.24.80/28} on-error {}
-:do {add list=$AddressList comment=ro address=213.235.26.236/30} on-error {}

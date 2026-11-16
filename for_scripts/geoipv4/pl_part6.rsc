@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=pl address=185.11.128.0/22} on-error {}
+:do {add list=$AddressList comment=pl address=185.11.62.0/24} on-error {}
+:do {add list=$AddressList comment=pl address=185.110.4.0/22} on-error {}
+:do {add list=$AddressList comment=pl address=185.110.48.0/22} on-error {}
+:do {add list=$AddressList comment=pl address=185.111.132.0/22} on-error {}
+:do {add list=$AddressList comment=pl address=185.111.24.0/23} on-error {}
+:do {add list=$AddressList comment=pl address=185.112.116.0/22} on-error {}
+:do {add list=$AddressList comment=pl address=185.112.132.38/32} on-error {}
+:do {add list=$AddressList comment=pl address=185.113.136.0/23} on-error {}
+:do {add list=$AddressList comment=pl address=185.113.32.0/22} on-error {}
 :do {add list=$AddressList comment=pl address=185.114.92.0/22} on-error {}
 :do {add list=$AddressList comment=pl address=185.115.112.0/22} on-error {}
 :do {add list=$AddressList comment=pl address=185.115.44.0/22} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=pl address=185.23.7.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=185.230.106.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=185.230.108.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.230.156.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.230.168.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.230.200.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.230.224.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.230.28.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.231.12.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.231.148.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.231.188.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.231.80.0/22} on-error {}
-:do {add list=$AddressList comment=pl address=185.232.116.0/24} on-error {}

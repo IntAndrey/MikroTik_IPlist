@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=strava.com address=3.175.86.68} on-error {}
+:do {add list=$AddressList comment=strava.com address=3.175.86.81} on-error {}
+:do {add list=$AddressList comment=strava.com address=3.208.102.128} on-error {}
+:do {add list=$AddressList comment=strava.com address=3.208.142.49} on-error {}
+:do {add list=$AddressList comment=strava.com address=3.208.183.82} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.208.196.184} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.208.211.243} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.208.53.177} on-error {}
@@ -77,6 +82,7 @@
 :do {add list=$AddressList comment=strava.com address=3.228.152.125} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.229.125.88} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.229.176.131} on-error {}
+:do {add list=$AddressList comment=strava.com address=3.229.229.228} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.229.247.44} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.229.85.61} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.230.153.119} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=44.218.111.7} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.218.53.142} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.219.130.83} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.219.199.208} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.219.36.153} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.219.85.246} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.220.120.39} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.220.99.14} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.223.172.62} on-error {}

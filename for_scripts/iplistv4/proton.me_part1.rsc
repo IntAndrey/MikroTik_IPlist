@@ -242,6 +242,10 @@
 :do {add list=$AddressList comment=proton.me address=18.245.31.113} on-error {}
 :do {add list=$AddressList comment=proton.me address=18.245.31.23} on-error {}
 :do {add list=$AddressList comment=proton.me address=18.245.31.70} on-error {}
+:do {add list=$AddressList comment=proton.me address=18.64.211.125} on-error {}
+:do {add list=$AddressList comment=proton.me address=18.64.211.14} on-error {}
+:do {add list=$AddressList comment=proton.me address=18.64.211.26} on-error {}
+:do {add list=$AddressList comment=proton.me address=18.64.211.98} on-error {}
 :do {add list=$AddressList comment=proton.me address=18.66.122.122} on-error {}
 :do {add list=$AddressList comment=proton.me address=18.66.122.47} on-error {}
 :do {add list=$AddressList comment=proton.me address=18.66.122.6} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=proton.me address=3.166.14.123} on-error {}
 :do {add list=$AddressList comment=proton.me address=3.166.14.14} on-error {}
 :do {add list=$AddressList comment=proton.me address=3.166.14.58} on-error {}
-:do {add list=$AddressList comment=proton.me address=3.166.14.89} on-error {}
-:do {add list=$AddressList comment=proton.me address=3.169.85.23} on-error {}
-:do {add list=$AddressList comment=proton.me address=3.169.85.48} on-error {}
-:do {add list=$AddressList comment=proton.me address=3.169.85.70} on-error {}

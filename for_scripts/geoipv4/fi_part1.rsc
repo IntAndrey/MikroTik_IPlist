@@ -120,8 +120,8 @@
 :do {add list=$AddressList comment=fi address=104.28.31.13/32} on-error {}
 :do {add list=$AddressList comment=fi address=104.28.31.14/31} on-error {}
 :do {add list=$AddressList comment=fi address=104.28.31.16/30} on-error {}
-:do {add list=$AddressList comment=fi address=104.28.31.20/32} on-error {}
-:do {add list=$AddressList comment=fi address=104.28.31.8/32} on-error {}
+:do {add list=$AddressList comment=fi address=104.28.31.20/31} on-error {}
+:do {add list=$AddressList comment=fi address=104.28.31.22/32} on-error {}
 :do {add list=$AddressList comment=fi address=104.28.45.10/31} on-error {}
 :do {add list=$AddressList comment=fi address=104.28.45.12/30} on-error {}
 :do {add list=$AddressList comment=fi address=104.28.45.16/31} on-error {}

@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=whoop.com address=96.16.49.227} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.53.14} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.53.58} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.129} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.130} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.131} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.147} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.170} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.184} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.54.192} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.88.146} on-error {}
+:do {add list=$AddressList comment=whoop.com address=96.16.88.147} on-error {}
 :do {add list=$AddressList comment=whoop.com address=96.16.88.148} on-error {}
 :do {add list=$AddressList comment=whoop.com address=96.16.88.149} on-error {}
 :do {add list=$AddressList comment=whoop.com address=96.16.88.152} on-error {}

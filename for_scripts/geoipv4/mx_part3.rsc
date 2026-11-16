@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=mx address=148.204.0.0/14} on-error {}
+:do {add list=$AddressList comment=mx address=148.208.0.0/13} on-error {}
+:do {add list=$AddressList comment=mx address=148.216.0.0/14} on-error {}
 :do {add list=$AddressList comment=mx address=148.220.0.0/15} on-error {}
 :do {add list=$AddressList comment=mx address=148.222.124.0/22} on-error {}
 :do {add list=$AddressList comment=mx address=148.222.132.0/23} on-error {}
@@ -159,7 +162,6 @@
 :do {add list=$AddressList comment=mx address=153.72.212.0/24} on-error {}
 :do {add list=$AddressList comment=mx address=153.72.35.128/25} on-error {}
 :do {add list=$AddressList comment=mx address=153.72.36.0/26} on-error {}
-:do {add list=$AddressList comment=mx address=153.72.51.0/25} on-error {}
 :do {add list=$AddressList comment=mx address=153.72.52.128/26} on-error {}
 :do {add list=$AddressList comment=mx address=154.12.1.0/24} on-error {}
 :do {add list=$AddressList comment=mx address=154.12.220.0/22} on-error {}
@@ -337,6 +339,7 @@
 :do {add list=$AddressList comment=mx address=159.60.179.0/25} on-error {}
 :do {add list=$AddressList comment=mx address=16.12.71.0/24} on-error {}
 :do {add list=$AddressList comment=mx address=16.12.72.0/23} on-error {}
+:do {add list=$AddressList comment=mx address=16.5.40.0/23} on-error {}
 :do {add list=$AddressList comment=mx address=160.20.172.0/22} on-error {}
 :do {add list=$AddressList comment=mx address=160.202.135.0/24} on-error {}
 :do {add list=$AddressList comment=mx address=160.223.174.100/32} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=mx address=161.123.112.0/23} on-error {}
 :do {add list=$AddressList comment=mx address=161.151.203.0/24} on-error {}
 :do {add list=$AddressList comment=mx address=161.195.140.0/24} on-error {}
-:do {add list=$AddressList comment=mx address=162.10.235.0/24} on-error {}
-:do {add list=$AddressList comment=mx address=162.12.206.0/23} on-error {}
-:do {add list=$AddressList comment=mx address=162.120.185.160/30} on-error {}

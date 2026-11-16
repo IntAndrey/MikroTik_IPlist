@@ -1,5 +1,20 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=discord.com address=216.58.205.59} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.206.219} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.207.123} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.207.219} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.207.251} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.207.27} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.207.59} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.207.91} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.209.59} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.211.219} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.211.27} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.212.123} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.212.27} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.212.59} on-error {}
+:do {add list=$AddressList comment=discord.com address=216.58.213.123} on-error {}
 :do {add list=$AddressList comment=discord.com address=216.58.214.155} on-error {}
 :do {add list=$AddressList comment=discord.com address=23.227.38.74} on-error {}
 :do {add list=$AddressList comment=discord.com address=23.82.16.53} on-error {}
@@ -218,7 +233,9 @@
 :do {add list=$AddressList comment=discord.com address=69.162.95.5} on-error {}
 :do {add list=$AddressList comment=discord.com address=69.162.95.6} on-error {}
 :do {add list=$AddressList comment=discord.com address=70.32.1.32} on-error {}
+:do {add list=$AddressList comment=discord.com address=74.125.128.207} on-error {}
 :do {add list=$AddressList comment=discord.com address=74.125.131.207} on-error {}
+:do {add list=$AddressList comment=discord.com address=74.125.143.207} on-error {}
 :do {add list=$AddressList comment=discord.com address=74.125.205.207} on-error {}
 :do {add list=$AddressList comment=discord.com address=74.125.29.207} on-error {}
 :do {add list=$AddressList comment=discord.com address=74.63.241.19} on-error {}

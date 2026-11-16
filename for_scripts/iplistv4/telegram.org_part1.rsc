@@ -11,6 +11,7 @@
 :do {add list=$AddressList comment=telegram.org address=108.157.194.105} on-error {}
 :do {add list=$AddressList comment=telegram.org address=108.157.194.118} on-error {}
 :do {add list=$AddressList comment=telegram.org address=108.157.194.59} on-error {}
+:do {add list=$AddressList comment=telegram.org address=108.177.119.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=108.177.14.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=13.225.239.115} on-error {}
 :do {add list=$AddressList comment=telegram.org address=13.225.239.119} on-error {}
@@ -37,6 +38,7 @@
 :do {add list=$AddressList comment=telegram.org address=13.33.235.43} on-error {}
 :do {add list=$AddressList comment=telegram.org address=13.33.235.71} on-error {}
 :do {add list=$AddressList comment=telegram.org address=142.250.102.121} on-error {}
+:do {add list=$AddressList comment=telegram.org address=142.250.145.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=142.250.150.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=142.250.154.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=142.250.178.115} on-error {}
@@ -112,6 +114,7 @@
 :do {add list=$AddressList comment=telegram.org address=172.217.208.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.21.211} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.21.243} on-error {}
+:do {add list=$AddressList comment=telegram.org address=172.217.218.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.22.243} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.23.147} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.23.179} on-error {}
@@ -119,8 +122,10 @@
 :do {add list=$AddressList comment=telegram.org address=172.217.23.243} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.23.51} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.217.23.83} on-error {}
+:do {add list=$AddressList comment=telegram.org address=172.217.79.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.253.130.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.253.152.121} on-error {}
+:do {add list=$AddressList comment=telegram.org address=172.253.154.121} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.64.155.162} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.66.170.24} on-error {}
 :do {add list=$AddressList comment=telegram.org address=172.67.217.241} on-error {}
@@ -157,6 +162,7 @@
 :do {add list=$AddressList comment=telegram.org address=18.197.213.146} on-error {}
 :do {add list=$AddressList comment=telegram.org address=18.197.66.168} on-error {}
 :do {add list=$AddressList comment=telegram.org address=18.198.218.245} on-error {}
+:do {add list=$AddressList comment=telegram.org address=18.198.220.176} on-error {}
 :do {add list=$AddressList comment=telegram.org address=18.198.227.74} on-error {}
 :do {add list=$AddressList comment=telegram.org address=18.199.117.139} on-error {}
 :do {add list=$AddressList comment=telegram.org address=18.239.105.128} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=telegram.org address=63.181.136.187} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.181.84.68} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.182.128.88} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.182.133.8} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.182.16.5} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.182.19.208} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.182.25.117} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.182.6.95} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.183.127.2} on-error {}

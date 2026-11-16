@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=miro.com address=3.162.38.43} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.38.48} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.38.63} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.38.67} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.38.71} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.79.121} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.79.13} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.79.57} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.162.79.96} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.163.158.119} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.163.158.3} on-error {}
@@ -342,11 +350,3 @@
 :do {add list=$AddressList comment=miro.com address=3.173.161.119} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.173.161.124} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.173.161.128} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.16} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.26} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.27} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.65} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.71} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.72} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.77} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.173.161.8} on-error {}

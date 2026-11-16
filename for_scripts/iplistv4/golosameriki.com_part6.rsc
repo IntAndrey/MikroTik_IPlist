@@ -1,5 +1,20 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=golosameriki.com address=23.3.88.25} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.3.88.27} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.3.89.121} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.3.91.154} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.3.91.165} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.13} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.146} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.158} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.17} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.23} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.24} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.32.152.29} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.33.119.42} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.33.119.43} on-error {}
+:do {add list=$AddressList comment=golosameriki.com address=23.33.119.72} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=23.33.40.68} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=23.33.40.74} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=23.34.62.172} on-error {}
@@ -335,18 +350,3 @@
 :do {add list=$AddressList comment=golosameriki.com address=3.162.38.43} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=3.162.38.9} on-error {}
 :do {add list=$AddressList comment=golosameriki.com address=3.162.38.95} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.162.66.112} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.162.66.28} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.162.66.43} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.162.66.97} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.163.158.113} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.163.158.16} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.163.158.40} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.163.158.6} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.11} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.20} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.39} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.44} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.45} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.50} on-error {}
-:do {add list=$AddressList comment=golosameriki.com address=3.164.195.65} on-error {}

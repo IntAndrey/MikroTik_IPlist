@@ -39,6 +39,7 @@
 :do {add list=$AddressList comment=grammarly.com address=3.224.0.0/13} on-error {}
 :do {add list=$AddressList comment=grammarly.com address=3.232.0.0/14} on-error {}
 :do {add list=$AddressList comment=grammarly.com address=3.236.1.89/32} on-error {}
+:do {add list=$AddressList comment=grammarly.com address=3.237.54.247/32} on-error {}
 :do {add list=$AddressList comment=grammarly.com address=3.237.58.218/32} on-error {}
 :do {add list=$AddressList comment=grammarly.com address=3.80.0.90/32} on-error {}
 :do {add list=$AddressList comment=grammarly.com address=3.81.0.0/16} on-error {}

@@ -15,7 +15,6 @@
 :do {add list=$AddressList comment=vi address=104.28.236.4/32} on-error {}
 :do {add list=$AddressList comment=vi address=104.28.50.230/31} on-error {}
 :do {add list=$AddressList comment=vi address=104.28.50.232/29} on-error {}
-:do {add list=$AddressList comment=vi address=104.28.50.240/28} on-error {}
 :do {add list=$AddressList comment=vi address=104.28.92.237/32} on-error {}
 :do {add list=$AddressList comment=vi address=104.29.198.54/31} on-error {}
 :do {add list=$AddressList comment=vi address=107.152.46.140/32} on-error {}
@@ -46,7 +45,7 @@
 :do {add list=$AddressList comment=vi address=172.102.224.0/22} on-error {}
 :do {add list=$AddressList comment=vi address=172.225.239.160/28} on-error {}
 :do {add list=$AddressList comment=vi address=172.225.239.182/31} on-error {}
-:do {add list=$AddressList comment=vi address=172.225.28.208/31} on-error {}
+:do {add list=$AddressList comment=vi address=172.225.28.208/28} on-error {}
 :do {add list=$AddressList comment=vi address=172.225.28.224/27} on-error {}
 :do {add list=$AddressList comment=vi address=172.225.84.128/28} on-error {}
 :do {add list=$AddressList comment=vi address=172.225.84.184/31} on-error {}
@@ -104,9 +103,11 @@
 :do {add list=$AddressList comment=vi address=209.221.192.0/19} on-error {}
 :do {add list=$AddressList comment=vi address=23.143.120.0/24} on-error {}
 :do {add list=$AddressList comment=vi address=24.139.157.0/24} on-error {}
-:do {add list=$AddressList comment=vi address=24.139.98.0/23} on-error {}
+:do {add list=$AddressList comment=vi address=24.139.96.0/22} on-error {}
 :do {add list=$AddressList comment=vi address=24.227.8.0/23} on-error {}
 :do {add list=$AddressList comment=vi address=24.41.133.0/24} on-error {}
+:do {add list=$AddressList comment=vi address=24.41.151.0/24} on-error {}
+:do {add list=$AddressList comment=vi address=24.41.213.0/24} on-error {}
 :do {add list=$AddressList comment=vi address=24.41.242.0/24} on-error {}
 :do {add list=$AddressList comment=vi address=24.54.232.0/24} on-error {}
 :do {add list=$AddressList comment=vi address=24.55.160.0/24} on-error {}

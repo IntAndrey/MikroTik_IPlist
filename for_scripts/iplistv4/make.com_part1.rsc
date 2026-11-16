@@ -340,13 +340,13 @@
 :do {add list=$AddressList comment=make.com address=13.225.239.9} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.239.94} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.239.95} on-error {}
+:do {add list=$AddressList comment=make.com address=13.225.245.109} on-error {}
+:do {add list=$AddressList comment=make.com address=13.225.245.45} on-error {}
+:do {add list=$AddressList comment=make.com address=13.225.245.46} on-error {}
+:do {add list=$AddressList comment=make.com address=13.225.245.97} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.35.116} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.35.117} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.35.122} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.35.26} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.35.34} on-error {}
 :do {add list=$AddressList comment=make.com address=13.225.35.47} on-error {}
-:do {add list=$AddressList comment=make.com address=13.225.35.50} on-error {}
-:do {add list=$AddressList comment=make.com address=13.225.35.56} on-error {}
-:do {add list=$AddressList comment=make.com address=13.225.35.71} on-error {}
-:do {add list=$AddressList comment=make.com address=13.225.35.72} on-error {}

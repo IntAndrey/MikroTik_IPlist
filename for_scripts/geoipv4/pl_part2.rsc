@@ -1,8 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=pl address=130.41.247.144/28} on-error {}
-:do {add list=$AddressList comment=pl address=130.41.251.128/25} on-error {}
-:do {add list=$AddressList comment=pl address=130.41.32.0/25} on-error {}
 :do {add list=$AddressList comment=pl address=130.41.80.0/26} on-error {}
 :do {add list=$AddressList comment=pl address=130.41.84.128/27} on-error {}
 :do {add list=$AddressList comment=pl address=130.49.105.0/24} on-error {}
@@ -82,6 +79,7 @@
 :do {add list=$AddressList comment=pl address=134.191.194.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=134.191.196.0/22} on-error {}
 :do {add list=$AddressList comment=pl address=134.191.200.0/21} on-error {}
+:do {add list=$AddressList comment=pl address=134.222.115.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=134.231.164.128/25} on-error {}
 :do {add list=$AddressList comment=pl address=134.231.229.128/25} on-error {}
 :do {add list=$AddressList comment=pl address=134.238.133.128/25} on-error {}
@@ -90,8 +88,7 @@
 :do {add list=$AddressList comment=pl address=134.238.223.128/26} on-error {}
 :do {add list=$AddressList comment=pl address=134.238.251.32/27} on-error {}
 :do {add list=$AddressList comment=pl address=134.238.254.32/27} on-error {}
-:do {add list=$AddressList comment=pl address=135.106.16.0/24} on-error {}
-:do {add list=$AddressList comment=pl address=135.106.3.0/24} on-error {}
+:do {add list=$AddressList comment=pl address=134.238.255.128/26} on-error {}
 :do {add list=$AddressList comment=pl address=135.125.153.119/32} on-error {}
 :do {add list=$AddressList comment=pl address=135.130.208.0/23} on-error {}
 :do {add list=$AddressList comment=pl address=135.136.108.0/24} on-error {}
@@ -159,11 +156,11 @@
 :do {add list=$AddressList comment=pl address=139.28.97.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=139.4.139.166/32} on-error {}
 :do {add list=$AddressList comment=pl address=139.45.210.192/26} on-error {}
+:do {add list=$AddressList comment=pl address=139.71.157.240/28} on-error {}
 :do {add list=$AddressList comment=pl address=14.102.224.0/23} on-error {}
 :do {add list=$AddressList comment=pl address=140.101.160.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=140.150.158.0/23} on-error {}
 :do {add list=$AddressList comment=pl address=140.209.238.96/27} on-error {}
-:do {add list=$AddressList comment=pl address=140.225.214.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=140.248.34.160/28} on-error {}
 :do {add list=$AddressList comment=pl address=140.248.34.176/30} on-error {}
 :do {add list=$AddressList comment=pl address=140.248.34.180/31} on-error {}
@@ -350,3 +347,6 @@
 :do {add list=$AddressList comment=pl address=146.59.80.114/32} on-error {}
 :do {add list=$AddressList comment=pl address=146.59.83.0/24} on-error {}
 :do {add list=$AddressList comment=pl address=146.59.86.0/23} on-error {}
+:do {add list=$AddressList comment=pl address=146.59.90.192/29} on-error {}
+:do {add list=$AddressList comment=pl address=146.59.92.171/32} on-error {}
+:do {add list=$AddressList comment=pl address=146.59.92.181/32} on-error {}

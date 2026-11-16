@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=naukri.com address=23.216.154.88} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.154.90} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.154.91} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.154.96} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.154.97} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.154.98} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.154.99} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.155.104} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.155.105} on-error {}
+:do {add list=$AddressList comment=naukri.com address=23.216.155.106} on-error {}
 :do {add list=$AddressList comment=naukri.com address=23.216.155.107} on-error {}
 :do {add list=$AddressList comment=naukri.com address=23.216.155.11} on-error {}
 :do {add list=$AddressList comment=naukri.com address=23.216.155.112} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=naukri.com address=23.44.133.34} on-error {}
 :do {add list=$AddressList comment=naukri.com address=23.44.136.158} on-error {}
 :do {add list=$AddressList comment=naukri.com address=23.44.136.164} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.136.166} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.136.181} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.140.6} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.142.93} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.201.137} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.201.153} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.201.169} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.201.177} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.201.204} on-error {}
-:do {add list=$AddressList comment=naukri.com address=23.44.201.208} on-error {}

@@ -140,6 +140,7 @@
 :do {add list=$AddressList comment=currenttime.tv address=2.20.143.56} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.20.178.219} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.20.178.220} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=2.20.180.156} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.20.180.158} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.20.187.107} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.20.187.40} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=currenttime.tv address=2.22.248.86} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.22.248.95} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=2.22.248.99} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=2.22.251.13} on-error {}

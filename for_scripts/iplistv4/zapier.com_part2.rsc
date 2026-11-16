@@ -309,6 +309,10 @@
 :do {add list=$AddressList comment=zapier.com address=18.154.63.81} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.154.63.85} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.154.63.98} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.155.0.14} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.155.0.29} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.155.0.4} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.155.0.8} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.155.145.104} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.155.145.108} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.155.145.125} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=zapier.com address=18.161.34.8} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.161.34.88} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.161.97.112} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.161.97.39} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.161.97.72} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.161.97.88} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.164.52.106} on-error {}

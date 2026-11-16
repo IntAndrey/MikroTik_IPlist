@@ -1,14 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS46690 address=32.219.219.96/28} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.220.0/22} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.0/25} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.128/28} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.144/29} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.152/30} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.156/32} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.158/31} on-error {}
-:do {add list=$AddressList comment=AS46690 address=32.219.224.160/27} on-error {}
 :do {add list=$AddressList comment=AS46690 address=32.219.224.192/26} on-error {}
 :do {add list=$AddressList comment=AS46690 address=32.219.225.0/24} on-error {}
 :do {add list=$AddressList comment=AS46690 address=32.219.226.0/23} on-error {}
@@ -350,3 +341,12 @@
 :do {add list=$AddressList comment=AS46690 address=32.221.221.0/26} on-error {}
 :do {add list=$AddressList comment=AS46690 address=32.221.221.112/29} on-error {}
 :do {add list=$AddressList comment=AS46690 address=32.221.221.120/30} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.221.124/31} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.221.126/32} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.221.128/25} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.221.64/27} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.221.96/28} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.222.0/23} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.224.0/19} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.24.0/23} on-error {}
+:do {add list=$AddressList comment=AS46690 address=32.221.26.0/24} on-error {}

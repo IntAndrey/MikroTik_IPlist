@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=currenttime.tv address=3.169.28.10} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.28.112} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.28.4} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=3.169.28.77} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=3.170.185.108} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=3.170.185.120} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=currenttime.tv address=80.239.254.21} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=80.239.254.22} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=80.239.254.27} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.254.28} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.254.29} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.254.30} on-error {}

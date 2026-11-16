@@ -75,6 +75,10 @@
 :do {add list=$AddressList comment=deviantart.com address=52.84.50.65} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=52.84.50.83} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=52.84.50.86} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=52.85.154.100} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=52.85.154.128} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=52.85.154.2} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=52.85.154.63} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=52.85.185.123} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=52.85.185.19} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=52.85.185.49} on-error {}
@@ -96,8 +100,12 @@
 :do {add list=$AddressList comment=deviantart.com address=54.192.35.52} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.192.35.89} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.192.97.105} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=54.192.97.20} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=54.192.97.3} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.192.97.39} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=54.192.97.48} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.192.97.61} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=54.192.97.62} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.192.97.72} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.230.114.125} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=54.230.114.38} on-error {}

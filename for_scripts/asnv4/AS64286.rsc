@@ -57,7 +57,6 @@
 :do {add list=$AddressList comment=AS64286 address=149.57.8.0/24} on-error {}
 :do {add list=$AddressList comment=AS64286 address=149.57.81.0/24} on-error {}
 :do {add list=$AddressList comment=AS64286 address=149.57.85.0/24} on-error {}
-:do {add list=$AddressList comment=AS64286 address=149.57.92.0/24} on-error {}
 :do {add list=$AddressList comment=AS64286 address=149.57.96.0/21} on-error {}
 :do {add list=$AddressList comment=AS64286 address=154.6.0.0/23} on-error {}
 :do {add list=$AddressList comment=AS64286 address=154.6.100.0/22} on-error {}

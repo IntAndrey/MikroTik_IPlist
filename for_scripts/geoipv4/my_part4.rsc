@@ -1,9 +1,19 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=my address=154.223.232.0/21} on-error {}
+:do {add list=$AddressList comment=my address=154.223.240.0/20} on-error {}
+:do {add list=$AddressList comment=my address=154.223.42.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.6.148.0/23} on-error {}
+:do {add list=$AddressList comment=my address=154.81.160.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.81.162.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.81.165.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.81.167.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.81.168.0/23} on-error {}
+:do {add list=$AddressList comment=my address=154.81.171.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.83.24.0/24} on-error {}
+:do {add list=$AddressList comment=my address=154.83.65.0/24} on-error {}
 :do {add list=$AddressList comment=my address=154.83.67.0/24} on-error {}
 :do {add list=$AddressList comment=my address=154.89.153.240/32} on-error {}
-:do {add list=$AddressList comment=my address=154.90.38.0/23} on-error {}
-:do {add list=$AddressList comment=my address=154.90.40.0/22} on-error {}
 :do {add list=$AddressList comment=my address=154.90.65.0/24} on-error {}
 :do {add list=$AddressList comment=my address=154.90.67.0/24} on-error {}
 :do {add list=$AddressList comment=my address=154.91.146.0/23} on-error {}
@@ -15,6 +25,8 @@
 :do {add list=$AddressList comment=my address=155.102.32.0/22} on-error {}
 :do {add list=$AddressList comment=my address=155.117.72.0/24} on-error {}
 :do {add list=$AddressList comment=my address=155.181.16.0/20} on-error {}
+:do {add list=$AddressList comment=my address=155.181.71.0/24} on-error {}
+:do {add list=$AddressList comment=my address=155.181.73.0/24} on-error {}
 :do {add list=$AddressList comment=my address=155.181.8.0/21} on-error {}
 :do {add list=$AddressList comment=my address=155.212.32.0/24} on-error {}
 :do {add list=$AddressList comment=my address=155.212.45.0/24} on-error {}
@@ -86,6 +98,7 @@
 :do {add list=$AddressList comment=my address=159.117.201.0/24} on-error {}
 :do {add list=$AddressList comment=my address=159.117.223.0/24} on-error {}
 :do {add list=$AddressList comment=my address=159.153.172.0/24} on-error {}
+:do {add list=$AddressList comment=my address=159.234.179.0/25} on-error {}
 :do {add list=$AddressList comment=my address=159.48.163.219/32} on-error {}
 :do {add list=$AddressList comment=my address=16.12.42.0/23} on-error {}
 :do {add list=$AddressList comment=my address=16.12.44.0/24} on-error {}
@@ -207,6 +220,10 @@
 :do {add list=$AddressList comment=my address=165.154.146.0/23} on-error {}
 :do {add list=$AddressList comment=my address=165.154.148.0/24} on-error {}
 :do {add list=$AddressList comment=my address=165.154.34.0/23} on-error {}
+:do {add list=$AddressList comment=my address=165.204.137.0/25} on-error {}
+:do {add list=$AddressList comment=my address=165.204.137.128/26} on-error {}
+:do {add list=$AddressList comment=my address=165.204.137.192/27} on-error {}
+:do {add list=$AddressList comment=my address=165.204.137.224/28} on-error {}
 :do {add list=$AddressList comment=my address=165.204.138.0/23} on-error {}
 :do {add list=$AddressList comment=my address=165.204.80.0/22} on-error {}
 :do {add list=$AddressList comment=my address=165.220.238.16/28} on-error {}
@@ -238,7 +255,6 @@
 :do {add list=$AddressList comment=my address=167.23.73.16/32} on-error {}
 :do {add list=$AddressList comment=my address=167.82.235.0/24} on-error {}
 :do {add list=$AddressList comment=my address=168.113.53.0/24} on-error {}
-:do {add list=$AddressList comment=my address=168.113.75.0/24} on-error {}
 :do {add list=$AddressList comment=my address=168.144.37.97/32} on-error {}
 :do {add list=$AddressList comment=my address=168.149.179.0/26} on-error {}
 :do {add list=$AddressList comment=my address=168.93.198.0/24} on-error {}
@@ -288,6 +304,7 @@
 :do {add list=$AddressList comment=my address=173.232.63.0/24} on-error {}
 :do {add list=$AddressList comment=my address=173.239.200.128/25} on-error {}
 :do {add list=$AddressList comment=my address=173.239.236.0/24} on-error {}
+:do {add list=$AddressList comment=my address=173.244.112.0/29} on-error {}
 :do {add list=$AddressList comment=my address=173.244.55.0/28} on-error {}
 :do {add list=$AddressList comment=my address=175.100.200.0/24} on-error {}
 :do {add list=$AddressList comment=my address=175.136.0.0/13} on-error {}
@@ -333,20 +350,3 @@
 :do {add list=$AddressList comment=my address=183.78.0.0/17} on-error {}
 :do {add list=$AddressList comment=my address=183.78.168.0/22} on-error {}
 :do {add list=$AddressList comment=my address=183.81.160.0/21} on-error {}
-:do {add list=$AddressList comment=my address=183.81.224.0/24} on-error {}
-:do {add list=$AddressList comment=my address=183.90.186.0/23} on-error {}
-:do {add list=$AddressList comment=my address=184.28.140.0/22} on-error {}
-:do {add list=$AddressList comment=my address=184.29.96.0/23} on-error {}
-:do {add list=$AddressList comment=my address=185.112.134.11/32} on-error {}
-:do {add list=$AddressList comment=my address=185.112.134.192/26} on-error {}
-:do {add list=$AddressList comment=my address=185.128.227.0/24} on-error {}
-:do {add list=$AddressList comment=my address=185.193.164.0/24} on-error {}
-:do {add list=$AddressList comment=my address=185.196.0.0/24} on-error {}
-:do {add list=$AddressList comment=my address=185.213.250.0/24} on-error {}
-:do {add list=$AddressList comment=my address=185.237.255.128/25} on-error {}
-:do {add list=$AddressList comment=my address=185.24.232.24/29} on-error {}
-:do {add list=$AddressList comment=my address=185.24.234.120/29} on-error {}
-:do {add list=$AddressList comment=my address=185.24.235.120/29} on-error {}
-:do {add list=$AddressList comment=my address=185.246.239.192/26} on-error {}
-:do {add list=$AddressList comment=my address=185.251.23.0/24} on-error {}
-:do {add list=$AddressList comment=my address=185.77.164.128/25} on-error {}

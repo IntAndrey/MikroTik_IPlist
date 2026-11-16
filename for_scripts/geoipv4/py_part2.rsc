@@ -46,9 +46,8 @@
 :do {add list=$AddressList comment=py address=34.100.32.0/22} on-error {}
 :do {add list=$AddressList comment=py address=34.100.60.0/23} on-error {}
 :do {add list=$AddressList comment=py address=37.230.48.0/24} on-error {}
-:do {add list=$AddressList comment=py address=37.230.51.0/24} on-error {}
-:do {add list=$AddressList comment=py address=37.230.53.0/24} on-error {}
-:do {add list=$AddressList comment=py address=37.230.54.0/23} on-error {}
+:do {add list=$AddressList comment=py address=37.230.50.0/23} on-error {}
+:do {add list=$AddressList comment=py address=37.230.52.0/22} on-error {}
 :do {add list=$AddressList comment=py address=37.230.56.0/22} on-error {}
 :do {add list=$AddressList comment=py address=37.230.63.0/24} on-error {}
 :do {add list=$AddressList comment=py address=38.111.98.0/24} on-error {}

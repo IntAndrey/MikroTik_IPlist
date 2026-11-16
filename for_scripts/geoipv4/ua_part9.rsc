@@ -1,9 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=ua address=195.74.67.0/24} on-error {}
-:do {add list=$AddressList comment=ua address=195.74.72.0/24} on-error {}
-:do {add list=$AddressList comment=ua address=195.78.100.0/23} on-error {}
-:do {add list=$AddressList comment=ua address=195.78.112.0/23} on-error {}
 :do {add list=$AddressList comment=ua address=195.78.244.0/22} on-error {}
 :do {add list=$AddressList comment=ua address=195.78.252.0/22} on-error {}
 :do {add list=$AddressList comment=ua address=195.78.38.0/23} on-error {}
@@ -69,7 +65,11 @@
 :do {add list=$AddressList comment=ua address=204.155.246.240/32} on-error {}
 :do {add list=$AddressList comment=ua address=204.155.249.86/32} on-error {}
 :do {add list=$AddressList comment=ua address=204.155.250.29/32} on-error {}
+:do {add list=$AddressList comment=ua address=204.187.168.0/24} on-error {}
+:do {add list=$AddressList comment=ua address=204.187.171.0/24} on-error {}
+:do {add list=$AddressList comment=ua address=204.187.172.0/22} on-error {}
 :do {add list=$AddressList comment=ua address=204.187.248.0/23} on-error {}
+:do {add list=$AddressList comment=ua address=206.127.217.0/24} on-error {}
 :do {add list=$AddressList comment=ua address=207.211.213.0/24} on-error {}
 :do {add list=$AddressList comment=ua address=208.116.210.248/29} on-error {}
 :do {add list=$AddressList comment=ua address=208.127.100.225/32} on-error {}
@@ -206,7 +206,7 @@
 :do {add list=$AddressList comment=ua address=212.86.103.0/24} on-error {}
 :do {add list=$AddressList comment=ua address=212.86.110.0/23} on-error {}
 :do {add list=$AddressList comment=ua address=212.86.112.0/23} on-error {}
-:do {add list=$AddressList comment=ua address=212.86.116.0/22} on-error {}
+:do {add list=$AddressList comment=ua address=212.86.116.0/23} on-error {}
 :do {add list=$AddressList comment=ua address=212.86.124.0/24} on-error {}
 :do {add list=$AddressList comment=ua address=212.86.224.0/19} on-error {}
 :do {add list=$AddressList comment=ua address=212.86.97.0/24} on-error {}

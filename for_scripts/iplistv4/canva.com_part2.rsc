@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=canva.com address=52.85.118.117} on-error {}
+:do {add list=$AddressList comment=canva.com address=52.85.118.125} on-error {}
+:do {add list=$AddressList comment=canva.com address=52.85.154.3} on-error {}
+:do {add list=$AddressList comment=canva.com address=52.85.154.31} on-error {}
+:do {add list=$AddressList comment=canva.com address=52.85.154.46} on-error {}
+:do {add list=$AddressList comment=canva.com address=52.85.154.99} on-error {}
+:do {add list=$AddressList comment=canva.com address=54.192.100.112} on-error {}
+:do {add list=$AddressList comment=canva.com address=54.192.100.121} on-error {}
 :do {add list=$AddressList comment=canva.com address=54.192.100.60} on-error {}
 :do {add list=$AddressList comment=canva.com address=54.192.100.61} on-error {}
 :do {add list=$AddressList comment=canva.com address=54.192.138.102} on-error {}

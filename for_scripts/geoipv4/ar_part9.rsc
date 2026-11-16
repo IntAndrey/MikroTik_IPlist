@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ar address=208.127.21.0/32} on-error {}
+:do {add list=$AddressList comment=ar address=208.127.21.127/32} on-error {}
 :do {add list=$AddressList comment=ar address=208.127.21.128/32} on-error {}
 :do {add list=$AddressList comment=ar address=208.127.21.255/32} on-error {}
 :do {add list=$AddressList comment=ar address=208.127.22.0/25} on-error {}
@@ -21,6 +23,7 @@
 :do {add list=$AddressList comment=ar address=209.61.34.0/24} on-error {}
 :do {add list=$AddressList comment=ar address=209.61.4.0/22} on-error {}
 :do {add list=$AddressList comment=ar address=209.99.224.0/20} on-error {}
+:do {add list=$AddressList comment=ar address=212.212.117.0/24} on-error {}
 :do {add list=$AddressList comment=ar address=213.156.255.2/32} on-error {}
 :do {add list=$AddressList comment=ar address=213.159.137.100/30} on-error {}
 :do {add list=$AddressList comment=ar address=216.239.33.0/29} on-error {}
@@ -168,6 +171,7 @@
 :do {add list=$AddressList comment=ar address=38.188.228.0/22} on-error {}
 :do {add list=$AddressList comment=ar address=38.19.102.0/23} on-error {}
 :do {add list=$AddressList comment=ar address=38.19.107.0/24} on-error {}
+:do {add list=$AddressList comment=ar address=38.19.112.0/20} on-error {}
 :do {add list=$AddressList comment=ar address=38.19.58.0/24} on-error {}
 :do {add list=$AddressList comment=ar address=38.19.90.0/23} on-error {}
 :do {add list=$AddressList comment=ar address=38.191.33.0/24} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=ar address=45.170.212.0/22} on-error {}
 :do {add list=$AddressList comment=ar address=45.170.40.0/22} on-error {}
 :do {add list=$AddressList comment=ar address=45.170.8.0/22} on-error {}
-:do {add list=$AddressList comment=ar address=45.171.112.0/22} on-error {}
-:do {add list=$AddressList comment=ar address=45.171.132.0/22} on-error {}
-:do {add list=$AddressList comment=ar address=45.171.224.0/22} on-error {}
-:do {add list=$AddressList comment=ar address=45.171.36.0/22} on-error {}

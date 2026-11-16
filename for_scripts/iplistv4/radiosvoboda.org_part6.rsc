@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=radiosvoboda.org address=23.201.29.40} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.201.29.80} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.201.43.138} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.202.230.198} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.202.230.223} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.203.134.233} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.203.134.241} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.203.49.24} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.203.49.67} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.203.61.136} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.203.61.140} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.203.61.73} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.203.61.84} on-error {}
@@ -280,6 +290,8 @@
 :do {add list=$AddressList comment=radiosvoboda.org address=23.36.79.170} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.36.79.26} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.36.79.9} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.37.226.208} on-error {}
+:do {add list=$AddressList comment=radiosvoboda.org address=23.37.226.234} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.38.108.151} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.38.108.154} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.38.108.163} on-error {}
@@ -338,15 +350,3 @@
 :do {add list=$AddressList comment=radiosvoboda.org address=23.48.165.77} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.48.165.86} on-error {}
 :do {add list=$AddressList comment=radiosvoboda.org address=23.48.165.95} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.100} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.106} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.133} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.135} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.141} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.143} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.144} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.146} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.203.147} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.224.109} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.224.110} on-error {}
-:do {add list=$AddressList comment=radiosvoboda.org address=23.48.32.133} on-error {}

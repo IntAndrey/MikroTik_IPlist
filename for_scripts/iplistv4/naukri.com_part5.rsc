@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=naukri.com address=143.204.160.74} on-error {}
+:do {add list=$AddressList comment=naukri.com address=143.204.160.83} on-error {}
+:do {add list=$AddressList comment=naukri.com address=143.204.160.92} on-error {}
+:do {add list=$AddressList comment=naukri.com address=143.204.181.119} on-error {}
+:do {add list=$AddressList comment=naukri.com address=143.204.181.127} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.181.22} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.181.24} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.181.29} on-error {}
@@ -282,6 +287,7 @@
 :do {add list=$AddressList comment=naukri.com address=18.141.34.77} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.141.35.156} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.141.51.83} on-error {}
+:do {add list=$AddressList comment=naukri.com address=18.141.6.193} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.141.61.192} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.141.63.176} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.141.68.150} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=naukri.com address=18.154.161.70} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.154.161.74} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.154.161.87} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.161.89} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.161.93} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.22.116} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.22.118} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.22.12} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.22.123} on-error {}

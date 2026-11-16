@@ -126,6 +126,7 @@
 :do {add list=$AddressList comment=pixiv.net address=13.35.202.93} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.250.102.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.250.110.121} on-error {}
+:do {add list=$AddressList comment=pixiv.net address=142.250.145.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.250.150.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.250.153.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.250.154.121} on-error {}
@@ -196,6 +197,7 @@
 :do {add list=$AddressList comment=pixiv.net address=142.251.209.19} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.251.209.51} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.251.27.121} on-error {}
+:do {add list=$AddressList comment=pixiv.net address=142.251.31.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.251.36.179} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.251.36.211} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=142.251.36.243} on-error {}
@@ -264,6 +266,7 @@
 :do {add list=$AddressList comment=pixiv.net address=172.217.23.243} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=172.217.23.51} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=172.217.23.83} on-error {}
+:do {add list=$AddressList comment=pixiv.net address=172.217.79.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=172.253.130.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=172.253.152.121} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=172.64.145.17} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=pixiv.net address=18.244.102.98} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=18.244.124.124} on-error {}
 :do {add list=$AddressList comment=pixiv.net address=18.244.124.125} on-error {}
-:do {add list=$AddressList comment=pixiv.net address=18.244.124.65} on-error {}
-:do {add list=$AddressList comment=pixiv.net address=18.244.124.82} on-error {}
-:do {add list=$AddressList comment=pixiv.net address=18.244.146.118} on-error {}

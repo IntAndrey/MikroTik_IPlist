@@ -105,6 +105,7 @@
 :do {add list=$AddressList comment=tiktok.com address=118.128.0.0/9} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=119.16.0.0/12} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=119.160.0.0/11} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=119.240.0.0/12} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=119.32.0.0/11} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=119.64.0.0/10} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=120.0.0.0/8} on-error {}
@@ -225,7 +226,7 @@
 :do {add list=$AddressList comment=tiktok.com address=172.217.33.0/24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.217.34.0/24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.217.40.0/24} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=172.217.96.217/32} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=172.217.96.0/24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.224.0.0/12} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.1.0/24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.11.0/24} on-error {}
@@ -234,6 +235,7 @@
 :do {add list=$AddressList comment=tiktok.com address=172.253.215.30/32} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.216.0/23} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.228.0/24} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=172.253.231.220/32} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.237.0/24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.7.219/32} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=172.253.92.0/24} on-error {}
@@ -336,6 +338,7 @@
 :do {add list=$AddressList comment=tiktok.com address=190.96.0.0/14} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=192.133.76.0/22} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=192.169.96.0/19} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=192.178.0.0/15} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=192.254.80.0/20} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=192.46.224.0/20} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=193.108.152.0/22} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=tiktok.com address=195.174.0.0/15} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=195.181.162.0/24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=195.181.166.0/24} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=195.181.168.0/23} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=195.181.172.0/23} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=195.181.174.0/23} on-error {}

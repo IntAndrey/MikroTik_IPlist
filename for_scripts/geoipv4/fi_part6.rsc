@@ -1,15 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=fi address=195.211.16.0/22} on-error {}
-:do {add list=$AddressList comment=fi address=195.218.64.0/19} on-error {}
-:do {add list=$AddressList comment=fi address=195.219.197.111/32} on-error {}
-:do {add list=$AddressList comment=fi address=195.222.26.0/29} on-error {}
-:do {add list=$AddressList comment=fi address=195.222.26.16/29} on-error {}
-:do {add list=$AddressList comment=fi address=195.222.26.24/31} on-error {}
-:do {add list=$AddressList comment=fi address=195.225.176.0/22} on-error {}
-:do {add list=$AddressList comment=fi address=195.226.202.0/24} on-error {}
-:do {add list=$AddressList comment=fi address=195.226.92.0/24} on-error {}
-:do {add list=$AddressList comment=fi address=195.230.23.0/24} on-error {}
 :do {add list=$AddressList comment=fi address=195.234.135.0/24} on-error {}
 :do {add list=$AddressList comment=fi address=195.234.142.0/24} on-error {}
 :do {add list=$AddressList comment=fi address=195.234.196.0/22} on-error {}
@@ -350,3 +340,13 @@
 :do {add list=$AddressList comment=fi address=212.83.96.0/19} on-error {}
 :do {add list=$AddressList comment=fi address=212.86.0.0/19} on-error {}
 :do {add list=$AddressList comment=fi address=212.87.222.0/24} on-error {}
+:do {add list=$AddressList comment=fi address=212.90.64.0/19} on-error {}
+:do {add list=$AddressList comment=fi address=212.94.64.0/19} on-error {}
+:do {add list=$AddressList comment=fi address=213.108.1.0/24} on-error {}
+:do {add list=$AddressList comment=fi address=213.108.23.0/24} on-error {}
+:do {add list=$AddressList comment=fi address=213.111.182.0/24} on-error {}
+:do {add list=$AddressList comment=fi address=213.130.224.0/19} on-error {}
+:do {add list=$AddressList comment=fi address=213.132.109.56/29} on-error {}
+:do {add list=$AddressList comment=fi address=213.132.115.192/26} on-error {}
+:do {add list=$AddressList comment=fi address=213.132.118.56/29} on-error {}
+:do {add list=$AddressList comment=fi address=213.132.209.56/29} on-error {}

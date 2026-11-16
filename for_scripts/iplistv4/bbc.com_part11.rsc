@@ -1,5 +1,24 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=bbc.com address=54.194.152.78} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.169.78} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.172.230} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.184.182} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.187.70} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.189.225} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.197.27} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.207.137} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.211.127} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.217.241} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.227.216} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.228.16} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.228.208} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.244.230} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.254.167} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.29.16} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.39.103} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.51.5} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.194.58.253} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.194.59.151} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.194.72.208} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.194.74.41} on-error {}
@@ -67,6 +86,7 @@
 :do {add list=$AddressList comment=bbc.com address=54.220.141.215} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.220.145.120} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.220.153.88} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.220.158.173} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.220.162.47} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.220.168.91} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.220.175.72} on-error {}
@@ -102,6 +122,7 @@
 :do {add list=$AddressList comment=bbc.com address=54.228.205.176} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.228.212.181} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.228.234.243} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.228.237.240} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.228.24.55} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.228.26.211} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.228.31.211} on-error {}
@@ -216,6 +237,7 @@
 :do {add list=$AddressList comment=bbc.com address=54.72.18.66} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.72.186.243} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.72.189.255} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.72.205.172} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.72.22.195} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.72.221.11} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.72.221.207} on-error {}
@@ -239,6 +261,7 @@
 :do {add list=$AddressList comment=bbc.com address=54.73.11.174} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.73.111.43} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.73.131.51} on-error {}
+:do {add list=$AddressList comment=bbc.com address=54.73.145.149} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.73.157.246} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.73.194.49} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.73.20.109} on-error {}
@@ -327,26 +350,3 @@
 :do {add list=$AddressList comment=bbc.com address=54.76.46.62} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.76.56.98} on-error {}
 :do {add list=$AddressList comment=bbc.com address=54.76.59.53} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.76.62.210} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.76.67.198} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.76.67.222} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.76.71.217} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.76.90.255} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.76.97.201} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.1.226} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.104.171} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.105.199} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.107.156} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.118.18} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.118.244} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.121.113} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.124.138} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.125.13} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.125.196} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.132.64} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.149.150} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.153.255} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.156.95} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.167.190} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.169.48} on-error {}
-:do {add list=$AddressList comment=bbc.com address=54.77.175.237} on-error {}

@@ -226,6 +226,7 @@
 :do {add list=$AddressList comment=facebook.com address=157.240.241.37} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.241.39} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.242.40} on-error {}
+:do {add list=$AddressList comment=facebook.com address=157.240.243.14} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.243.41} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.244.41} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.245.41} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=facebook.com address=157.240.9.200} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.9.23} on-error {}
 :do {add list=$AddressList comment=facebook.com address=157.240.9.33} on-error {}
-:do {add list=$AddressList comment=facebook.com address=157.240.9.34} on-error {}

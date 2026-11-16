@@ -1,8 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=be address=136.234.237.0/24} on-error {}
-:do {add list=$AddressList comment=be address=136.238.196.0/24} on-error {}
-:do {add list=$AddressList comment=be address=136.77.0.0/17} on-error {}
 :do {add list=$AddressList comment=be address=136.84.0.0/16} on-error {}
 :do {add list=$AddressList comment=be address=136.91.0.0/16} on-error {}
 :do {add list=$AddressList comment=be address=136.94.0.0/16} on-error {}
@@ -21,6 +18,7 @@
 :do {add list=$AddressList comment=be address=139.28.164.0/22} on-error {}
 :do {add list=$AddressList comment=be address=139.28.192.0/22} on-error {}
 :do {add list=$AddressList comment=be address=139.28.7.0/24} on-error {}
+:do {add list=$AddressList comment=be address=139.71.158.0/28} on-error {}
 :do {add list=$AddressList comment=be address=139.90.0.0/16} on-error {}
 :do {add list=$AddressList comment=be address=140.209.229.128/25} on-error {}
 :do {add list=$AddressList comment=be address=140.209.231.128/26} on-error {}
@@ -127,7 +125,6 @@
 :do {add list=$AddressList comment=be address=146.175.0.0/16} on-error {}
 :do {add list=$AddressList comment=be address=146.185.48.0/21} on-error {}
 :do {add list=$AddressList comment=be address=146.19.11.0/24} on-error {}
-:do {add list=$AddressList comment=be address=146.19.187.0/24} on-error {}
 :do {add list=$AddressList comment=be address=146.70.123.0/30} on-error {}
 :do {add list=$AddressList comment=be address=146.70.123.128/25} on-error {}
 :do {add list=$AddressList comment=be address=146.70.123.16/28} on-error {}
@@ -350,3 +347,6 @@
 :do {add list=$AddressList comment=be address=150.171.80.28/30} on-error {}
 :do {add list=$AddressList comment=be address=150.171.80.48/30} on-error {}
 :do {add list=$AddressList comment=be address=150.228.116.0/23} on-error {}
+:do {add list=$AddressList comment=be address=150.251.0.0/24} on-error {}
+:do {add list=$AddressList comment=be address=150.251.2.0/23} on-error {}
+:do {add list=$AddressList comment=be address=150.251.4.0/22} on-error {}

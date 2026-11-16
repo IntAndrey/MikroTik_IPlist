@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS7018 address=99.101.251.240/32} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.101.251.242/31} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.101.251.244/30} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.101.251.248/29} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.101.252.0/22} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.102.0.0/15} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.104.0.0/16} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.105.0.0/17} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.105.192.0/20} on-error {}
@@ -67,7 +73,19 @@
 :do {add list=$AddressList comment=AS7018 address=99.109.104.0/21} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.109.112.0/20} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.109.128.0/17} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.109.64.0/19} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.64.0/20} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.80.0/21} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.88.0/23} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.0/25} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.128/28} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.144/29} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.152/30} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.157/32} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.158/31} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.160/27} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.90.192/26} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.91.0/24} on-error {}
+:do {add list=$AddressList comment=AS7018 address=99.109.92.0/22} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.109.96.0/23} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.109.98.0/25} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.109.98.128/27} on-error {}
@@ -332,21 +350,3 @@
 :do {add list=$AddressList comment=AS7018 address=99.127.146.128/25} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.127.146.64/30} on-error {}
 :do {add list=$AddressList comment=AS7018 address=99.127.146.68/31} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.146.71/32} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.146.72/29} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.146.80/28} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.146.96/27} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.147.0/24} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.148.0/22} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.152.0/21} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.16.0/22} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.160.0/21} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.168.0/22} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.172.0/23} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.174.0/24} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.175.0/26} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.175.128/25} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.175.64/28} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.175.80/29} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.175.88/30} on-error {}
-:do {add list=$AddressList comment=AS7018 address=99.127.175.92/31} on-error {}

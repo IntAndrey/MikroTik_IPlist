@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ie address=199.65.245.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=199.65.49.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=2.17.172.0/22} on-error {}
+:do {add list=$AddressList comment=ie address=2.18.236.0/22} on-error {}
+:do {add list=$AddressList comment=ie address=2.19.176.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=2.19.60.0/22} on-error {}
+:do {add list=$AddressList comment=ie address=2.22.227.0/24} on-error {}
+:do {add list=$AddressList comment=ie address=2.57.24.0/22} on-error {}
+:do {add list=$AddressList comment=ie address=2.58.180.0/22} on-error {}
+:do {add list=$AddressList comment=ie address=2.59.104.0/22} on-error {}
 :do {add list=$AddressList comment=ie address=20.105.0.0/17} on-error {}
 :do {add list=$AddressList comment=ie address=20.107.128.0/17} on-error {}
 :do {add list=$AddressList comment=ie address=20.123.0.0/17} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=ie address=212.222.178.64/29} on-error {}
 :do {add list=$AddressList comment=ie address=212.222.179.168/29} on-error {}
 :do {add list=$AddressList comment=ie address=212.222.182.22/32} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.193.196/30} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.194.8/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.197.112/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.197.192/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.197.80/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.199.168/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.199.200/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.199.80/29} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.199.96/28} on-error {}
-:do {add list=$AddressList comment=ie address=212.222.20.144/29} on-error {}

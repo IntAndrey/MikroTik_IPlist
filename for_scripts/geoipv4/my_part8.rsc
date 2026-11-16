@@ -1,5 +1,20 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=my address=67.220.135.232/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.136.200/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.137.16/30} on-error {}
+:do {add list=$AddressList comment=my address=67.220.137.208/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.137.8/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.138.48/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.140.144/28} on-error {}
+:do {add list=$AddressList comment=my address=67.220.140.180/30} on-error {}
+:do {add list=$AddressList comment=my address=67.220.140.56/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.141.168/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.141.48/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.141.80/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.142.224/30} on-error {}
+:do {add list=$AddressList comment=my address=67.220.142.88/29} on-error {}
+:do {add list=$AddressList comment=my address=67.220.144.232/29} on-error {}
 :do {add list=$AddressList comment=my address=67.220.147.24/29} on-error {}
 :do {add list=$AddressList comment=my address=67.220.148.128/25} on-error {}
 :do {add list=$AddressList comment=my address=67.220.148.4/30} on-error {}
@@ -74,6 +89,8 @@
 :do {add list=$AddressList comment=my address=76.13.208.0/20} on-error {}
 :do {add list=$AddressList comment=my address=76.223.170.32/28} on-error {}
 :do {add list=$AddressList comment=my address=77.111.108.0/24} on-error {}
+:do {add list=$AddressList comment=my address=78.105.113.0/24} on-error {}
+:do {add list=$AddressList comment=my address=78.105.115.0/24} on-error {}
 :do {add list=$AddressList comment=my address=78.136.253.0/24} on-error {}
 :do {add list=$AddressList comment=my address=79.110.239.128/26} on-error {}
 :do {add list=$AddressList comment=my address=8.222.48.0/20} on-error {}

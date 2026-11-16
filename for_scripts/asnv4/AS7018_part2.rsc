@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS7018 address=104.179.11.136/29} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.11.144/28} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.11.160/27} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.11.192/26} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.112.0/20} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.12.0/22} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.128.0/18} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.16.0/22} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.192.0/19} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.20.0/26} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.20.128/25} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.179.20.64/28} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.179.20.80/32} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.179.20.82/31} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.179.20.84/30} on-error {}
@@ -219,12 +231,11 @@
 :do {add list=$AddressList comment=AS7018 address=104.186.72.0/21} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.186.80.0/20} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.186.96.0/19} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.0.0/22} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.187.0.0/18} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.100.0/22} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.104.0/21} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.112.0/20} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.128.0/19} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.16.0/20} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.160.0/20} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.176.0/21} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.184.0/22} on-error {}
@@ -239,19 +250,7 @@
 :do {add list=$AddressList comment=AS7018 address=104.187.190.96/27} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.191.0/24} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.192.0/18} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.32.0/19} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.4.0/23} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.6.0/24} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.64.0/19} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.0/26} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.128/25} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.64/31} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.66/32} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.68/30} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.72/29} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.80/28} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.7.96/27} on-error {}
-:do {add list=$AddressList comment=AS7018 address=104.187.8.0/21} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.96.0/24} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.97.0/25} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.187.97.128/27} on-error {}
@@ -350,3 +349,4 @@
 :do {add list=$AddressList comment=AS7018 address=104.190.16.0/21} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.190.160.0/19} on-error {}
 :do {add list=$AddressList comment=AS7018 address=104.190.192.0/18} on-error {}
+:do {add list=$AddressList comment=AS7018 address=104.190.2.0/23} on-error {}
