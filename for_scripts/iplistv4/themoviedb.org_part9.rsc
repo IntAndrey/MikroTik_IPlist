@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=themoviedb.org address=40.99.214.136} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=40.99.214.152} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.214.40} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.214.56} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.215.104} on-error {}
@@ -10,6 +12,7 @@
 :do {add list=$AddressList comment=themoviedb.org address=40.99.215.72} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.215.8} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.215.88} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=40.99.217.104} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.217.120} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.217.136} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.217.152} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=themoviedb.org address=52.96.97.168} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=52.96.97.184} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=52.97.102.120} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=52.97.105.168} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=52.97.105.184} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=52.97.105.200} on-error {}

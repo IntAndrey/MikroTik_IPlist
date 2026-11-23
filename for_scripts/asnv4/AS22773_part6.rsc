@@ -1,6 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS22773 address=68.0.46.0/23} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.0.48.0/20} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.0.64.0/18} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.1.0.0/17} on-error {}
@@ -210,7 +209,12 @@
 :do {add list=$AddressList comment=AS22773 address=68.101.128.0/19} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.101.160.0/24} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.101.161.0/25} on-error {}
-:do {add list=$AddressList comment=AS22773 address=68.101.161.128/26} on-error {}
+:do {add list=$AddressList comment=AS22773 address=68.101.161.128/27} on-error {}
+:do {add list=$AddressList comment=AS22773 address=68.101.161.160/30} on-error {}
+:do {add list=$AddressList comment=AS22773 address=68.101.161.164/31} on-error {}
+:do {add list=$AddressList comment=AS22773 address=68.101.161.167/32} on-error {}
+:do {add list=$AddressList comment=AS22773 address=68.101.161.168/29} on-error {}
+:do {add list=$AddressList comment=AS22773 address=68.101.161.176/28} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.101.161.193/32} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.101.161.194/31} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.101.161.196/30} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=AS22773 address=68.107.155.80/31} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.107.155.82/32} on-error {}
 :do {add list=$AddressList comment=AS22773 address=68.107.155.84/30} on-error {}
-:do {add list=$AddressList comment=AS22773 address=68.107.155.88/29} on-error {}
-:do {add list=$AddressList comment=AS22773 address=68.107.155.96/27} on-error {}
-:do {add list=$AddressList comment=AS22773 address=68.107.156.0/22} on-error {}
-:do {add list=$AddressList comment=AS22773 address=68.107.160.0/19} on-error {}

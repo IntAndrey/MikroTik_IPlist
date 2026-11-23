@@ -97,6 +97,7 @@
 :do {add list=$AddressList comment=naukri.com address=13.251.249.251} on-error {}
 :do {add list=$AddressList comment=naukri.com address=13.251.250.211} on-error {}
 :do {add list=$AddressList comment=naukri.com address=13.251.254.138} on-error {}
+:do {add list=$AddressList comment=naukri.com address=13.251.255.41} on-error {}
 :do {add list=$AddressList comment=naukri.com address=13.251.29.0} on-error {}
 :do {add list=$AddressList comment=naukri.com address=13.251.3.1} on-error {}
 :do {add list=$AddressList comment=naukri.com address=13.251.32.196} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=naukri.com address=143.204.160.12} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.160.129} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.160.45} on-error {}
-:do {add list=$AddressList comment=naukri.com address=143.204.160.67} on-error {}

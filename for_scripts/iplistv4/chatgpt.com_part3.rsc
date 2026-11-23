@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=chatgpt.com address=52.168.117.169} on-error {}
+:do {add list=$AddressList comment=chatgpt.com address=52.168.117.170} on-error {}
+:do {add list=$AddressList comment=chatgpt.com address=52.168.117.171} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=52.168.117.173} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=52.168.117.174} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=52.168.117.175} on-error {}

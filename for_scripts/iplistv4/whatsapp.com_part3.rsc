@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=whatsapp.com address=181.177.219.164} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=181.188.207.34} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=181.188.207.98} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=181.30.193.162} on-error {}
@@ -33,6 +34,7 @@
 :do {add list=$AddressList comment=whatsapp.com address=185.191.55.98} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=185.2.99.34} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=185.27.106.97} on-error {}
+:do {add list=$AddressList comment=whatsapp.com address=185.27.106.99} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=185.47.188.98} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=185.48.240.162} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=185.54.255.162} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=whatsapp.com address=200.28.10.33} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=200.29.39.34} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=200.29.39.97} on-error {}
-:do {add list=$AddressList comment=whatsapp.com address=200.29.43.33} on-error {}
-:do {add list=$AddressList comment=whatsapp.com address=200.32.201.97} on-error {}

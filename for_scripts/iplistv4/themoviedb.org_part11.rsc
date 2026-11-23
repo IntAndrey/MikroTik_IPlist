@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=themoviedb.org address=52.98.228.56} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.104} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.120} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.136} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.152} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.168} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.184} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.216} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.248} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=52.98.229.8} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=52.98.229.88} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=52.98.23.248} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=52.98.230.24} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=themoviedb.org address=65.9.46.32} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=65.9.46.33} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=65.9.46.42} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.53} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.64} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.78} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.79} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.85} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.90} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.46.91} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.62.106} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.62.109} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=65.9.62.28} on-error {}

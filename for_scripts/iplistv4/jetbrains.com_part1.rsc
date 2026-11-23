@@ -94,6 +94,7 @@
 :do {add list=$AddressList comment=jetbrains.com address=108.131.198.9} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.131.204.87} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.131.236.217} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=108.131.239.187} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.131.76.137} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.100.248} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.107.76} on-error {}
@@ -109,6 +110,7 @@
 :do {add list=$AddressList comment=jetbrains.com address=108.132.209.132} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.213.233} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.219.114} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=108.132.219.158} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.231.20} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.235.245} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.132.244.253} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=jetbrains.com address=108.138.51.39} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.138.51.4} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=108.138.51.40} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=108.138.51.41} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=108.138.51.42} on-error {}

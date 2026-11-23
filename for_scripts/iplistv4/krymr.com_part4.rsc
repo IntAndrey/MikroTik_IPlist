@@ -73,6 +73,9 @@
 :do {add list=$AddressList comment=krymr.com address=2.19.193.48} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.193.56} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.193.9} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.19.194.11} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.19.194.24} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.19.194.49} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.197.123} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.197.90} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.197.96} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=krymr.com address=23.192.36.46} on-error {}
 :do {add list=$AddressList comment=krymr.com address=23.192.36.51} on-error {}
 :do {add list=$AddressList comment=krymr.com address=23.192.46.18} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.46.67} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.46.75} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.47.104} on-error {}

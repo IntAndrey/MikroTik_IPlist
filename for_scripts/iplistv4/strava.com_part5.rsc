@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=strava.com address=18.239.94.92} on-error {}
+:do {add list=$AddressList comment=strava.com address=18.244.102.102} on-error {}
+:do {add list=$AddressList comment=strava.com address=18.244.102.104} on-error {}
+:do {add list=$AddressList comment=strava.com address=18.244.102.110} on-error {}
+:do {add list=$AddressList comment=strava.com address=18.244.102.122} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.244.102.123} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.244.102.2} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.244.102.42} on-error {}
@@ -302,6 +307,7 @@
 :do {add list=$AddressList comment=strava.com address=18.67.240.4} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.67.240.90} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.67.240.97} on-error {}
+:do {add list=$AddressList comment=strava.com address=184.192.106.240} on-error {}
 :do {add list=$AddressList comment=strava.com address=184.192.146.32} on-error {}
 :do {add list=$AddressList comment=strava.com address=184.197.98.166} on-error {}
 :do {add list=$AddressList comment=strava.com address=184.73.197.206} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=23.22.229.58} on-error {}
 :do {add list=$AddressList comment=strava.com address=23.22.234.161} on-error {}
 :do {add list=$AddressList comment=strava.com address=23.22.73.87} on-error {}
-:do {add list=$AddressList comment=strava.com address=23.227.38.74} on-error {}
-:do {add list=$AddressList comment=strava.com address=23.23.119.50} on-error {}
-:do {add list=$AddressList comment=strava.com address=23.23.177.236} on-error {}
-:do {add list=$AddressList comment=strava.com address=3.160.132.102} on-error {}
-:do {add list=$AddressList comment=strava.com address=3.160.132.105} on-error {}
-:do {add list=$AddressList comment=strava.com address=3.160.132.107} on-error {}

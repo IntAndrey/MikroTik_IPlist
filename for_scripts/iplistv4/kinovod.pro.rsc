@@ -5,4 +5,5 @@
 :do {add list=$AddressList comment=kinovod.pro address=185.93.104.177} on-error {}
 :do {add list=$AddressList comment=kinovod.pro address=188.40.132.87} on-error {}
 :do {add list=$AddressList comment=kinovod.pro address=38.180.161.84} on-error {}
+:do {add list=$AddressList comment=kinovod.pro address=80.82.65.36} on-error {}
 :do {add list=$AddressList comment=kinovod.pro address=81.17.19.7} on-error {}

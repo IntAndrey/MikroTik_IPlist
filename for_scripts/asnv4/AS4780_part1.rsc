@@ -12,7 +12,6 @@
 :do {add list=$AddressList comment=AS4780 address=106.104.228.0/22} on-error {}
 :do {add list=$AddressList comment=AS4780 address=106.104.232.0/22} on-error {}
 :do {add list=$AddressList comment=AS4780 address=106.104.240.0/20} on-error {}
-:do {add list=$AddressList comment=AS4780 address=106.105.138.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=106.105.16.0/21} on-error {}
 :do {add list=$AddressList comment=AS4780 address=106.105.32.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=106.105.34.0/23} on-error {}
@@ -180,6 +179,7 @@
 :do {add list=$AddressList comment=AS4780 address=203.73.128.0/17} on-error {}
 :do {add list=$AddressList comment=AS4780 address=203.73.64.0/19} on-error {}
 :do {add list=$AddressList comment=AS4780 address=203.73.96.0/21} on-error {}
+:do {add list=$AddressList comment=AS4780 address=210.201.34.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=210.243.128.0/17} on-error {}
 :do {add list=$AddressList comment=AS4780 address=210.244.0.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=210.244.100.0/22} on-error {}
@@ -329,6 +329,7 @@
 :do {add list=$AddressList comment=AS4780 address=220.229.152.0/21} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.17.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.172.0/23} on-error {}
+:do {add list=$AddressList comment=AS4780 address=220.229.174.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.18.0/23} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.194.0/24} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.196.0/22} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=AS4780 address=220.229.36.0/22} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.40.0/21} on-error {}
 :do {add list=$AddressList comment=AS4780 address=220.229.49.0/24} on-error {}
-:do {add list=$AddressList comment=AS4780 address=220.229.50.0/24} on-error {}

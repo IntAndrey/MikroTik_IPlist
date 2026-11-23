@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=trainingpeaks.com address=44.196.131.53} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=44.196.236.19} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=44.197.56.178} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=44.197.86.70} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=44.198.119.176} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=44.198.213.102} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=44.198.236.243} on-error {}
@@ -109,6 +113,10 @@
 :do {add list=$AddressList comment=trainingpeaks.com address=52.222.144.55} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.222.144.65} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.222.144.99} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.222.169.114} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.222.169.53} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.222.169.7} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.222.169.92} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.222.191.113} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.222.191.115} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.222.191.125} on-error {}
@@ -250,9 +258,13 @@
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.129.64} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.129.86} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.129.89} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.113} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.123} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.26} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.32} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.36} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.41} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.43} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.44} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.61} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.85.154.76} on-error {}
@@ -338,15 +350,3 @@
 :do {add list=$AddressList comment=trainingpeaks.com address=52.87.2.98} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=52.87.29.246} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=54.144.10.252} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.144.101.212} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.144.145.80} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.144.66.226} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.144.71.213} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.145.92.33} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.146.143.26} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.146.192.47} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.146.224.179} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.146.25.173} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.156.121.101} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.157.10.227} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=54.157.113.63} on-error {}

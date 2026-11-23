@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.115} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.123} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.15} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.36} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.44} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.45} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=143.204.55.74} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.26.55} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.26.68} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.26.89} on-error {}
-:do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.27.124} on-error {}
-:do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.27.70} on-error {}
-:do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.27.72} on-error {}
-:do {add list=$AddressList comment=jetbrains%40grazie.ai address=18.66.27.95} on-error {}

@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=co address=34.100.25.160/28} on-error {}
+:do {add list=$AddressList comment=co address=34.100.25.176/29} on-error {}
 :do {add list=$AddressList comment=co address=34.100.25.184/30} on-error {}
 :do {add list=$AddressList comment=co address=34.100.25.189/32} on-error {}
 :do {add list=$AddressList comment=co address=34.100.25.190/31} on-error {}
@@ -92,10 +94,11 @@
 :do {add list=$AddressList comment=co address=38.159.183.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.159.184.0/22} on-error {}
 :do {add list=$AddressList comment=co address=38.17.96.0/22} on-error {}
-:do {add list=$AddressList comment=co address=38.172.216.0/21} on-error {}
+:do {add list=$AddressList comment=co address=38.172.216.0/22} on-error {}
+:do {add list=$AddressList comment=co address=38.172.220.0/24} on-error {}
+:do {add list=$AddressList comment=co address=38.172.222.0/23} on-error {}
 :do {add list=$AddressList comment=co address=38.172.52.0/22} on-error {}
 :do {add list=$AddressList comment=co address=38.180.182.0/23} on-error {}
-:do {add list=$AddressList comment=co address=38.188.178.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.188.206.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.188.225.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.188.252.0/22} on-error {}
@@ -138,7 +141,7 @@
 :do {add list=$AddressList comment=co address=38.199.70.0/23} on-error {}
 :do {add list=$AddressList comment=co address=38.199.72.0/21} on-error {}
 :do {add list=$AddressList comment=co address=38.199.82.0/23} on-error {}
-:do {add list=$AddressList comment=co address=38.199.86.0/23} on-error {}
+:do {add list=$AddressList comment=co address=38.199.87.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.199.89.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.199.91.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.199.93.0/24} on-error {}
@@ -203,7 +206,9 @@
 :do {add list=$AddressList comment=co address=38.236.160.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.236.180.0/23} on-error {}
 :do {add list=$AddressList comment=co address=38.236.182.0/24} on-error {}
-:do {add list=$AddressList comment=co address=38.236.224.0/19} on-error {}
+:do {add list=$AddressList comment=co address=38.236.224.0/20} on-error {}
+:do {add list=$AddressList comment=co address=38.236.240.0/23} on-error {}
+:do {add list=$AddressList comment=co address=38.236.243.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.252.106.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.252.156.0/22} on-error {}
 :do {add list=$AddressList comment=co address=38.252.236.0/23} on-error {}
@@ -234,6 +239,7 @@
 :do {add list=$AddressList comment=co address=38.51.243.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.51.244.0/22} on-error {}
 :do {add list=$AddressList comment=co address=38.52.131.0/24} on-error {}
+:do {add list=$AddressList comment=co address=38.52.144.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.52.152.0/21} on-error {}
 :do {add list=$AddressList comment=co address=38.52.171.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.52.207.0/24} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=co address=45.187.48.0/22} on-error {}
 :do {add list=$AddressList comment=co address=45.188.212.0/24} on-error {}
 :do {add list=$AddressList comment=co address=45.189.119.0/24} on-error {}
-:do {add list=$AddressList comment=co address=45.189.235.0/24} on-error {}
-:do {add list=$AddressList comment=co address=45.190.86.0/24} on-error {}
-:do {add list=$AddressList comment=co address=45.191.2.0/23} on-error {}
-:do {add list=$AddressList comment=co address=45.191.232.0/22} on-error {}
-:do {add list=$AddressList comment=co address=45.191.44.0/22} on-error {}
-:do {add list=$AddressList comment=co address=45.191.74.0/23} on-error {}

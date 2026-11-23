@@ -178,6 +178,10 @@
 :do {add list=$AddressList comment=currenttime.tv address=18.244.28.116} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=18.244.28.49} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=18.244.28.99} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=18.244.39.20} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=18.244.39.48} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=18.244.39.69} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=18.244.39.74} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=18.244.87.107} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=18.244.87.109} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=18.244.87.125} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=currenttime.tv address=184.86.103.12} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=184.86.103.13} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=184.86.103.135} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=184.86.103.139} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=184.86.103.145} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=184.86.103.146} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=184.86.103.17} on-error {}

@@ -96,6 +96,7 @@
 :do {add list=$AddressList comment=instagram.com address=57.144.222.36} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.144.222.5} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.144.224.5} on-error {}
+:do {add list=$AddressList comment=instagram.com address=57.144.226.5} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.144.228.128} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.144.228.192} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.144.228.5} on-error {}
@@ -227,6 +228,7 @@
 :do {add list=$AddressList comment=instagram.com address=57.145.20.5} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.145.24.192} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.145.24.5} on-error {}
+:do {add list=$AddressList comment=instagram.com address=57.145.28.5} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.145.4.128} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.145.4.141} on-error {}
 :do {add list=$AddressList comment=instagram.com address=57.145.4.144} on-error {}

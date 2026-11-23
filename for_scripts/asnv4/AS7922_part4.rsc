@@ -136,14 +136,7 @@
 :do {add list=$AddressList comment=AS7922 address=174.52.192.0/19} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.52.224.0/20} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.52.240.0/22} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.0/26} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.104/30} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.108/32} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.110/31} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.112/28} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.128/25} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.64/27} on-error {}
-:do {add list=$AddressList comment=AS7922 address=174.52.244.96/29} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.52.244.0/24} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.52.245.0/26} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.52.245.128/25} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.52.245.64/31} on-error {}
@@ -350,3 +343,10 @@
 :do {add list=$AddressList comment=AS7922 address=174.62.0.0/18} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.62.112.0/21} on-error {}
 :do {add list=$AddressList comment=AS7922 address=174.62.120.0/22} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.0/25} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.128/26} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.192/27} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.224/29} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.232/30} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.236/32} on-error {}
+:do {add list=$AddressList comment=AS7922 address=174.62.124.238/31} on-error {}

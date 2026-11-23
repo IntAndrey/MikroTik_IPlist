@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=jetbrains.com address=34.250.6.49} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.66.227} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.67.226} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.78.188} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.8.227} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.8.3} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.8.45} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.84.146} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=34.250.87.226} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=34.250.9.9} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=34.250.94.238} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=34.251.101.94} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=jetbrains.com address=46.51.198.112} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=46.51.205.101} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=47.128.198.39} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=47.130.209.195} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=47.130.90.11} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=47.131.163.229} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=47.131.65.47} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=47.131.88.34} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=51.20.0.227} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=51.20.154.168} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=51.20.160.124} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=51.20.173.167} on-error {}

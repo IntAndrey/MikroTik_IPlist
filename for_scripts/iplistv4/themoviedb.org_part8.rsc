@@ -45,6 +45,8 @@
 :do {add list=$AddressList comment=themoviedb.org address=40.101.112.194} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.101.112.73} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.101.113.129} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=40.101.113.137} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=40.101.113.17} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.101.113.5} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.101.113.66} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.101.113.70} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=themoviedb.org address=40.99.213.56} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.213.72} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=40.99.213.88} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=40.99.214.136} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=40.99.214.152} on-error {}

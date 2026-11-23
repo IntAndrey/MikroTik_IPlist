@@ -1,5 +1,23 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=spotify.com address=2.21.72.218} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.10} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.104} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.105} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.106} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.107} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.11} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.112} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.113} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.114} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.115} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.16} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.17} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.18} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.19} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.24} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.25} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.26} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.74.27} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.74.32} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.74.33} on-error {}
@@ -34,6 +52,7 @@
 :do {add list=$AddressList comment=spotify.com address=2.21.74.91} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.74.96} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.74.97} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.74.98} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.74.99} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.8.112} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.8.241} on-error {}
@@ -331,22 +350,3 @@
 :do {add list=$AddressList comment=spotify.com address=2.23.231.73} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.82} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.83} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.90} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.91} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.93} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.94} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.96} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.81.18} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.81.33} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.19} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.201} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.210} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.24} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.32} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.42} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.49} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.80} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.82} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.82.89} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.84.68} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.84.73} on-error {}

@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=bbc.com address=52.210.116.33} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.119.128} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.127.111} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.127.199} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.135.9} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.145.88} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.147.77} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.150.78} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.210.153.30} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.210.159.214} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.210.160.195} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.210.182.109} on-error {}
@@ -284,6 +293,7 @@
 :do {add list=$AddressList comment=bbc.com address=52.31.107.158} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.31.109.67} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.31.114.187} on-error {}
+:do {add list=$AddressList comment=bbc.com address=52.31.128.43} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.31.135.76} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.31.136.248} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.31.136.46} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=bbc.com address=52.48.21.111} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.48.21.119} on-error {}
 :do {add list=$AddressList comment=bbc.com address=52.48.211.49} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.217.130} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.220.178} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.224.120} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.230.119} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.230.178} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.234.70} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.243.101} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.43.10} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.5.201} on-error {}
-:do {add list=$AddressList comment=bbc.com address=52.48.5.78} on-error {}

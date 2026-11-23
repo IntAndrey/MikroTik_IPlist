@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=spotify.com address=2.16.154.130} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.131} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.136} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.137} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.138} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.144} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.145} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.154.146} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.154.147} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.154.152} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.154.154} on-error {}
@@ -104,6 +112,7 @@
 :do {add list=$AddressList comment=spotify.com address=2.16.168.218} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.168.219} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.168.36} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.168.37} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.168.38} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.168.39} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.168.40} on-error {}
@@ -291,6 +300,8 @@
 :do {add list=$AddressList comment=spotify.com address=2.16.56.91} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.56.93} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.56.95} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.62.16} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.16.62.17} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.62.25} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.62.50} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.16.63.64} on-error {}
@@ -339,14 +350,3 @@
 :do {add list=$AddressList comment=spotify.com address=2.17.197.200} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.17.197.202} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.17.197.208} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.197.209} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.197.210} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.197.211} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.197.216} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.22.224} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.22.235} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.251.10} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.251.11} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.251.12} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.251.180} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.17.251.182} on-error {}

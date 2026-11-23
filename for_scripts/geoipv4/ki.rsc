@@ -46,6 +46,9 @@
 :do {add list=$AddressList comment=ki address=104.29.197.236/32} on-error {}
 :do {add list=$AddressList comment=ki address=104.29.199.76/32} on-error {}
 :do {add list=$AddressList comment=ki address=119.160.212.0/24} on-error {}
+:do {add list=$AddressList comment=ki address=136.23.13.111/32} on-error {}
+:do {add list=$AddressList comment=ki address=136.23.24.132/32} on-error {}
+:do {add list=$AddressList comment=ki address=136.23.32.136/32} on-error {}
 :do {add list=$AddressList comment=ki address=140.248.43.10/31} on-error {}
 :do {add list=$AddressList comment=ki address=140.248.56.117/32} on-error {}
 :do {add list=$AddressList comment=ki address=140.248.57.117/32} on-error {}

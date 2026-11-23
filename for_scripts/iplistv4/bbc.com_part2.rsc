@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=bbc.com address=13.225.35.43} on-error {}
+:do {add list=$AddressList comment=bbc.com address=13.225.35.44} on-error {}
 :do {add list=$AddressList comment=bbc.com address=13.225.79.69} on-error {}
 :do {add list=$AddressList comment=bbc.com address=13.226.144.114} on-error {}
 :do {add list=$AddressList comment=bbc.com address=13.226.144.2} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=bbc.com address=18.161.99.122} on-error {}
 :do {add list=$AddressList comment=bbc.com address=18.164.32.20} on-error {}
 :do {add list=$AddressList comment=bbc.com address=18.164.32.34} on-error {}
-:do {add list=$AddressList comment=bbc.com address=18.164.32.39} on-error {}
-:do {add list=$AddressList comment=bbc.com address=18.164.32.63} on-error {}

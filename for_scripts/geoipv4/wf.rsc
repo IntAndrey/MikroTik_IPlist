@@ -12,6 +12,8 @@
 :do {add list=$AddressList comment=wf address=104.28.93.13/32} on-error {}
 :do {add list=$AddressList comment=wf address=104.29.199.236/32} on-error {}
 :do {add list=$AddressList comment=wf address=117.20.32.0/21} on-error {}
+:do {add list=$AddressList comment=wf address=136.22.12.141/32} on-error {}
+:do {add list=$AddressList comment=wf address=136.23.34.139/32} on-error {}
 :do {add list=$AddressList comment=wf address=140.248.48.40/31} on-error {}
 :do {add list=$AddressList comment=wf address=140.248.56.242/32} on-error {}
 :do {add list=$AddressList comment=wf address=140.248.57.242/32} on-error {}
@@ -24,6 +26,7 @@
 :do {add list=$AddressList comment=wf address=143.246.176.245/32} on-error {}
 :do {add list=$AddressList comment=wf address=146.75.182.64/31} on-error {}
 :do {add list=$AddressList comment=wf address=146.75.210.64/31} on-error {}
+:do {add list=$AddressList comment=wf address=162.120.140.208/32} on-error {}
 :do {add list=$AddressList comment=wf address=162.120.202.232/32} on-error {}
 :do {add list=$AddressList comment=wf address=162.120.204.63/32} on-error {}
 :do {add list=$AddressList comment=wf address=163.116.192.130/31} on-error {}

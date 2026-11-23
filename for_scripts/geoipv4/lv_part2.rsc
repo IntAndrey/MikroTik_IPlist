@@ -1,10 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=lv address=185.220.116.0/23} on-error {}
+:do {add list=$AddressList comment=lv address=185.220.196.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=185.220.198.0/23} on-error {}
 :do {add list=$AddressList comment=lv address=185.220.223.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=185.220.92.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=185.227.77.0/24} on-error {}
-:do {add list=$AddressList comment=lv address=185.228.100.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=185.23.160.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=185.236.22.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=185.237.218.0/23} on-error {}
@@ -66,6 +67,7 @@
 :do {add list=$AddressList comment=lv address=187.14.82.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=187.15.63.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=187.15.9.0/24} on-error {}
+:do {add list=$AddressList comment=lv address=187.52.41.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=188.112.128.0/18} on-error {}
 :do {add list=$AddressList comment=lv address=188.130.154.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=188.130.206.0/24} on-error {}
@@ -111,7 +113,6 @@
 :do {add list=$AddressList comment=lv address=193.105.104.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=193.105.155.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=193.105.166.0/24} on-error {}
-:do {add list=$AddressList comment=lv address=193.106.80.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=193.108.144.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=193.108.185.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=193.108.29.0/24} on-error {}
@@ -175,7 +176,6 @@
 :do {add list=$AddressList comment=lv address=194.0.50.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=194.0.8.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=194.1.134.0/24} on-error {}
-:do {add list=$AddressList comment=lv address=194.1.220.0/23} on-error {}
 :do {add list=$AddressList comment=lv address=194.105.56.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=194.125.240.0/23} on-error {}
 :do {add list=$AddressList comment=lv address=194.126.199.0/24} on-error {}
@@ -267,8 +267,7 @@
 :do {add list=$AddressList comment=lv address=203.8.165.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=208.167.192.64/29} on-error {}
 :do {add list=$AddressList comment=lv address=209.206.14.0/24} on-error {}
-:do {add list=$AddressList comment=lv address=212.103.44.0/24} on-error {}
-:do {add list=$AddressList comment=lv address=212.103.46.0/23} on-error {}
+:do {add list=$AddressList comment=lv address=212.103.44.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=212.115.167.24/29} on-error {}
 :do {add list=$AddressList comment=lv address=212.142.64.0/18} on-error {}
 :do {add list=$AddressList comment=lv address=212.193.20.0/24} on-error {}
@@ -324,7 +323,6 @@
 :do {add list=$AddressList comment=lv address=213.102.2.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=213.102.22.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=213.102.24.0/21} on-error {}
-:do {add list=$AddressList comment=lv address=213.108.52.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=213.110.64.0/22} on-error {}
 :do {add list=$AddressList comment=lv address=213.110.70.0/23} on-error {}
 :do {add list=$AddressList comment=lv address=213.110.76.0/22} on-error {}
@@ -350,3 +348,5 @@
 :do {add list=$AddressList comment=lv address=213.21.247.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=213.21.249.0/24} on-error {}
 :do {add list=$AddressList comment=lv address=213.21.255.0/24} on-error {}
+:do {add list=$AddressList comment=lv address=213.226.140.0/22} on-error {}
+:do {add list=$AddressList comment=lv address=213.232.204.0/24} on-error {}

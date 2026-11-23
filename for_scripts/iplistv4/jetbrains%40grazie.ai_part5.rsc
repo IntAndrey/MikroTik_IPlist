@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.100} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.115} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.116} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.29} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.41} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.72} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.35.75} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.192.97.12} on-error {}
@@ -17,6 +22,7 @@
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.194.195.240} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.194.212.16} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.194.59.75} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.195.10.27} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.195.105.175} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.195.141.118} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=54.195.164.85} on-error {}
@@ -249,6 +255,7 @@
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.80.230.85} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.80.241.250} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.80.51.179} on-error {}
+:do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.80.82.165} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.81.154.25} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.81.2.10} on-error {}
 :do {add list=$AddressList comment=jetbrains%40grazie.ai address=99.81.20.31} on-error {}

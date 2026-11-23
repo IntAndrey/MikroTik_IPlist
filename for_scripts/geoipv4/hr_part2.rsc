@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=hr address=185.255.8.59/32} on-error {}
+:do {add list=$AddressList comment=hr address=185.255.8.60/30} on-error {}
 :do {add list=$AddressList comment=hr address=185.255.8.64/26} on-error {}
 :do {add list=$AddressList comment=hr address=185.3.192.0/22} on-error {}
 :do {add list=$AddressList comment=hr address=185.38.176.0/22} on-error {}
@@ -220,6 +222,7 @@
 :do {add list=$AddressList comment=hr address=213.111.191.0/24} on-error {}
 :do {add list=$AddressList comment=hr address=213.147.96.0/19} on-error {}
 :do {add list=$AddressList comment=hr address=213.149.32.0/19} on-error {}
+:do {add list=$AddressList comment=hr address=213.155.156.56/29} on-error {}
 :do {add list=$AddressList comment=hr address=213.182.199.0/24} on-error {}
 :do {add list=$AddressList comment=hr address=213.186.0.0/19} on-error {}
 :do {add list=$AddressList comment=hr address=213.19.207.0/29} on-error {}
@@ -293,6 +296,7 @@
 :do {add list=$AddressList comment=hr address=44.30.64.0/24} on-error {}
 :do {add list=$AddressList comment=hr address=44.63.0.183/32} on-error {}
 :do {add list=$AddressList comment=hr address=44.63.0.39/32} on-error {}
+:do {add list=$AddressList comment=hr address=45.11.160.0/24} on-error {}
 :do {add list=$AddressList comment=hr address=45.136.142.0/23} on-error {}
 :do {add list=$AddressList comment=hr address=45.137.248.0/22} on-error {}
 :do {add list=$AddressList comment=hr address=45.139.48.0/24} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=hr address=80.173.128.0/21} on-error {}
 :do {add list=$AddressList comment=hr address=80.239.152.128/27} on-error {}
 :do {add list=$AddressList comment=hr address=80.239.152.160/29} on-error {}
-:do {add list=$AddressList comment=hr address=80.239.215.88/29} on-error {}
-:do {add list=$AddressList comment=hr address=80.253.119.80/28} on-error {}
-:do {add list=$AddressList comment=hr address=80.253.160.0/20} on-error {}
-:do {add list=$AddressList comment=hr address=80.253.96.224/29} on-error {}

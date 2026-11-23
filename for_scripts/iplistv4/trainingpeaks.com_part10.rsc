@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.132.92} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.132.95} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.152.30} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.152.47} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.152.48} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.152.87} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.203.129} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.203.34} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.203.60} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.203.8} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.66.28} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.84.66.39} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.84.66.55} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.84.66.58} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.84.91.117} on-error {}
@@ -76,6 +88,10 @@
 :do {add list=$AddressList comment=trainingpeaks.com address=99.86.240.83} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.86.240.85} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.86.240.91} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.86.253.10} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.86.253.46} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.86.253.64} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=99.86.253.75} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.86.4.25} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.86.4.27} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=99.86.4.42} on-error {}

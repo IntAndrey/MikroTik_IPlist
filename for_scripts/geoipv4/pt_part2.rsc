@@ -1,11 +1,10 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=pt address=149.14.105.16/29} on-error {}
-:do {add list=$AddressList comment=pt address=149.174.124.0/23} on-error {}
-:do {add list=$AddressList comment=pt address=149.202.27.24/29} on-error {}
 :do {add list=$AddressList comment=pt address=149.202.53.22/32} on-error {}
 :do {add list=$AddressList comment=pt address=149.202.98.88/30} on-error {}
 :do {add list=$AddressList comment=pt address=149.22.86.0/24} on-error {}
+:do {add list=$AddressList comment=pt address=149.245.209.0/24} on-error {}
+:do {add list=$AddressList comment=pt address=149.245.213.0/24} on-error {}
 :do {add list=$AddressList comment=pt address=149.6.144.12/30} on-error {}
 :do {add list=$AddressList comment=pt address=149.6.144.126/31} on-error {}
 :do {add list=$AddressList comment=pt address=149.6.144.160/30} on-error {}
@@ -78,7 +77,6 @@
 :do {add list=$AddressList comment=pt address=154.14.80.48/30} on-error {}
 :do {add list=$AddressList comment=pt address=154.14.83.136/29} on-error {}
 :do {add list=$AddressList comment=pt address=154.14.86.168/29} on-error {}
-:do {add list=$AddressList comment=pt address=154.205.240.0/22} on-error {}
 :do {add list=$AddressList comment=pt address=154.26.164.0/24} on-error {}
 :do {add list=$AddressList comment=pt address=154.29.0.0/24} on-error {}
 :do {add list=$AddressList comment=pt address=155.117.55.0/24} on-error {}
@@ -162,6 +160,8 @@
 :do {add list=$AddressList comment=pt address=160.25.105.88/32} on-error {}
 :do {add list=$AddressList comment=pt address=161.123.96.0/23} on-error {}
 :do {add list=$AddressList comment=pt address=161.230.0.0/16} on-error {}
+:do {add list=$AddressList comment=pt address=162.120.131.24/31} on-error {}
+:do {add list=$AddressList comment=pt address=162.120.160.204/31} on-error {}
 :do {add list=$AddressList comment=pt address=162.120.187.206/31} on-error {}
 :do {add list=$AddressList comment=pt address=162.120.187.78/31} on-error {}
 :do {add list=$AddressList comment=pt address=162.120.188.206/31} on-error {}

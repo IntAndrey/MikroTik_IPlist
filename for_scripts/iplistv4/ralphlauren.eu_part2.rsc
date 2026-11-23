@@ -1,5 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=ralphlauren.eu address=23.12.147.83} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.12.147.89} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.12.147.91} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.192.36.40} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.192.36.47} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.195.81.146} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.195.81.152} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.195.81.176} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.200.24.102} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.200.24.138} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.200.24.173} on-error {}
@@ -116,6 +124,7 @@
 :do {add list=$AddressList comment=ralphlauren.eu address=23.44.215.104} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.44.215.129} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.44.215.162} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.44.215.171} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.45.46.200} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.45.46.202} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.47.124.142} on-error {}

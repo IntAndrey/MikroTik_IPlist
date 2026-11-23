@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=deviantart.com address=3.174.98.45} on-error {}
+:do {add list=$AddressList comment=deviantart.com address=3.174.98.84} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=3.174.98.95} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=3.174.98.98} on-error {}
 :do {add list=$AddressList comment=deviantart.com address=3.175.164.24} on-error {}

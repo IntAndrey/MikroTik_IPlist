@@ -1,5 +1,23 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=claude.ai address=54.204.8.87} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.205.122.180} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.205.164.44} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.205.246.196} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.205.30.4} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.205.75.22} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.205.8.38} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.143.233} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.170.24} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.198.71} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.200.197} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.237.113} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.251.14} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.57.92} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.208.78.231} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.209.227.170} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.209.83.11} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.210.135.178} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.210.146.26} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.210.52.94} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.211.107.150} on-error {}
@@ -111,6 +129,7 @@
 :do {add list=$AddressList comment=claude.ai address=54.82.99.180} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.83.130.99} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.83.132.17} on-error {}
+:do {add list=$AddressList comment=claude.ai address=54.83.14.247} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.83.198.95} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.83.229.85} on-error {}
 :do {add list=$AddressList comment=claude.ai address=54.83.230.33} on-error {}
@@ -331,22 +350,3 @@
 :do {add list=$AddressList comment=claude.ai address=98.86.11.134} on-error {}
 :do {add list=$AddressList comment=claude.ai address=98.86.191.165} on-error {}
 :do {add list=$AddressList comment=claude.ai address=98.86.243.17} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.86.28.11} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.86.49.12} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.86.92.230} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.86.99.199} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.113.139} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.117.212} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.137.34} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.248.152} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.248.16} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.58.16} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.88.66} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.87.93.225} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.103.185} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.132.87} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.147.7} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.164.65} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.177.6} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.186.97} on-error {}
-:do {add list=$AddressList comment=claude.ai address=98.88.201.39} on-error {}

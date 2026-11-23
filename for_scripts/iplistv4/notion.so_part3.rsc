@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=notion.so address=16.15.42.145} on-error {}
+:do {add list=$AddressList comment=notion.so address=16.15.42.146} on-error {}
+:do {add list=$AddressList comment=notion.so address=16.15.42.170} on-error {}
+:do {add list=$AddressList comment=notion.so address=16.15.42.178} on-error {}
+:do {add list=$AddressList comment=notion.so address=16.15.42.185} on-error {}
+:do {add list=$AddressList comment=notion.so address=16.15.42.198} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.42.20} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.42.205} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.42.24} on-error {}
@@ -61,6 +67,7 @@
 :do {add list=$AddressList comment=notion.so address=16.15.46.14} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.46.18} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.46.182} on-error {}
+:do {add list=$AddressList comment=notion.so address=16.15.46.19} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.47.105} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.47.17} on-error {}
 :do {add list=$AddressList comment=notion.so address=16.15.47.177} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=notion.so address=18.67.240.79} on-error {}
 :do {add list=$AddressList comment=notion.so address=18.67.240.9} on-error {}
 :do {add list=$AddressList comment=notion.so address=18.67.240.93} on-error {}
-:do {add list=$AddressList comment=notion.so address=18.67.250.56} on-error {}
-:do {add list=$AddressList comment=notion.so address=18.67.250.7} on-error {}
-:do {add list=$AddressList comment=notion.so address=18.67.250.81} on-error {}
-:do {add list=$AddressList comment=notion.so address=18.67.250.98} on-error {}
-:do {add list=$AddressList comment=notion.so address=188.114.98.224} on-error {}
-:do {add list=$AddressList comment=notion.so address=188.114.98.228} on-error {}
-:do {add list=$AddressList comment=notion.so address=188.114.98.229} on-error {}

@@ -59,6 +59,7 @@
 :do {add list=$AddressList comment=sg address=103.67.168.0/22} on-error {}
 :do {add list=$AddressList comment=sg address=103.67.201.0/24} on-error {}
 :do {add list=$AddressList comment=sg address=103.67.251.0/24} on-error {}
+:do {add list=$AddressList comment=sg address=103.67.252.0/22} on-error {}
 :do {add list=$AddressList comment=sg address=103.68.106.0/24} on-error {}
 :do {add list=$AddressList comment=sg address=103.68.109.0/24} on-error {}
 :do {add list=$AddressList comment=sg address=103.68.125.0/24} on-error {}
@@ -310,6 +311,11 @@
 :do {add list=$AddressList comment=sg address=104.28.143.220/30} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.143.224/32} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.143.23/32} on-error {}
+:do {add list=$AddressList comment=sg address=104.28.145.100/30} on-error {}
+:do {add list=$AddressList comment=sg address=104.28.145.109/32} on-error {}
+:do {add list=$AddressList comment=sg address=104.28.145.110/31} on-error {}
+:do {add list=$AddressList comment=sg address=104.28.145.112/31} on-error {}
+:do {add list=$AddressList comment=sg address=104.28.145.99/32} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.147.173/32} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.147.174/32} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.147.206/31} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=sg address=104.28.151.62/31} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.151.64/30} on-error {}
 :do {add list=$AddressList comment=sg address=104.28.151.68/31} on-error {}
-:do {add list=$AddressList comment=sg address=104.28.151.70/32} on-error {}
-:do {add list=$AddressList comment=sg address=104.28.154.86/32} on-error {}
-:do {add list=$AddressList comment=sg address=104.28.154.90/32} on-error {}
-:do {add list=$AddressList comment=sg address=104.28.156.100/30} on-error {}
-:do {add list=$AddressList comment=sg address=104.28.156.104/29} on-error {}
-:do {add list=$AddressList comment=sg address=104.28.156.112/28} on-error {}

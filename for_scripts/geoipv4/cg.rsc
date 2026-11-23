@@ -62,7 +62,6 @@
 :do {add list=$AddressList comment=cg address=172.225.242.80/28} on-error {}
 :do {add list=$AddressList comment=cg address=172.225.98.160/27} on-error {}
 :do {add list=$AddressList comment=cg address=193.28.182.0/24} on-error {}
-:do {add list=$AddressList comment=cg address=194.50.99.42/32} on-error {}
 :do {add list=$AddressList comment=cg address=196.223.32.0/24} on-error {}
 :do {add list=$AddressList comment=cg address=196.43.240.0/24} on-error {}
 :do {add list=$AddressList comment=cg address=196.49.56.0/26} on-error {}

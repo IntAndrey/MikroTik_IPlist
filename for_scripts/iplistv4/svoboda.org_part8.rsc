@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=svoboda.org address=63.140.36.212} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.36.253} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.36.26} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.36.51} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.36.67} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.36.86} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.37.103} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.37.126} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=63.140.37.142} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=63.140.37.145} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=63.140.37.149} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=63.140.37.151} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=svoboda.org address=95.100.200.130} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=95.100.200.163} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=95.100.200.168} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.200.177} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.200.192} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.200.200} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.200.217} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.200.97} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.200.98} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.242.210} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.248.16} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=95.100.248.211} on-error {}

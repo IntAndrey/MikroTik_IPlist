@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=zapier.com address=18.161.34.79} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.161.34.8} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.161.34.88} on-error {}
+:do {add list=$AddressList comment=zapier.com address=18.161.97.112} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.161.97.39} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.161.97.72} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.161.97.88} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=zapier.com address=18.245.31.46} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.245.31.60} on-error {}
 :do {add list=$AddressList comment=zapier.com address=18.245.31.61} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.245.31.69} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.245.31.80} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.245.31.81} on-error {}
-:do {add list=$AddressList comment=zapier.com address=18.245.31.82} on-error {}

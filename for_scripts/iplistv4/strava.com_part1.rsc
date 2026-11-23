@@ -11,6 +11,7 @@
 :do {add list=$AddressList comment=strava.com address=100.51.169.21} on-error {}
 :do {add list=$AddressList comment=strava.com address=100.51.176.128} on-error {}
 :do {add list=$AddressList comment=strava.com address=100.55.235.192} on-error {}
+:do {add list=$AddressList comment=strava.com address=100.56.127.189} on-error {}
 :do {add list=$AddressList comment=strava.com address=100.56.154.152} on-error {}
 :do {add list=$AddressList comment=strava.com address=100.56.68.160} on-error {}
 :do {add list=$AddressList comment=strava.com address=100.57.207.138} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=13.224.106.48} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.106.76} on-error {}
 :do {add list=$AddressList comment=strava.com address=13.224.106.9} on-error {}
-:do {add list=$AddressList comment=strava.com address=13.224.14.25} on-error {}

@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=br address=13.34.195.96/27} on-error {}
+:do {add list=$AddressList comment=br address=13.34.211.0/26} on-error {}
+:do {add list=$AddressList comment=br address=13.34.218.32/27} on-error {}
+:do {add list=$AddressList comment=br address=13.34.226.96/27} on-error {}
+:do {add list=$AddressList comment=br address=13.34.228.96/27} on-error {}
+:do {add list=$AddressList comment=br address=13.34.235.128/27} on-error {}
 :do {add list=$AddressList comment=br address=13.34.27.128/27} on-error {}
 :do {add list=$AddressList comment=br address=13.34.27.96/27} on-error {}
 :do {add list=$AddressList comment=br address=13.34.29.0/26} on-error {}
@@ -19,6 +25,7 @@
 :do {add list=$AddressList comment=br address=130.176.40.128/25} on-error {}
 :do {add list=$AddressList comment=br address=130.176.54.0/25} on-error {}
 :do {add list=$AddressList comment=br address=130.185.238.0/24} on-error {}
+:do {add list=$AddressList comment=br address=130.193.3.0/24} on-error {}
 :do {add list=$AddressList comment=br address=130.248.28.0/23} on-error {}
 :do {add list=$AddressList comment=br address=130.254.100.0/23} on-error {}
 :do {add list=$AddressList comment=br address=130.254.114.0/24} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=br address=131.72.68.242/31} on-error {}
 :do {add list=$AddressList comment=br address=131.72.68.244/30} on-error {}
 :do {add list=$AddressList comment=br address=131.72.68.248/29} on-error {}
-:do {add list=$AddressList comment=br address=131.72.69.0/24} on-error {}
-:do {add list=$AddressList comment=br address=131.72.70.0/23} on-error {}
-:do {add list=$AddressList comment=br address=131.72.8.0/21} on-error {}
-:do {add list=$AddressList comment=br address=131.72.80.0/20} on-error {}
-:do {add list=$AddressList comment=br address=131.72.96.0/20} on-error {}
-:do {add list=$AddressList comment=br address=132.226.160.0/21} on-error {}
-:do {add list=$AddressList comment=br address=132.226.240.0/20} on-error {}

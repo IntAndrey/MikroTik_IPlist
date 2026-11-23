@@ -212,10 +212,7 @@
 :do {add list=$AddressList comment=re address=90.10.254.189/32} on-error {}
 :do {add list=$AddressList comment=re address=90.10.254.74/32} on-error {}
 :do {add list=$AddressList comment=re address=92.130.0.0/17} on-error {}
-:do {add list=$AddressList comment=re address=92.130.128.0/19} on-error {}
-:do {add list=$AddressList comment=re address=92.130.160.0/22} on-error {}
-:do {add list=$AddressList comment=re address=92.130.166.0/23} on-error {}
-:do {add list=$AddressList comment=re address=92.130.176.0/20} on-error {}
+:do {add list=$AddressList comment=re address=92.130.128.0/18} on-error {}
 :do {add list=$AddressList comment=re address=92.130.192.0/19} on-error {}
 :do {add list=$AddressList comment=re address=92.130.224.0/20} on-error {}
 :do {add list=$AddressList comment=re address=92.130.244.0/22} on-error {}

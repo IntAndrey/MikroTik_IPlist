@@ -1,6 +1,13 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=duolingo.com address=100.52.144.198} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.52.145.32} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.52.146.111} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.52.151.102} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.52.151.149} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.52.163.159} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.52.20.169} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.52.23.24} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.52.24.93} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.52.49.16} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.52.49.192} on-error {}
@@ -80,6 +87,7 @@
 :do {add list=$AddressList comment=duolingo.com address=100.57.250.81} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.57.39.220} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.57.54.25} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.57.57.155} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.57.58.239} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.57.63.196} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.57.69.51} on-error {}
@@ -130,6 +138,7 @@
 :do {add list=$AddressList comment=duolingo.com address=100.61.158.178} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.61.200.105} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.61.203.159} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=100.61.208.155} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.61.23.41} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.61.232.82} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=100.61.241.190} on-error {}
@@ -267,6 +276,7 @@
 :do {add list=$AddressList comment=duolingo.com address=107.20.228.47} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.20.236.13} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.20.236.83} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=107.20.239.165} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.20.239.96} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.20.243.12} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.20.243.34} on-error {}
@@ -330,6 +340,7 @@
 :do {add list=$AddressList comment=duolingo.com address=107.23.131.122} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.135.94} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.149.133} on-error {}
+:do {add list=$AddressList comment=duolingo.com address=107.23.172.217} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.184.175} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.187.120} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.188.132} on-error {}
@@ -339,14 +350,3 @@
 :do {add list=$AddressList comment=duolingo.com address=107.23.24.26} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.26.79} on-error {}
 :do {add list=$AddressList comment=duolingo.com address=107.23.28.136} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.49.46} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.54.137} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.57.201} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.69.242} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.70.18} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.77.101} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.86.112} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.95.169} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=107.23.99.199} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=108.138.128.107} on-error {}
-:do {add list=$AddressList comment=duolingo.com address=108.138.128.125} on-error {}

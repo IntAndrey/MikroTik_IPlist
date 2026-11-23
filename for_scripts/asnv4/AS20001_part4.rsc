@@ -1,14 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS20001 address=172.113.154.96/27} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.155.0/24} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.156.0/22} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.160.0/19} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.192.0/19} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.224.0/22} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.228.0/24} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.229.0/25} on-error {}
-:do {add list=$AddressList comment=AS20001 address=172.113.229.128/26} on-error {}
 :do {add list=$AddressList comment=AS20001 address=172.113.229.192/27} on-error {}
 :do {add list=$AddressList comment=AS20001 address=172.113.229.224/28} on-error {}
 :do {add list=$AddressList comment=AS20001 address=172.113.229.240/30} on-error {}
@@ -350,3 +341,12 @@
 :do {add list=$AddressList comment=AS20001 address=172.117.160.0/22} on-error {}
 :do {add list=$AddressList comment=AS20001 address=172.117.164.0/24} on-error {}
 :do {add list=$AddressList comment=AS20001 address=172.117.165.0/26} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.128/25} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.64/28} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.80/30} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.84/32} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.86/31} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.88/29} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.165.96/27} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.166.0/23} on-error {}
+:do {add list=$AddressList comment=AS20001 address=172.117.168.0/21} on-error {}

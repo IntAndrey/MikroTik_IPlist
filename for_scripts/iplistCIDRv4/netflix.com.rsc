@@ -114,6 +114,7 @@
 :do {add list=$AddressList comment=netflix.com address=23.197.122.28/32} on-error {}
 :do {add list=$AddressList comment=netflix.com address=23.197.133.66/32} on-error {}
 :do {add list=$AddressList comment=netflix.com address=23.198.177.108/32} on-error {}
+:do {add list=$AddressList comment=netflix.com address=23.199.104.197/32} on-error {}
 :do {add list=$AddressList comment=netflix.com address=23.199.209.112/32} on-error {}
 :do {add list=$AddressList comment=netflix.com address=23.2.232.165/32} on-error {}
 :do {add list=$AddressList comment=netflix.com address=23.2.233.5/32} on-error {}

@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=claude.ai address=3.220.240.113} on-error {}
+:do {add list=$AddressList comment=claude.ai address=3.220.254.150} on-error {}
+:do {add list=$AddressList comment=claude.ai address=3.220.3.255} on-error {}
+:do {add list=$AddressList comment=claude.ai address=3.220.34.33} on-error {}
+:do {add list=$AddressList comment=claude.ai address=3.220.43.78} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.220.54.242} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.220.70.207} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.221.106.77} on-error {}
@@ -78,6 +83,7 @@
 :do {add list=$AddressList comment=claude.ai address=3.231.47.125} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.231.77.185} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.232.246.111} on-error {}
+:do {add list=$AddressList comment=claude.ai address=3.232.45.182} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.232.58.248} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.232.70.70} on-error {}
 :do {add list=$AddressList comment=claude.ai address=3.233.168.65} on-error {}
@@ -136,6 +142,7 @@
 :do {add list=$AddressList comment=claude.ai address=32.194.230.223} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.194.25.233} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.194.54.40} on-error {}
+:do {add list=$AddressList comment=claude.ai address=32.195.106.200} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.195.158.84} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.195.173.235} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.195.19.194} on-error {}
@@ -144,6 +151,7 @@
 :do {add list=$AddressList comment=claude.ai address=32.196.72.107} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.196.86.190} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.197.174.49} on-error {}
+:do {add list=$AddressList comment=claude.ai address=32.198.171.170} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.198.193.31} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.198.206.217} on-error {}
 :do {add list=$AddressList comment=claude.ai address=32.198.212.206} on-error {}
@@ -202,6 +210,7 @@
 :do {add list=$AddressList comment=claude.ai address=34.198.244.105} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.198.244.117} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.198.25.108} on-error {}
+:do {add list=$AddressList comment=claude.ai address=34.198.87.127} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.199.0.78} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.199.11.102} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.199.114.177} on-error {}
@@ -221,6 +230,7 @@
 :do {add list=$AddressList comment=claude.ai address=34.202.130.228} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.202.130.244} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.202.214.10} on-error {}
+:do {add list=$AddressList comment=claude.ai address=34.202.246.244} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.202.248.128} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.202.4.121} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.202.80.199} on-error {}
@@ -251,6 +261,7 @@
 :do {add list=$AddressList comment=claude.ai address=34.224.206.76} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.224.235.157} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.225.57.113} on-error {}
+:do {add list=$AddressList comment=claude.ai address=34.226.102.105} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.226.11.40} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.226.115.143} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.226.160.168} on-error {}
@@ -339,14 +350,3 @@
 :do {add list=$AddressList comment=claude.ai address=35.170.0.240} on-error {}
 :do {add list=$AddressList comment=claude.ai address=35.170.154.95} on-error {}
 :do {add list=$AddressList comment=claude.ai address=35.170.165.44} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.170.255.4} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.171.118.84} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.171.122.12} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.171.13.95} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.171.250.197} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.172.22.72} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.172.69.50} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.173.146.185} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.173.17.243} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.173.173.241} on-error {}
-:do {add list=$AddressList comment=claude.ai address=35.173.176.99} on-error {}

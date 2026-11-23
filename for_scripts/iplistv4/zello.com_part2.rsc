@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=zello.com address=3.168.40.31} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.168.40.46} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.168.40.48} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.169.173.127} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.169.173.34} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.169.173.45} on-error {}
@@ -107,9 +110,11 @@
 :do {add list=$AddressList comment=zello.com address=3.94.220.122} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.94.244.189} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.192.113.203} on-error {}
+:do {add list=$AddressList comment=zello.com address=32.193.124.178} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.195.119.157} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.195.152.16} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.195.178.126} on-error {}
+:do {add list=$AddressList comment=zello.com address=32.196.198.46} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.196.20.29} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.198.164.158} on-error {}
 :do {add list=$AddressList comment=zello.com address=32.198.241.17} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=zello.com address=65.8.202.80} on-error {}
 :do {add list=$AddressList comment=zello.com address=65.9.189.103} on-error {}
 :do {add list=$AddressList comment=zello.com address=65.9.189.113} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.189.6} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.189.89} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.95.28} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.95.46} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.95.71} on-error {}

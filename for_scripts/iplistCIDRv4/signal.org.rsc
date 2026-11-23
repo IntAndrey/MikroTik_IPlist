@@ -159,6 +159,7 @@
 :do {add list=$AddressList comment=signal.org address=3.87.230.25/32} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.88.243.35/32} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.92.125.175/32} on-error {}
+:do {add list=$AddressList comment=signal.org address=3.92.7.8/32} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.95.140.158/32} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.95.48.24/32} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.192.0.0/12} on-error {}

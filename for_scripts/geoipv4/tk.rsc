@@ -10,6 +10,9 @@
 :do {add list=$AddressList comment=tk address=104.28.29.49/32} on-error {}
 :do {add list=$AddressList comment=tk address=104.28.90.59/32} on-error {}
 :do {add list=$AddressList comment=tk address=104.29.197.220/32} on-error {}
+:do {add list=$AddressList comment=tk address=136.23.13.114/32} on-error {}
+:do {add list=$AddressList comment=tk address=136.23.32.143/32} on-error {}
+:do {add list=$AddressList comment=tk address=136.23.34.136/32} on-error {}
 :do {add list=$AddressList comment=tk address=14.1.92.0/23} on-error {}
 :do {add list=$AddressList comment=tk address=140.248.56.219/32} on-error {}
 :do {add list=$AddressList comment=tk address=140.248.57.219/32} on-error {}

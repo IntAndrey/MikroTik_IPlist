@@ -71,6 +71,7 @@
 :do {add list=$AddressList comment=telegram.org address=142.251.38.243} on-error {}
 :do {add list=$AddressList comment=telegram.org address=142.251.38.83} on-error {}
 :do {add list=$AddressList comment=telegram.org address=142.251.39.147} on-error {}
+:do {add list=$AddressList comment=telegram.org address=143.198.248.7} on-error {}
 :do {add list=$AddressList comment=telegram.org address=143.204.55.100} on-error {}
 :do {add list=$AddressList comment=telegram.org address=143.204.55.107} on-error {}
 :do {add list=$AddressList comment=telegram.org address=143.204.55.116} on-error {}
@@ -301,6 +302,7 @@
 :do {add list=$AddressList comment=telegram.org address=3.72.22.14} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.73.231.206} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.75.64.222} on-error {}
+:do {add list=$AddressList comment=telegram.org address=3.76.63.222} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.77.169.114} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.77.228.127} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.78.139.112} on-error {}
@@ -318,6 +320,7 @@
 :do {add list=$AddressList comment=telegram.org address=52.222.236.41} on-error {}
 :do {add list=$AddressList comment=telegram.org address=52.28.133.13} on-error {}
 :do {add list=$AddressList comment=telegram.org address=52.28.161.154} on-error {}
+:do {add list=$AddressList comment=telegram.org address=52.28.239.32} on-error {}
 :do {add list=$AddressList comment=telegram.org address=52.57.114.196} on-error {}
 :do {add list=$AddressList comment=telegram.org address=52.57.18.104} on-error {}
 :do {add list=$AddressList comment=telegram.org address=52.59.155.110} on-error {}
@@ -341,12 +344,9 @@
 :do {add list=$AddressList comment=telegram.org address=63.176.229.55} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.177.131.49} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.177.159.128} on-error {}
+:do {add list=$AddressList comment=telegram.org address=63.178.77.251} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.179.37.46} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.180.152.188} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.180.46.38} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.181.11.156} on-error {}
 :do {add list=$AddressList comment=telegram.org address=63.181.122.202} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.181.130.96} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.181.136.187} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.181.84.68} on-error {}
-:do {add list=$AddressList comment=telegram.org address=63.182.128.88} on-error {}

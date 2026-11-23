@@ -75,7 +75,6 @@
 :do {add list=$AddressList comment=cu address=190.6.64.0/19} on-error {}
 :do {add list=$AddressList comment=cu address=190.92.112.0/20} on-error {}
 :do {add list=$AddressList comment=cu address=192.227.203.128/25} on-error {}
-:do {add list=$AddressList comment=cu address=194.50.99.51/32} on-error {}
 :do {add list=$AddressList comment=cu address=196.1.112.0/24} on-error {}
 :do {add list=$AddressList comment=cu address=196.1.135.0/24} on-error {}
 :do {add list=$AddressList comment=cu address=196.3.152.0/24} on-error {}

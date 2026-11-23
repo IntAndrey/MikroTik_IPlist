@@ -77,6 +77,7 @@
 :do {add list=$AddressList comment=signal.org address=3.87.230.25} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.88.243.35} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.92.125.175} on-error {}
+:do {add list=$AddressList comment=signal.org address=3.92.7.8} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.95.140.158} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.95.48.24} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.193.118.83} on-error {}
@@ -90,6 +91,7 @@
 :do {add list=$AddressList comment=signal.org address=32.195.14.32} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.195.85.16} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.195.94.239} on-error {}
+:do {add list=$AddressList comment=signal.org address=32.196.247.140} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.196.91.227} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.197.5.247} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.197.67.211} on-error {}
@@ -100,6 +102,7 @@
 :do {add list=$AddressList comment=signal.org address=32.199.101.82} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.199.222.246} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.199.92.31} on-error {}
+:do {add list=$AddressList comment=signal.org address=32.201.155.73} on-error {}
 :do {add list=$AddressList comment=signal.org address=32.201.252.214} on-error {}
 :do {add list=$AddressList comment=signal.org address=34.0.251.209} on-error {}
 :do {add list=$AddressList comment=signal.org address=34.102.228.46} on-error {}
@@ -313,6 +316,7 @@
 :do {add list=$AddressList comment=signal.org address=44.216.56.48} on-error {}
 :do {add list=$AddressList comment=signal.org address=44.217.118.62} on-error {}
 :do {add list=$AddressList comment=signal.org address=44.217.162.176} on-error {}
+:do {add list=$AddressList comment=signal.org address=44.217.199.141} on-error {}
 :do {add list=$AddressList comment=signal.org address=44.217.223.222} on-error {}
 :do {add list=$AddressList comment=signal.org address=44.217.252.147} on-error {}
 :do {add list=$AddressList comment=signal.org address=44.217.51.100} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=signal.org address=52.2.48.2} on-error {}
 :do {add list=$AddressList comment=signal.org address=52.20.24.186} on-error {}
 :do {add list=$AddressList comment=signal.org address=52.20.89.197} on-error {}
-:do {add list=$AddressList comment=signal.org address=52.200.96.77} on-error {}
-:do {add list=$AddressList comment=signal.org address=52.201.166.234} on-error {}
-:do {add list=$AddressList comment=signal.org address=52.201.35.214} on-error {}
-:do {add list=$AddressList comment=signal.org address=52.201.62.255} on-error {}

@@ -14,8 +14,6 @@
 :do {add list=$AddressList comment=ng address=41.78.8.0/22} on-error {}
 :do {add list=$AddressList comment=ng address=41.78.80.0/22} on-error {}
 :do {add list=$AddressList comment=ng address=41.78.88.0/22} on-error {}
-:do {add list=$AddressList comment=ng address=41.79.116.0/22} on-error {}
-:do {add list=$AddressList comment=ng address=41.79.152.0/22} on-error {}
 :do {add list=$AddressList comment=ng address=41.79.204.0/22} on-error {}
 :do {add list=$AddressList comment=ng address=41.79.4.0/22} on-error {}
 :do {add list=$AddressList comment=ng address=41.79.64.0/22} on-error {}

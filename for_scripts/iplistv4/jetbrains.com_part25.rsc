@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=jetbrains.com address=3.163.24.92} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.163.24.98} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.163.24.99} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.163.63.110} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.163.63.13} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.163.63.22} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.163.63.27} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.163.63.30} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.163.63.45} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.163.63.66} on-error {}
@@ -247,6 +254,7 @@
 :do {add list=$AddressList comment=jetbrains.com address=3.164.240.26} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.240.27} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.240.28} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=3.164.240.29} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.240.3} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.240.30} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.240.31} on-error {}
@@ -342,11 +350,3 @@
 :do {add list=$AddressList comment=jetbrains.com address=3.164.68.125} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.68.126} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=3.164.68.13} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.14} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.18} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.2} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.23} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.24} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.25} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.27} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=3.164.68.30} on-error {}

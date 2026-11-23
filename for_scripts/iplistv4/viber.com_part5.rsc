@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=viber.com address=108.157.214.38} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.39} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.4} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.40} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.42} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.43} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.45} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.46} on-error {}
+:do {add list=$AddressList comment=viber.com address=108.157.214.47} on-error {}
 :do {add list=$AddressList comment=viber.com address=108.157.214.48} on-error {}
 :do {add list=$AddressList comment=viber.com address=108.157.214.49} on-error {}
 :do {add list=$AddressList comment=viber.com address=108.157.214.5} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=viber.com address=13.224.103.37} on-error {}
 :do {add list=$AddressList comment=viber.com address=13.224.103.39} on-error {}
 :do {add list=$AddressList comment=viber.com address=13.224.103.43} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.47} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.48} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.49} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.51} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.52} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.57} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.58} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.59} on-error {}
-:do {add list=$AddressList comment=viber.com address=13.224.103.6} on-error {}

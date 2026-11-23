@@ -1,5 +1,18 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.8} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.80} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.81} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.82} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.89} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.9} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.90} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.91} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.96} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.97} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.98} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.95.111.99} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.96.163.78} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.96.163.79} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.96.163.80} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.96.163.82} on-error {}
@@ -337,16 +350,3 @@
 :do {add list=$AddressList comment=tiktok.com address=108.160.166.61} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=108.160.166.62} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=108.160.166.9} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.147} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.148} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.156} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.158} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.159} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.165} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.167} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.174} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.167.30} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.169.171} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.169.174} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.169.175} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=108.160.169.178} on-error {}

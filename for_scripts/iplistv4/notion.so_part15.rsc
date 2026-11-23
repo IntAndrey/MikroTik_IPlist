@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=notion.so address=52.92.185.234} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.242} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.250} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.26} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.34} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.42} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.50} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.58} on-error {}
+:do {add list=$AddressList comment=notion.so address=52.92.185.66} on-error {}
 :do {add list=$AddressList comment=notion.so address=52.92.185.74} on-error {}
 :do {add list=$AddressList comment=notion.so address=52.92.185.82} on-error {}
 :do {add list=$AddressList comment=notion.so address=52.92.185.90} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=notion.so address=52.92.196.226} on-error {}
 :do {add list=$AddressList comment=notion.so address=52.92.196.234} on-error {}
 :do {add list=$AddressList comment=notion.so address=52.92.196.242} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.250} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.26} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.34} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.42} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.50} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.58} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.66} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.74} on-error {}
-:do {add list=$AddressList comment=notion.so address=52.92.196.82} on-error {}

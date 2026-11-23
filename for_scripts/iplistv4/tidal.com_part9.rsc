@@ -1,5 +1,18 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=tidal.com address=52.222.149.107} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.111} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.126} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.21} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.39} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.40} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.41} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.45} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.56} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.63} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.69} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.82} on-error {}
+:do {add list=$AddressList comment=tidal.com address=52.222.149.89} on-error {}
 :do {add list=$AddressList comment=tidal.com address=52.222.149.97} on-error {}
 :do {add list=$AddressList comment=tidal.com address=52.222.154.100} on-error {}
 :do {add list=$AddressList comment=tidal.com address=52.222.154.106} on-error {}
@@ -243,9 +256,13 @@
 :do {add list=$AddressList comment=tidal.com address=54.192.137.53} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.137.89} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.137.95} on-error {}
+:do {add list=$AddressList comment=tidal.com address=54.192.138.105} on-error {}
+:do {add list=$AddressList comment=tidal.com address=54.192.138.15} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.138.30} on-error {}
+:do {add list=$AddressList comment=tidal.com address=54.192.138.57} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.138.76} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.138.84} on-error {}
+:do {add list=$AddressList comment=tidal.com address=54.192.138.9} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.138.91} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.35.102} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.35.115} on-error {}
@@ -290,6 +307,7 @@
 :do {add list=$AddressList comment=tidal.com address=54.192.97.242} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.97.35} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.192.97.4} on-error {}
+:do {add list=$AddressList comment=tidal.com address=54.197.151.27} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.197.163.173} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.198.239.254} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.211.185.38} on-error {}
@@ -332,21 +350,3 @@
 :do {add list=$AddressList comment=tidal.com address=54.230.172.30} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.230.172.31} on-error {}
 :do {add list=$AddressList comment=tidal.com address=54.230.172.4} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.5} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.57} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.60} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.64} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.65} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.69} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.84} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.9} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.172.93} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.100} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.104} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.121} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.123} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.2} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.21} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.25} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.3} on-error {}
-:do {add list=$AddressList comment=tidal.com address=54.230.183.44} on-error {}

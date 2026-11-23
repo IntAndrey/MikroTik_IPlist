@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=jetbrains.com address=13.32.121.125} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=13.32.121.14} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=13.32.121.15} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=13.32.121.16} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=13.32.121.2} on-error {}
+:do {add list=$AddressList comment=jetbrains.com address=13.32.121.26} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=13.32.121.32} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=13.32.121.34} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=13.32.121.42} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=jetbrains.com address=13.33.235.78} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=13.33.235.8} on-error {}
 :do {add list=$AddressList comment=jetbrains.com address=13.33.235.80} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=13.33.235.82} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=13.33.235.84} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=13.33.235.86} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=13.33.235.87} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=13.33.235.88} on-error {}
-:do {add list=$AddressList comment=jetbrains.com address=13.33.235.9} on-error {}

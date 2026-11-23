@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=svoboda.org address=23.220.180.19} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.225.192} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.225.227} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.227.196} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.227.198} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.227.206} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.227.219} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.24.20} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=23.221.24.21} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=23.221.24.26} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=23.221.24.4} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=23.222.16.153} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=svoboda.org address=3.161.213.122} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=3.161.213.22} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=3.161.213.81} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.161.213.84} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.161.82.129} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.161.82.17} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.161.82.53} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.161.82.69} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.162.3.16} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.162.3.57} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.162.3.74} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=3.162.3.89} on-error {}
