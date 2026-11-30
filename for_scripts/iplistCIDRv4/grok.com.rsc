@@ -8,6 +8,7 @@
 :do {add list=$AddressList comment=grok.com address=172.66.169.83/32} on-error {}
 :do {add list=$AddressList comment=grok.com address=18.144.112.110/32} on-error {}
 :do {add list=$AddressList comment=grok.com address=18.144.127.35/32} on-error {}
+:do {add list=$AddressList comment=grok.com address=18.144.136.226/32} on-error {}
 :do {add list=$AddressList comment=grok.com address=184.169.128.0/17} on-error {}
 :do {add list=$AddressList comment=grok.com address=188.114.96.0/22} on-error {}
 :do {add list=$AddressList comment=grok.com address=199.16.156.0/22} on-error {}

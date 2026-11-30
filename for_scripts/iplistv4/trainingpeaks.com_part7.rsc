@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.112} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.113} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.124} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.125} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.126} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.127} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.13} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.17} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=3.174.230.18} on-error {}
@@ -242,6 +248,7 @@
 :do {add list=$AddressList comment=trainingpeaks.com address=34.195.251.148} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=34.196.102.140} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=34.196.240.115} on-error {}
+:do {add list=$AddressList comment=trainingpeaks.com address=34.196.66.68} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=34.196.86.47} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=34.196.93.162} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=34.197.132.214} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=trainingpeaks.com address=35.174.195.246} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=35.174.42.55} on-error {}
 :do {add list=$AddressList comment=trainingpeaks.com address=35.175.14.72} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=35.175.7.216} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=44.193.116.202} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=44.193.32.147} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=44.193.54.57} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=44.194.161.204} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=44.194.201.237} on-error {}
-:do {add list=$AddressList comment=trainingpeaks.com address=44.195.245.226} on-error {}

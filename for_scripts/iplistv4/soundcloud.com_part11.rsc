@@ -1,5 +1,21 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.119} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.120} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.123} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.13} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.18} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.19} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.22} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.23} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.24} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.27} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.31} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.37} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.40} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.45} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.50} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=18.66.27.56} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=18.66.27.57} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=18.66.27.60} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=18.66.27.63} on-error {}
@@ -334,19 +350,3 @@
 :do {add list=$AddressList comment=soundcloud.com address=3.161.44.10} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=3.161.44.4} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=3.161.44.61} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.44.72} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.102} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.11} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.111} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.113} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.116} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.117} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.123} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.126} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.127} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.26} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.28} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.3} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.32} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.33} on-error {}
-:do {add list=$AddressList comment=soundcloud.com address=3.161.82.37} on-error {}

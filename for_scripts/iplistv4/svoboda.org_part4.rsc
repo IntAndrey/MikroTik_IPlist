@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=svoboda.org address=2.16.199.187} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=2.16.199.195} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=2.16.199.209} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=2.16.204.144} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.16.204.156} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.16.204.158} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.16.204.16} on-error {}
@@ -330,6 +334,7 @@
 :do {add list=$AddressList comment=svoboda.org address=2.21.69.32} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.21.69.75} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.21.69.98} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=2.21.79.40} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.21.79.57} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.21.79.73} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.21.79.74} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=svoboda.org address=2.22.151.23} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.22.151.47} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.22.173.30} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.22.225.11} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.22.225.18} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.22.225.19} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.22.225.24} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.22.225.57} on-error {}

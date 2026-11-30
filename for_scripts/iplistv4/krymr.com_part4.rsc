@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=krymr.com address=2.17.177.116} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.17.182.252} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.17.198.49} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.17.198.58} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.17.198.66} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.17.211.208} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.17.22.10} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.17.22.113} on-error {}
@@ -79,6 +84,7 @@
 :do {add list=$AddressList comment=krymr.com address=2.19.197.123} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.197.90} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.197.96} on-error {}
+:do {add list=$AddressList comment=krymr.com address=2.19.198.251} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.248.141} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.248.148} on-error {}
 :do {add list=$AddressList comment=krymr.com address=2.19.248.150} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=krymr.com address=23.15.240.161} on-error {}
 :do {add list=$AddressList comment=krymr.com address=23.15.240.177} on-error {}
 :do {add list=$AddressList comment=krymr.com address=23.15.241.24} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.15.241.66} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.15.241.67} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.36.41} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.36.46} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.36.51} on-error {}
-:do {add list=$AddressList comment=krymr.com address=23.192.46.18} on-error {}

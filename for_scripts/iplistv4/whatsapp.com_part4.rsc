@@ -185,6 +185,7 @@
 :do {add list=$AddressList comment=whatsapp.com address=217.64.101.226} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=217.73.140.34} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=217.76.71.226} on-error {}
+:do {add list=$AddressList comment=whatsapp.com address=217.76.76.225} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=217.79.128.161} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=219.76.57.161} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=219.76.57.225} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=whatsapp.com address=40.101.112.73} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=40.101.113.129} on-error {}
 :do {add list=$AddressList comment=whatsapp.com address=40.101.113.5} on-error {}
-:do {add list=$AddressList comment=whatsapp.com address=40.101.113.66} on-error {}

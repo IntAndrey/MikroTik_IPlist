@@ -156,6 +156,7 @@
 :do {add list=$AddressList comment=chatgpt.com address=13.32.110.17} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=13.32.110.35} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=13.32.110.69} on-error {}
+:do {add list=$AddressList comment=chatgpt.com address=13.32.20.44} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=13.32.46.190} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=13.32.99.102} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=13.32.99.15} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=chatgpt.com address=18.239.208.62} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=18.244.0.40} on-error {}
 :do {add list=$AddressList comment=chatgpt.com address=18.244.102.16} on-error {}
-:do {add list=$AddressList comment=chatgpt.com address=18.244.102.44} on-error {}

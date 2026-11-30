@@ -1,8 +1,13 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS212238 address=79.182.11.0/24} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.127.174.0/23} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.127.176.0/24} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.127.180.0/22} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.127.184.0/22} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.127.189.0/24} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.135.105.0/24} on-error {}
+:do {add list=$AddressList comment=AS212238 address=79.176.255.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=79.182.135.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=79.182.38.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=79.98.183.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=79.99.150.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=79.99.75.0/24} on-error {}
@@ -10,6 +15,7 @@
 :do {add list=$AddressList comment=AS212238 address=80.174.119.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=80.174.120.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=80.174.127.0/24} on-error {}
+:do {add list=$AddressList comment=AS212238 address=80.46.128.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.17.122.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.180.112.0/21} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.180.120.0/22} on-error {}
@@ -17,8 +23,14 @@
 :do {add list=$AddressList comment=AS212238 address=81.181.48.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.181.50.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.188.0.0/23} on-error {}
+:do {add list=$AddressList comment=AS212238 address=81.188.107.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.188.114.0/23} on-error {}
+:do {add list=$AddressList comment=AS212238 address=81.188.116.0/22} on-error {}
+:do {add list=$AddressList comment=AS212238 address=81.188.124.0/23} on-error {}
+:do {add list=$AddressList comment=AS212238 address=81.188.13.0/24} on-error {}
+:do {add list=$AddressList comment=AS212238 address=81.188.14.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.188.16.0/20} on-error {}
+:do {add list=$AddressList comment=AS212238 address=81.188.162.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.188.164.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.188.174.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=81.188.192.0/18} on-error {}
@@ -338,15 +350,3 @@
 :do {add list=$AddressList comment=AS212238 address=91.147.126.0/23} on-error {}
 :do {add list=$AddressList comment=AS212238 address=91.188.255.0/24} on-error {}
 :do {add list=$AddressList comment=AS212238 address=91.194.201.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.196.69.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.205.106.0/23} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.208.213.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.213.4.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.214.168.0/22} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.214.64.0/23} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.220.202.0/23} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.223.94.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.225.15.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.228.13.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=91.232.20.0/24} on-error {}
-:do {add list=$AddressList comment=AS212238 address=92.112.119.0/24} on-error {}

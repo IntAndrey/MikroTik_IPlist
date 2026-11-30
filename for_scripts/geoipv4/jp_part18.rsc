@@ -1,10 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=jp address=172.224.24.0/24} on-error {}
-:do {add list=$AddressList comment=jp address=172.224.240.128/27} on-error {}
-:do {add list=$AddressList comment=jp address=172.224.252.0/31} on-error {}
-:do {add list=$AddressList comment=jp address=172.225.122.0/25} on-error {}
-:do {add list=$AddressList comment=jp address=172.225.122.192/26} on-error {}
 :do {add list=$AddressList comment=jp address=172.225.123.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=172.225.124.176/28} on-error {}
 :do {add list=$AddressList comment=jp address=172.225.124.192/27} on-error {}
@@ -213,7 +208,9 @@
 :do {add list=$AddressList comment=jp address=177.0.130.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=177.0.135.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=177.0.136.0/21} on-error {}
+:do {add list=$AddressList comment=jp address=177.1.199.208/29} on-error {}
 :do {add list=$AddressList comment=jp address=177.2.184.0/21} on-error {}
+:do {add list=$AddressList comment=jp address=177.29.254.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=177.3.88.0/21} on-error {}
 :do {add list=$AddressList comment=jp address=177.4.80.0/20} on-error {}
 :do {add list=$AddressList comment=jp address=178.157.56.0/21} on-error {}
@@ -232,6 +229,7 @@
 :do {add list=$AddressList comment=jp address=178.93.167.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=178.94.150.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=178.94.170.0/24} on-error {}
+:do {add list=$AddressList comment=jp address=178.95.23.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=178.95.237.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=178.95.46.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=178.95.52.0/23} on-error {}
@@ -239,6 +237,8 @@
 :do {add list=$AddressList comment=jp address=178.95.56.0/23} on-error {}
 :do {add list=$AddressList comment=jp address=178.95.72.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=178.95.78.0/23} on-error {}
+:do {add list=$AddressList comment=jp address=178.95.97.0/24} on-error {}
+:do {add list=$AddressList comment=jp address=178.95.98.0/23} on-error {}
 :do {add list=$AddressList comment=jp address=179.198.36.0/22} on-error {}
 :do {add list=$AddressList comment=jp address=179.253.252.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=179.61.139.0/24} on-error {}
@@ -274,14 +274,12 @@
 :do {add list=$AddressList comment=jp address=180.178.80.0/21} on-error {}
 :do {add list=$AddressList comment=jp address=180.178.88.0/22} on-error {}
 :do {add list=$AddressList comment=jp address=180.188.208.0/20} on-error {}
-:do {add list=$AddressList comment=jp address=180.189.0.0/21} on-error {}
+:do {add list=$AddressList comment=jp address=180.189.0.0/20} on-error {}
 :do {add list=$AddressList comment=jp address=180.189.128.0/21} on-error {}
-:do {add list=$AddressList comment=jp address=180.189.14.0/23} on-error {}
 :do {add list=$AddressList comment=jp address=180.189.224.0/19} on-error {}
 :do {add list=$AddressList comment=jp address=180.189.32.0/20} on-error {}
 :do {add list=$AddressList comment=jp address=180.189.48.0/22} on-error {}
 :do {add list=$AddressList comment=jp address=180.189.56.0/21} on-error {}
-:do {add list=$AddressList comment=jp address=180.189.8.0/22} on-error {}
 :do {add list=$AddressList comment=jp address=180.196.0.0/14} on-error {}
 :do {add list=$AddressList comment=jp address=180.200.0.0/17} on-error {}
 :do {add list=$AddressList comment=jp address=180.200.224.0/21} on-error {}
@@ -350,3 +348,5 @@
 :do {add list=$AddressList comment=jp address=180.94.1.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=180.94.192.0/20} on-error {}
 :do {add list=$AddressList comment=jp address=180.94.208.0/21} on-error {}
+:do {add list=$AddressList comment=jp address=180.94.240.0/20} on-error {}
+:do {add list=$AddressList comment=jp address=180.94.40.0/21} on-error {}

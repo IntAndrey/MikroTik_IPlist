@@ -100,6 +100,7 @@
 :do {add list=$AddressList comment=make.com address=52.54.96.194/32} on-error {}
 :do {add list=$AddressList comment=make.com address=52.84.0.0/14} on-error {}
 :do {add list=$AddressList comment=make.com address=54.154.0.0/16} on-error {}
+:do {add list=$AddressList comment=make.com address=54.155.10.177/32} on-error {}
 :do {add list=$AddressList comment=make.com address=54.155.69.172/32} on-error {}
 :do {add list=$AddressList comment=make.com address=54.160.0.0/11} on-error {}
 :do {add list=$AddressList comment=make.com address=54.192.0.0/16} on-error {}

@@ -3,7 +3,6 @@
 :do {add list=$AddressList comment=AS42366 address=145.14.136.0/21} on-error {}
 :do {add list=$AddressList comment=AS42366 address=185.169.3.0/24} on-error {}
 :do {add list=$AddressList comment=AS42366 address=185.171.96.0/22} on-error {}
-:do {add list=$AddressList comment=AS42366 address=185.175.210.0/23} on-error {}
 :do {add list=$AddressList comment=AS42366 address=185.175.232.0/22} on-error {}
 :do {add list=$AddressList comment=AS42366 address=185.176.228.0/22} on-error {}
 :do {add list=$AddressList comment=AS42366 address=185.178.32.0/22} on-error {}

@@ -132,8 +132,15 @@
 :do {add list=$AddressList comment=spotify.com address=104.123.68.114} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.115} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.121} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.123} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.128} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.129} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.130} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.131} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.136} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.137} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.145} on-error {}
+:do {add list=$AddressList comment=spotify.com address=104.123.68.147} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.155} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.185} on-error {}
 :do {add list=$AddressList comment=spotify.com address=104.123.68.67} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=spotify.com address=151.101.39.42} on-error {}
 :do {add list=$AddressList comment=spotify.com address=151.101.46.248} on-error {}
 :do {add list=$AddressList comment=spotify.com address=151.101.46.250} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.47.42} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.6.248} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.6.250} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.62.248} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.66.250} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.67.42} on-error {}
-:do {add list=$AddressList comment=spotify.com address=151.101.7.42} on-error {}

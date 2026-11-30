@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=dw.com address=23.219.234.52} on-error {}
+:do {add list=$AddressList comment=dw.com address=23.219.78.40} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.219.78.46} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.220.113.94} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.220.189.58} on-error {}
@@ -244,6 +246,7 @@
 :do {add list=$AddressList comment=dw.com address=23.72.252.137} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.72.36.112} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.72.36.120} on-error {}
+:do {add list=$AddressList comment=dw.com address=23.73.2.104} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.73.2.148} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.73.2.152} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.73.2.72} on-error {}
@@ -252,6 +255,7 @@
 :do {add list=$AddressList comment=dw.com address=23.73.2.87} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.73.2.90} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.73.2.93} on-error {}
+:do {add list=$AddressList comment=dw.com address=23.73.2.99} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.74.161.38} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.74.173.19} on-error {}
 :do {add list=$AddressList comment=dw.com address=23.75.20.105} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=dw.com address=88.221.132.155} on-error {}
 :do {add list=$AddressList comment=dw.com address=88.221.132.161} on-error {}
 :do {add list=$AddressList comment=dw.com address=88.221.132.171} on-error {}
-:do {add list=$AddressList comment=dw.com address=88.221.132.193} on-error {}
-:do {add list=$AddressList comment=dw.com address=88.221.132.195} on-error {}
-:do {add list=$AddressList comment=dw.com address=88.221.132.224} on-error {}
-:do {add list=$AddressList comment=dw.com address=88.221.132.59} on-error {}

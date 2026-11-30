@@ -143,6 +143,7 @@
 :do {add list=$AddressList comment=thetruestory.news address=188.114.96.0} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.96.1} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.96.10} on-error {}
+:do {add list=$AddressList comment=thetruestory.news address=188.114.96.11} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.96.12} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.96.2} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.96.3} on-error {}
@@ -152,6 +153,7 @@
 :do {add list=$AddressList comment=thetruestory.news address=188.114.97.0} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.97.1} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.97.10} on-error {}
+:do {add list=$AddressList comment=thetruestory.news address=188.114.97.11} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.97.12} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.97.2} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=188.114.97.3} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=thetruestory.news address=3.164.230.92} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=3.164.230.97} on-error {}
 :do {add list=$AddressList comment=thetruestory.news address=3.164.240.105} on-error {}
-:do {add list=$AddressList comment=thetruestory.news address=3.164.240.109} on-error {}
-:do {add list=$AddressList comment=thetruestory.news address=3.164.240.114} on-error {}

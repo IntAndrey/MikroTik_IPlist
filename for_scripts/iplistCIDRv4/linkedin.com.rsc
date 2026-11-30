@@ -113,6 +113,7 @@
 :do {add list=$AddressList comment=linkedin.com address=23.222.0.0/16} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.32.0.0/16} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.34.0.0/15} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.36.0.0/16} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.38.0.0/16} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.41.0.0/16} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.43.0.0/16} on-error {}

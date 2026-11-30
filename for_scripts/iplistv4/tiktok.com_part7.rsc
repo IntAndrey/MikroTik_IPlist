@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=tiktok.com address=104.166.170.136} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.166.175.2} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.166.175.26} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.166.182.103} on-error {}
@@ -41,6 +42,8 @@
 :do {add list=$AddressList comment=tiktok.com address=104.166.182.25} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.166.182.26} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.166.182.27} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.22.123.139} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=104.22.123.140} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.22.123.205} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.22.123.223} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.22.123.224} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=tiktok.com address=104.76.220.233} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.76.220.24} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=104.76.220.25} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=104.76.220.26} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=104.76.220.27} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=104.76.220.32} on-error {}

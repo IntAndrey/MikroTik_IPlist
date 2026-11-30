@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=zello.com address=3.165.239.6} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.166.96.105} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.166.96.112} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.166.96.37} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.166.96.73} on-error {}
+:do {add list=$AddressList comment=zello.com address=3.168.40.107} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.168.40.31} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.168.40.46} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.168.40.48} on-error {}
@@ -158,6 +164,7 @@
 :do {add list=$AddressList comment=zello.com address=34.205.222.215} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.207.23.16} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.224.182.196} on-error {}
+:do {add list=$AddressList comment=zello.com address=34.224.47.86} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.224.95.233} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.225.24.118} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.226.187.198} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=zello.com address=54.243.211.175} on-error {}
 :do {add list=$AddressList comment=zello.com address=54.83.197.214} on-error {}
 :do {add list=$AddressList comment=zello.com address=54.85.129.120} on-error {}
-:do {add list=$AddressList comment=zello.com address=54.85.49.117} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.8.202.102} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.8.202.120} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.8.202.49} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.8.202.80} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.189.103} on-error {}
-:do {add list=$AddressList comment=zello.com address=65.9.189.113} on-error {}

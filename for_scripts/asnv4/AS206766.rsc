@@ -2,6 +2,7 @@
 /ip firewall address-list
 :do {add list=$AddressList comment=AS206766 address=109.122.2.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=109.229.220.0/23} on-error {}
+:do {add list=$AddressList comment=AS206766 address=13.141.76.0/23} on-error {}
 :do {add list=$AddressList comment=AS206766 address=140.233.186.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=146.103.27.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=149.62.36.0/24} on-error {}
@@ -15,18 +16,16 @@
 :do {add list=$AddressList comment=AS206766 address=212.180.122.0/23} on-error {}
 :do {add list=$AddressList comment=AS206766 address=212.189.39.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=217.147.166.0/23} on-error {}
+:do {add list=$AddressList comment=AS206766 address=217.217.160.0/22} on-error {}
 :do {add list=$AddressList comment=AS206766 address=217.217.31.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=31.59.198.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=36.255.94.0/23} on-error {}
 :do {add list=$AddressList comment=AS206766 address=37.202.192.0/24} on-error {}
-:do {add list=$AddressList comment=AS206766 address=45.12.80.0/24} on-error {}
-:do {add list=$AddressList comment=AS206766 address=62.84.163.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=64.7.248.0/22} on-error {}
 :do {add list=$AddressList comment=AS206766 address=77.105.14.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=77.246.211.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=78.108.62.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=79.175.115.0/24} on-error {}
-:do {add list=$AddressList comment=AS206766 address=81.168.38.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=82.110.106.0/23} on-error {}
 :do {add list=$AddressList comment=AS206766 address=82.153.99.0/24} on-error {}
 :do {add list=$AddressList comment=AS206766 address=82.38.13.0/24} on-error {}

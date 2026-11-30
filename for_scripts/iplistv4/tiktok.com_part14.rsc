@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=tiktok.com address=121.17.252.71} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=121.17.252.74} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=121.17.255.138} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=121.17.255.139} on-error {}
+:do {add list=$AddressList comment=tiktok.com address=121.17.255.140} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=121.17.255.141} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=121.29.55.164} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=122.10.85.4} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=tiktok.com address=138.113.136.84} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=138.113.136.85} on-error {}
 :do {add list=$AddressList comment=tiktok.com address=138.113.147.185} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=138.113.149.152} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=138.113.149.153} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=138.113.15.33} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=138.113.15.34} on-error {}
-:do {add list=$AddressList comment=tiktok.com address=138.113.15.35} on-error {}

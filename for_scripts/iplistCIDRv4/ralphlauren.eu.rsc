@@ -75,6 +75,7 @@
 :do {add list=$AddressList comment=ralphlauren.eu address=23.0.0.0/16} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.10.0.0/15} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.12.0.0/16} on-error {}
+:do {add list=$AddressList comment=ralphlauren.eu address=23.15.0.0/16} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.192.0.0/16} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.195.0.0/16} on-error {}
 :do {add list=$AddressList comment=ralphlauren.eu address=23.200.0.0/15} on-error {}

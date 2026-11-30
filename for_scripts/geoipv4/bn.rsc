@@ -42,6 +42,7 @@
 :do {add list=$AddressList comment=bn address=104.29.197.68/32} on-error {}
 :do {add list=$AddressList comment=bn address=104.30.169.250/32} on-error {}
 :do {add list=$AddressList comment=bn address=104.30.171.15/32} on-error {}
+:do {add list=$AddressList comment=bn address=104.30.182.240/31} on-error {}
 :do {add list=$AddressList comment=bn address=108.171.111.64/26} on-error {}
 :do {add list=$AddressList comment=bn address=109.111.197.128/25} on-error {}
 :do {add list=$AddressList comment=bn address=116.0.86.0/30} on-error {}
@@ -51,7 +52,6 @@
 :do {add list=$AddressList comment=bn address=134.82.74.152/29} on-error {}
 :do {add list=$AddressList comment=bn address=139.5.184.0/22} on-error {}
 :do {add list=$AddressList comment=bn address=140.248.33.0/31} on-error {}
-:do {add list=$AddressList comment=bn address=140.248.56.27/32} on-error {}
 :do {add list=$AddressList comment=bn address=140.248.57.27/32} on-error {}
 :do {add list=$AddressList comment=bn address=140.248.58.27/32} on-error {}
 :do {add list=$AddressList comment=bn address=140.248.59.27/32} on-error {}
@@ -119,6 +119,12 @@
 :do {add list=$AddressList comment=bn address=62.197.158.0/24} on-error {}
 :do {add list=$AddressList comment=bn address=63.246.47.64/26} on-error {}
 :do {add list=$AddressList comment=bn address=74.0.16.0/24} on-error {}
+:do {add list=$AddressList comment=bn address=87.81.254.174/31} on-error {}
+:do {add list=$AddressList comment=bn address=90.96.181.50/32} on-error {}
+:do {add list=$AddressList comment=bn address=94.192.64.174/31} on-error {}
+:do {add list=$AddressList comment=bn address=94.192.66.174/31} on-error {}
+:do {add list=$AddressList comment=bn address=94.192.68.174/31} on-error {}
+:do {add list=$AddressList comment=bn address=94.192.70.174/31} on-error {}
 :do {add list=$AddressList comment=bn address=94.192.72.176/31} on-error {}
 :do {add list=$AddressList comment=bn address=94.192.74.176/31} on-error {}
 :do {add list=$AddressList comment=bn address=94.192.76.176/31} on-error {}

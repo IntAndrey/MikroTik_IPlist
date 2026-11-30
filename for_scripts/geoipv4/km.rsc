@@ -24,7 +24,6 @@
 :do {add list=$AddressList comment=km address=104.29.206.149/32} on-error {}
 :do {add list=$AddressList comment=km address=104.29.206.150/32} on-error {}
 :do {add list=$AddressList comment=km address=140.248.40.148/31} on-error {}
-:do {add list=$AddressList comment=km address=140.248.56.118/32} on-error {}
 :do {add list=$AddressList comment=km address=140.248.57.118/32} on-error {}
 :do {add list=$AddressList comment=km address=140.248.58.118/32} on-error {}
 :do {add list=$AddressList comment=km address=140.248.59.118/32} on-error {}
@@ -39,6 +38,8 @@
 :do {add list=$AddressList comment=km address=153.67.154.0/23} on-error {}
 :do {add list=$AddressList comment=km address=154.30.30.192/26} on-error {}
 :do {add list=$AddressList comment=km address=159.26.127.80/30} on-error {}
+:do {add list=$AddressList comment=km address=163.116.164.153/32} on-error {}
+:do {add list=$AddressList comment=km address=163.116.164.154/32} on-error {}
 :do {add list=$AddressList comment=km address=163.116.205.110/31} on-error {}
 :do {add list=$AddressList comment=km address=164.160.136.0/22} on-error {}
 :do {add list=$AddressList comment=km address=170.168.49.0/24} on-error {}
@@ -48,13 +49,18 @@
 :do {add list=$AddressList comment=km address=187.13.245.0/24} on-error {}
 :do {add list=$AddressList comment=km address=195.123.237.93/32} on-error {}
 :do {add list=$AddressList comment=km address=197.255.224.0/20} on-error {}
-:do {add list=$AddressList comment=km address=41.180.150.0/24} on-error {}
 :do {add list=$AddressList comment=km address=41.194.33.0/24} on-error {}
 :do {add list=$AddressList comment=km address=5.62.60.97/32} on-error {}
 :do {add list=$AddressList comment=km address=5.62.60.98/31} on-error {}
 :do {add list=$AddressList comment=km address=74.118.126.112/30} on-error {}
 :do {add list=$AddressList comment=km address=79.135.105.72/30} on-error {}
 :do {add list=$AddressList comment=km address=80.88.136.136/29} on-error {}
+:do {add list=$AddressList comment=km address=87.81.254.198/31} on-error {}
+:do {add list=$AddressList comment=km address=90.96.190.184/32} on-error {}
+:do {add list=$AddressList comment=km address=94.192.64.198/31} on-error {}
+:do {add list=$AddressList comment=km address=94.192.66.198/31} on-error {}
+:do {add list=$AddressList comment=km address=94.192.68.198/31} on-error {}
+:do {add list=$AddressList comment=km address=94.192.70.198/31} on-error {}
 :do {add list=$AddressList comment=km address=94.192.72.200/31} on-error {}
 :do {add list=$AddressList comment=km address=94.192.74.200/31} on-error {}
 :do {add list=$AddressList comment=km address=94.192.76.200/31} on-error {}

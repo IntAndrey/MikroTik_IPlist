@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=fr address=130.117.63.0/24} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.73.192/27} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.73.232/29} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.8.0/28} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.8.128/26} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.8.32/27} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.8.72/29} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.8.96/27} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.9.0/28} on-error {}
+:do {add list=$AddressList comment=fr address=130.117.9.128/27} on-error {}
 :do {add list=$AddressList comment=fr address=130.117.9.160/29} on-error {}
 :do {add list=$AddressList comment=fr address=130.117.9.176/28} on-error {}
 :do {add list=$AddressList comment=fr address=130.117.9.224/29} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=fr address=135.125.154.0/23} on-error {}
 :do {add list=$AddressList comment=fr address=135.125.156.0/25} on-error {}
 :do {add list=$AddressList comment=fr address=135.125.156.128/27} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.160/29} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.168/30} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.176/28} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.192/29} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.200/30} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.204/32} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.206/31} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.208/31} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.211/32} on-error {}
-:do {add list=$AddressList comment=fr address=135.125.156.212/30} on-error {}

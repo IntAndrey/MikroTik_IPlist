@@ -105,6 +105,7 @@
 :do {add list=$AddressList comment=telegram.org address=3.72.171.88/32} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.72.22.14/32} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.73.231.206/32} on-error {}
+:do {add list=$AddressList comment=telegram.org address=3.75.169.216/32} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.75.64.222/32} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.76.63.222/32} on-error {}
 :do {add list=$AddressList comment=telegram.org address=3.77.169.114/32} on-error {}

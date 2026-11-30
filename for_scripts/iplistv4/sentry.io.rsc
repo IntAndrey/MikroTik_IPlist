@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=sentry.io address=104.18.30.89} on-error {}
+:do {add list=$AddressList comment=sentry.io address=104.18.31.89} on-error {}
 :do {add list=$AddressList comment=sentry.io address=104.21.112.1} on-error {}
 :do {add list=$AddressList comment=sentry.io address=104.21.16.1} on-error {}
 :do {add list=$AddressList comment=sentry.io address=104.21.32.1} on-error {}
@@ -309,3 +311,5 @@
 :do {add list=$AddressList comment=sentry.io address=76.76.21.61} on-error {}
 :do {add list=$AddressList comment=sentry.io address=76.76.21.93} on-error {}
 :do {add list=$AddressList comment=sentry.io address=76.76.21.98} on-error {}
+:do {add list=$AddressList comment=sentry.io address=8.47.69.0} on-error {}
+:do {add list=$AddressList comment=sentry.io address=8.6.112.0} on-error {}

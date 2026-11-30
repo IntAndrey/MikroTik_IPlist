@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=linktr.ee address=13.35.198.15} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.35.198.27} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.35.198.39} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.35.198.5} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.35.198.65} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.35.198.7} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.35.198.85} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=linktr.ee address=18.239.255.27} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=18.239.255.35} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=18.239.255.40} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=18.239.255.55} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=18.239.255.56} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=18.239.69.107} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=18.239.69.117} on-error {}

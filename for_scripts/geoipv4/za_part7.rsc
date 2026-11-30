@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=za address=18.99.144.0/20} on-error {}
 :do {add list=$AddressList comment=za address=182.160.16.0/23} on-error {}
 :do {add list=$AddressList comment=za address=184.28.51.0/24} on-error {}
 :do {add list=$AddressList comment=za address=184.28.55.0/24} on-error {}
@@ -45,6 +46,7 @@
 :do {add list=$AddressList comment=za address=188.164.0.192/27} on-error {}
 :do {add list=$AddressList comment=za address=188.172.217.0/24} on-error {}
 :do {add list=$AddressList comment=za address=188.214.158.0/24} on-error {}
+:do {add list=$AddressList comment=za address=189.25.121.0/24} on-error {}
 :do {add list=$AddressList comment=za address=190.106.178.0/23} on-error {}
 :do {add list=$AddressList comment=za address=190.106.180.0/23} on-error {}
 :do {add list=$AddressList comment=za address=190.106.182.0/24} on-error {}
@@ -155,6 +157,8 @@
 :do {add list=$AddressList comment=za address=194.147.64.0/24} on-error {}
 :do {add list=$AddressList comment=za address=194.15.51.0/28} on-error {}
 :do {add list=$AddressList comment=za address=194.196.46.10/32} on-error {}
+:do {add list=$AddressList comment=za address=194.196.46.113/32} on-error {}
+:do {add list=$AddressList comment=za address=194.196.46.121/32} on-error {}
 :do {add list=$AddressList comment=za address=194.196.46.16/28} on-error {}
 :do {add list=$AddressList comment=za address=194.196.46.2/32} on-error {}
 :do {add list=$AddressList comment=za address=194.25.122.0/32} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=za address=196.197.4.0/24} on-error {}
 :do {add list=$AddressList comment=za address=196.197.6.0/23} on-error {}
 :do {add list=$AddressList comment=za address=196.2.128.0/18} on-error {}
-:do {add list=$AddressList comment=za address=196.2.16.0/20} on-error {}
-:do {add list=$AddressList comment=za address=196.2.3.0/24} on-error {}
-:do {add list=$AddressList comment=za address=196.2.32.0/19} on-error {}
-:do {add list=$AddressList comment=za address=196.2.96.0/19} on-error {}

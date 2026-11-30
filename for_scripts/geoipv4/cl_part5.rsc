@@ -1,6 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=cl address=206.62.248.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=206.63.200.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=206.84.0.0/20} on-error {}
 :do {add list=$AddressList comment=cl address=207.210.102.0/24} on-error {}
@@ -14,6 +13,7 @@
 :do {add list=$AddressList comment=cl address=207.248.102.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=207.248.192.0/19} on-error {}
 :do {add list=$AddressList comment=cl address=208.122.44.0/27} on-error {}
+:do {add list=$AddressList comment=cl address=208.122.61.192/26} on-error {}
 :do {add list=$AddressList comment=cl address=208.127.150.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=208.127.170.116/30} on-error {}
 :do {add list=$AddressList comment=cl address=208.127.170.120/29} on-error {}
@@ -163,6 +163,9 @@
 :do {add list=$AddressList comment=cl address=34.34.252.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=34.82.117.148/32} on-error {}
 :do {add list=$AddressList comment=cl address=34.98.136.64/30} on-error {}
+:do {add list=$AddressList comment=cl address=35.109.100.0/24} on-error {}
+:do {add list=$AddressList comment=cl address=35.109.97.0/24} on-error {}
+:do {add list=$AddressList comment=cl address=35.109.98.0/23} on-error {}
 :do {add list=$AddressList comment=cl address=35.71.91.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=35.98.96.0/20} on-error {}
 :do {add list=$AddressList comment=cl address=37.139.70.0/24} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=cl address=45.239.111.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=45.239.112.0/24} on-error {}
 :do {add list=$AddressList comment=cl address=45.239.120.0/22} on-error {}
-:do {add list=$AddressList comment=cl address=45.239.208.0/22} on-error {}
-:do {add list=$AddressList comment=cl address=45.239.216.0/22} on-error {}
-:do {add list=$AddressList comment=cl address=45.239.28.0/22} on-error {}

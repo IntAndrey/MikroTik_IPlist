@@ -289,6 +289,10 @@
 :do {add list=$AddressList comment=crunchyroll.com address=13.32.220.31} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=13.32.220.42} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=13.32.220.80} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=13.32.28.45} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=13.32.28.57} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=13.32.28.58} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=13.32.28.96} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=13.32.99.116} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=13.32.99.17} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=13.32.99.45} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=crunchyroll.com address=172.64.153.54} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=18.154.161.124} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=18.154.161.15} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=18.154.161.16} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=18.154.161.17} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=18.154.161.19} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=18.154.161.35} on-error {}

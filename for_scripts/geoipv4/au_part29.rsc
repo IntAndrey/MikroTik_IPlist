@@ -1,5 +1,12 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=au address=23.200.140.0/24} on-error {}
+:do {add list=$AddressList comment=au address=23.201.0.0/21} on-error {}
+:do {add list=$AddressList comment=au address=23.202.164.0/22} on-error {}
+:do {add list=$AddressList comment=au address=23.203.248.0/24} on-error {}
+:do {add list=$AddressList comment=au address=23.205.115.0/24} on-error {}
+:do {add list=$AddressList comment=au address=23.205.116.0/23} on-error {}
+:do {add list=$AddressList comment=au address=23.206.198.0/23} on-error {}
 :do {add list=$AddressList comment=au address=23.206.224.0/24} on-error {}
 :do {add list=$AddressList comment=au address=23.206.58.0/23} on-error {}
 :do {add list=$AddressList comment=au address=23.209.183.0/24} on-error {}
@@ -124,7 +131,6 @@
 :do {add list=$AddressList comment=au address=27.106.200.0/22} on-error {}
 :do {add list=$AddressList comment=au address=27.109.108.0/22} on-error {}
 :do {add list=$AddressList comment=au address=27.111.0.0/21} on-error {}
-:do {add list=$AddressList comment=au address=27.111.228.0/22} on-error {}
 :do {add list=$AddressList comment=au address=27.111.240.0/20} on-error {}
 :do {add list=$AddressList comment=au address=27.111.64.0/21} on-error {}
 :do {add list=$AddressList comment=au address=27.111.80.0/22} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=au address=35.189.40.128/26} on-error {}
 :do {add list=$AddressList comment=au address=35.189.40.192/27} on-error {}
 :do {add list=$AddressList comment=au address=35.189.40.224/28} on-error {}
-:do {add list=$AddressList comment=au address=35.189.40.240/29} on-error {}
-:do {add list=$AddressList comment=au address=35.189.40.248/30} on-error {}
-:do {add list=$AddressList comment=au address=35.189.40.252/31} on-error {}
-:do {add list=$AddressList comment=au address=35.189.40.254/32} on-error {}
-:do {add list=$AddressList comment=au address=35.189.41.0/24} on-error {}
-:do {add list=$AddressList comment=au address=35.189.42.0/23} on-error {}

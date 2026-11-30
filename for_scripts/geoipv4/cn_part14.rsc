@@ -1,5 +1,20 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=cn address=203.27.22.0/23} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.233.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.241.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.250.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.40.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.45.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.53.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.65.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.66.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.81.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.27.88.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.28.10.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.28.112.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.28.12.0/24} on-error {}
+:do {add list=$AddressList comment=cn address=203.28.131.0/24} on-error {}
 :do {add list=$AddressList comment=cn address=203.28.136.0/24} on-error {}
 :do {add list=$AddressList comment=cn address=203.28.140.0/24} on-error {}
 :do {add list=$AddressList comment=cn address=203.28.145.0/24} on-error {}
@@ -335,18 +350,3 @@
 :do {add list=$AddressList comment=cn address=203.62.228.0/22} on-error {}
 :do {add list=$AddressList comment=cn address=203.62.234.0/24} on-error {}
 :do {add list=$AddressList comment=cn address=203.62.246.0/24} on-error {}
-:do {add list=$AddressList comment=cn address=203.65.240.0/22} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.129.0/24} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.138.0/23} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.147.0/24} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.150.0/23} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.158.0/24} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.192.0/23} on-error {}
-:do {add list=$AddressList comment=cn address=203.7.200.0/24} on-error {}
-:do {add list=$AddressList comment=cn address=203.76.160.0/22} on-error {}
-:do {add list=$AddressList comment=cn address=203.76.168.0/22} on-error {}
-:do {add list=$AddressList comment=cn address=203.76.208.0/21} on-error {}
-:do {add list=$AddressList comment=cn address=203.76.216.0/22} on-error {}
-:do {add list=$AddressList comment=cn address=203.76.240.0/22} on-error {}
-:do {add list=$AddressList comment=cn address=203.77.180.0/22} on-error {}
-:do {add list=$AddressList comment=cn address=203.78.156.0/22} on-error {}

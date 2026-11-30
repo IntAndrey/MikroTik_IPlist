@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=au address=203.32.178.0/24} on-error {}
+:do {add list=$AddressList comment=au address=203.32.180.0/23} on-error {}
+:do {add list=$AddressList comment=au address=203.32.184.0/23} on-error {}
+:do {add list=$AddressList comment=au address=203.32.21.0/24} on-error {}
+:do {add list=$AddressList comment=au address=203.32.218.0/23} on-error {}
+:do {add list=$AddressList comment=au address=203.32.22.0/23} on-error {}
+:do {add list=$AddressList comment=au address=203.32.220.0/24} on-error {}
+:do {add list=$AddressList comment=au address=203.32.223.0/24} on-error {}
+:do {add list=$AddressList comment=au address=203.32.224.0/19} on-error {}
+:do {add list=$AddressList comment=au address=203.32.24.0/24} on-error {}
 :do {add list=$AddressList comment=au address=203.32.26.0/23} on-error {}
 :do {add list=$AddressList comment=au address=203.32.28.0/24} on-error {}
 :do {add list=$AddressList comment=au address=203.32.30.0/23} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=au address=203.57.144.0/24} on-error {}
 :do {add list=$AddressList comment=au address=203.57.147.0/24} on-error {}
 :do {add list=$AddressList comment=au address=203.57.15.0/24} on-error {}
-:do {add list=$AddressList comment=au address=203.57.152.0/22} on-error {}
-:do {add list=$AddressList comment=au address=203.57.156.0/24} on-error {}
-:do {add list=$AddressList comment=au address=203.57.158.0/23} on-error {}
-:do {add list=$AddressList comment=au address=203.57.160.0/19} on-error {}
-:do {add list=$AddressList comment=au address=203.57.204.0/24} on-error {}
-:do {add list=$AddressList comment=au address=203.57.207.0/24} on-error {}
-:do {add list=$AddressList comment=au address=203.57.208.0/21} on-error {}
-:do {add list=$AddressList comment=au address=203.57.219.0/24} on-error {}
-:do {add list=$AddressList comment=au address=203.57.223.0/24} on-error {}
-:do {add list=$AddressList comment=au address=203.57.23.0/24} on-error {}

@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=crunchyroll.com address=18.64.103.76} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=18.64.183.120} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=18.64.183.37} on-error {}
+:do {add list=$AddressList comment=crunchyroll.com address=18.64.183.72} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=18.64.183.76} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=18.65.39.103} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=18.65.39.120} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=crunchyroll.com address=3.166.81.95} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=3.167.112.127} on-error {}
 :do {add list=$AddressList comment=crunchyroll.com address=3.167.112.128} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=3.167.112.32} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=3.167.112.70} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=3.167.2.119} on-error {}
-:do {add list=$AddressList comment=crunchyroll.com address=3.167.2.23} on-error {}

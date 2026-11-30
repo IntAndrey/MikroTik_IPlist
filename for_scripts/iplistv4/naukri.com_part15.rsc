@@ -1,5 +1,23 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=naukri.com address=3.161.104.103} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.104.22} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.104.87} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.104.92} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.101} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.105} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.106} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.110} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.119} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.124} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.128} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.13} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.15} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.16} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.17} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.18} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.33} on-error {}
+:do {add list=$AddressList comment=naukri.com address=3.161.119.34} on-error {}
 :do {add list=$AddressList comment=naukri.com address=3.161.119.36} on-error {}
 :do {add list=$AddressList comment=naukri.com address=3.161.119.38} on-error {}
 :do {add list=$AddressList comment=naukri.com address=3.161.119.41} on-error {}
@@ -332,21 +350,3 @@
 :do {add list=$AddressList comment=naukri.com address=3.166.14.71} on-error {}
 :do {add list=$AddressList comment=naukri.com address=3.166.14.96} on-error {}
 :do {add list=$AddressList comment=naukri.com address=3.166.65.20} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.65.54} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.65.69} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.65.71} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.81.119} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.81.22} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.81.69} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.166.81.74} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.112.120} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.112.58} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.112.7} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.112.79} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.152.106} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.152.126} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.152.40} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.152.67} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.19.10} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.19.109} on-error {}
-:do {add list=$AddressList comment=naukri.com address=3.167.19.7} on-error {}

@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=currenttime.tv address=3.169.137.36} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.137.70} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.173.120} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.173.122} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.173.35} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=3.169.173.38} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=3.169.173.42} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=3.169.173.43} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=3.169.173.77} on-error {}
@@ -287,6 +293,10 @@
 :do {add list=$AddressList comment=currenttime.tv address=65.8.20.18} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=65.8.20.52} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=65.8.20.74} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=65.8.70.125} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=65.8.70.19} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=65.8.70.29} on-error {}
+:do {add list=$AddressList comment=currenttime.tv address=65.8.70.9} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=65.9.106.17} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=65.9.106.3} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=65.9.106.40} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=currenttime.tv address=79.140.95.35} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=79.140.95.59} on-error {}
 :do {add list=$AddressList comment=currenttime.tv address=80.239.137.137} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.137.145} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.137.155} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.137.162} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.137.171} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.150.27} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.150.33} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.150.48} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.150.49} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.150.51} on-error {}
-:do {add list=$AddressList comment=currenttime.tv address=80.239.150.74} on-error {}

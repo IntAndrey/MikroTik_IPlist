@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=jp address=104.30.178.134/32} on-error {}
+:do {add list=$AddressList comment=jp address=104.30.178.154/32} on-error {}
+:do {add list=$AddressList comment=jp address=104.30.178.162/32} on-error {}
+:do {add list=$AddressList comment=jp address=104.30.178.166/32} on-error {}
+:do {add list=$AddressList comment=jp address=104.30.178.177/32} on-error {}
+:do {add list=$AddressList comment=jp address=104.30.178.182/32} on-error {}
 :do {add list=$AddressList comment=jp address=104.30.178.184/32} on-error {}
 :do {add list=$AddressList comment=jp address=104.30.178.192/32} on-error {}
 :do {add list=$AddressList comment=jp address=104.30.178.200/32} on-error {}
@@ -210,6 +216,7 @@
 :do {add list=$AddressList comment=jp address=109.110.168.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=109.110.181.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=109.111.240.0/24} on-error {}
+:do {add list=$AddressList comment=jp address=109.111.56.0/23} on-error {}
 :do {add list=$AddressList comment=jp address=109.121.33.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=109.121.61.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=109.121.62.0/24} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=jp address=112.73.187.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=112.73.202.0/24} on-error {}
 :do {add list=$AddressList comment=jp address=112.73.31.0/24} on-error {}
-:do {add list=$AddressList comment=jp address=112.73.64.0/24} on-error {}
-:do {add list=$AddressList comment=jp address=112.73.7.0/24} on-error {}
-:do {add list=$AddressList comment=jp address=112.73.91.0/24} on-error {}
-:do {add list=$AddressList comment=jp address=112.73.94.0/24} on-error {}
-:do {add list=$AddressList comment=jp address=112.78.112.0/20} on-error {}
-:do {add list=$AddressList comment=jp address=112.78.192.0/19} on-error {}
-:do {add list=$AddressList comment=jp address=113.130.0.0/18} on-error {}

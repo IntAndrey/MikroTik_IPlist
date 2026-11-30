@@ -116,6 +116,7 @@
 :do {add list=$AddressList comment=combotech address=188.114.99.229} on-error {}
 :do {add list=$AddressList comment=combotech address=188.114.99.232} on-error {}
 :do {add list=$AddressList comment=combotech address=188.114.99.236} on-error {}
+:do {add list=$AddressList comment=combotech address=46.174.143.217} on-error {}
 :do {add list=$AddressList comment=combotech address=8.47.69.0} on-error {}
 :do {add list=$AddressList comment=combotech address=8.47.69.4} on-error {}
 :do {add list=$AddressList comment=combotech address=8.47.69.5} on-error {}

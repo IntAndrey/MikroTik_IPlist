@@ -1,6 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS4766 address=61.77.20.0/22} on-error {}
 :do {add list=$AddressList comment=AS4766 address=61.77.24.0/22} on-error {}
 :do {add list=$AddressList comment=AS4766 address=61.77.28.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=61.77.30.0/23} on-error {}
@@ -146,13 +145,10 @@
 :do {add list=$AddressList comment=AS4766 address=64.81.172.0/23} on-error {}
 :do {add list=$AddressList comment=AS4766 address=65.86.144.0/23} on-error {}
 :do {add list=$AddressList comment=AS4766 address=68.167.128.0/23} on-error {}
-:do {add list=$AddressList comment=AS4766 address=71.19.135.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=74.124.196.0/24} on-error {}
-:do {add list=$AddressList comment=AS4766 address=79.176.107.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=79.176.184.0/21} on-error {}
 :do {add list=$AddressList comment=AS4766 address=79.180.102.0/23} on-error {}
 :do {add list=$AddressList comment=AS4766 address=79.180.132.0/23} on-error {}
-:do {add list=$AddressList comment=AS4766 address=79.180.2.0/23} on-error {}
 :do {add list=$AddressList comment=AS4766 address=79.180.236.0/23} on-error {}
 :do {add list=$AddressList comment=AS4766 address=79.180.254.0/23} on-error {}
 :do {add list=$AddressList comment=AS4766 address=79.180.34.0/23} on-error {}
@@ -171,7 +167,7 @@
 :do {add list=$AddressList comment=AS4766 address=84.37.2.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=84.37.23.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=85.155.90.0/23} on-error {}
-:do {add list=$AddressList comment=AS4766 address=89.30.184.0/23} on-error {}
+:do {add list=$AddressList comment=AS4766 address=85.232.191.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=9.233.32.0/20} on-error {}
 :do {add list=$AddressList comment=AS4766 address=93.152.105.0/24} on-error {}
 :do {add list=$AddressList comment=AS4766 address=93.152.108.0/24} on-error {}

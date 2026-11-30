@@ -1,5 +1,11 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=de address=149.11.228.80/30} on-error {}
+:do {add list=$AddressList comment=de address=149.11.228.84/31} on-error {}
+:do {add list=$AddressList comment=de address=149.11.228.88/29} on-error {}
+:do {add list=$AddressList comment=de address=149.11.228.96/30} on-error {}
+:do {add list=$AddressList comment=de address=149.11.229.12/30} on-error {}
+:do {add list=$AddressList comment=de address=149.11.229.16/29} on-error {}
 :do {add list=$AddressList comment=de address=149.11.229.24/30} on-error {}
 :do {add list=$AddressList comment=de address=149.11.229.6/31} on-error {}
 :do {add list=$AddressList comment=de address=149.11.229.8/31} on-error {}
@@ -108,6 +114,7 @@
 :do {add list=$AddressList comment=de address=149.14.114.0/23} on-error {}
 :do {add list=$AddressList comment=de address=149.14.116.0/22} on-error {}
 :do {add list=$AddressList comment=de address=149.14.120.0/29} on-error {}
+:do {add list=$AddressList comment=de address=149.14.120.104/29} on-error {}
 :do {add list=$AddressList comment=de address=149.14.120.112/29} on-error {}
 :do {add list=$AddressList comment=de address=149.14.120.128/29} on-error {}
 :do {add list=$AddressList comment=de address=149.14.120.160/28} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=de address=149.14.96.144/29} on-error {}
 :do {add list=$AddressList comment=de address=149.14.96.174/31} on-error {}
 :do {add list=$AddressList comment=de address=149.14.96.176/28} on-error {}
-:do {add list=$AddressList comment=de address=149.14.96.192/27} on-error {}
-:do {add list=$AddressList comment=de address=149.14.96.224/28} on-error {}
-:do {add list=$AddressList comment=de address=149.14.96.24/29} on-error {}
-:do {add list=$AddressList comment=de address=149.14.96.240/29} on-error {}
-:do {add list=$AddressList comment=de address=149.14.96.252/30} on-error {}
-:do {add list=$AddressList comment=de address=149.14.96.4/30} on-error {}
-:do {add list=$AddressList comment=de address=149.14.97.0/26} on-error {}

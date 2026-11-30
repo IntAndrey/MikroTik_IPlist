@@ -208,8 +208,12 @@
 :do {add list=$AddressList comment=svoboda.org address=18.67.13.20} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.13.27} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.13.89} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=18.67.181.108} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=18.67.181.126} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=18.67.181.19} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.181.45} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.181.49} on-error {}
+:do {add list=$AddressList comment=svoboda.org address=18.67.181.60} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.181.9} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.181.95} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=18.67.233.123} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=svoboda.org address=2.16.19.82} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.16.199.107} on-error {}
 :do {add list=$AddressList comment=svoboda.org address=2.16.199.122} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.16.199.187} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.16.199.195} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.16.199.209} on-error {}
-:do {add list=$AddressList comment=svoboda.org address=2.16.204.144} on-error {}

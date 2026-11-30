@@ -41,6 +41,7 @@
 :do {add list=$AddressList comment=dw.com address=104.123.68.104} on-error {}
 :do {add list=$AddressList comment=dw.com address=104.123.68.112} on-error {}
 :do {add list=$AddressList comment=dw.com address=104.123.68.138} on-error {}
+:do {add list=$AddressList comment=dw.com address=104.123.68.147} on-error {}
 :do {add list=$AddressList comment=dw.com address=104.123.95.154} on-error {}
 :do {add list=$AddressList comment=dw.com address=104.124.169.208} on-error {}
 :do {add list=$AddressList comment=dw.com address=104.127.41.133} on-error {}
@@ -168,6 +169,7 @@
 :do {add list=$AddressList comment=dw.com address=184.51.252.204} on-error {}
 :do {add list=$AddressList comment=dw.com address=184.51.252.205} on-error {}
 :do {add list=$AddressList comment=dw.com address=184.85.181.3} on-error {}
+:do {add list=$AddressList comment=dw.com address=184.85.88.237} on-error {}
 :do {add list=$AddressList comment=dw.com address=184.86.166.2} on-error {}
 :do {add list=$AddressList comment=dw.com address=184.86.251.70} on-error {}
 :do {add list=$AddressList comment=dw.com address=184.86.251.78} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=dw.com address=2.19.126.209} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.19.126.214} on-error {}
 :do {add list=$AddressList comment=dw.com address=2.19.126.217} on-error {}
-:do {add list=$AddressList comment=dw.com address=2.19.126.219} on-error {}
-:do {add list=$AddressList comment=dw.com address=2.19.126.223} on-error {}

@@ -1,10 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS6128 address=74.88.51.32/28} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.88.51.48/30} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.88.51.52/32} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.88.51.54/31} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.88.51.56/29} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.88.51.64/26} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.88.52.0/24} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.88.53.0/26} on-error {}
@@ -68,16 +63,7 @@
 :do {add list=$AddressList comment=AS6128 address=74.89.219.32/27} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.89.219.64/26} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.89.219.8/32} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.220.0/23} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.0/26} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.128/25} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.64/31} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.67/32} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.68/30} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.72/29} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.80/28} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.222.96/27} on-error {}
-:do {add list=$AddressList comment=AS6128 address=74.89.223.0/24} on-error {}
+:do {add list=$AddressList comment=AS6128 address=74.89.220.0/22} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.89.224.0/19} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.90.0.0/19} on-error {}
 :do {add list=$AddressList comment=AS6128 address=74.90.128.0/19} on-error {}

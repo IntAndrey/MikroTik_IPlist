@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=sg address=58.185.0.0/16} on-error {}
+:do {add list=$AddressList comment=sg address=58.65.0.0/19} on-error {}
+:do {add list=$AddressList comment=sg address=58.68.128.0/20} on-error {}
+:do {add list=$AddressList comment=sg address=58.96.192.0/18} on-error {}
+:do {add list=$AddressList comment=sg address=59.153.104.0/22} on-error {}
+:do {add list=$AddressList comment=sg address=59.153.76.0/22} on-error {}
+:do {add list=$AddressList comment=sg address=59.189.0.0/16} on-error {}
+:do {add list=$AddressList comment=sg address=61.13.0.0/16} on-error {}
+:do {add list=$AddressList comment=sg address=61.14.136.0/22} on-error {}
 :do {add list=$AddressList comment=sg address=61.14.147.0/24} on-error {}
 :do {add list=$AddressList comment=sg address=61.14.148.0/24} on-error {}
 :do {add list=$AddressList comment=sg address=61.14.160.0/24} on-error {}
@@ -227,6 +236,8 @@
 :do {add list=$AddressList comment=sg address=63.220.206.92/30} on-error {}
 :do {add list=$AddressList comment=sg address=63.220.207.100/31} on-error {}
 :do {add list=$AddressList comment=sg address=63.220.207.108/31} on-error {}
+:do {add list=$AddressList comment=sg address=63.220.207.120/30} on-error {}
+:do {add list=$AddressList comment=sg address=63.220.207.128/30} on-error {}
 :do {add list=$AddressList comment=sg address=63.220.207.14/31} on-error {}
 :do {add list=$AddressList comment=sg address=63.220.207.30/31} on-error {}
 :do {add list=$AddressList comment=sg address=63.220.207.98/31} on-error {}
@@ -270,6 +281,12 @@
 :do {add list=$AddressList comment=sg address=64.118.136.0/21} on-error {}
 :do {add list=$AddressList comment=sg address=64.120.110.0/23} on-error {}
 :do {add list=$AddressList comment=sg address=64.120.92.0/22} on-error {}
+:do {add list=$AddressList comment=sg address=64.124.188.0/25} on-error {}
+:do {add list=$AddressList comment=sg address=64.124.188.128/26} on-error {}
+:do {add list=$AddressList comment=sg address=64.124.188.192/27} on-error {}
+:do {add list=$AddressList comment=sg address=64.124.188.224/28} on-error {}
+:do {add list=$AddressList comment=sg address=64.124.188.240/29} on-error {}
+:do {add list=$AddressList comment=sg address=64.124.189.0/24} on-error {}
 :do {add list=$AddressList comment=sg address=64.127.224.0/19} on-error {}
 :do {add list=$AddressList comment=sg address=64.138.10.202/32} on-error {}
 :do {add list=$AddressList comment=sg address=64.138.11.48/29} on-error {}
@@ -333,20 +350,3 @@
 :do {add list=$AddressList comment=sg address=64.235.232.184/29} on-error {}
 :do {add list=$AddressList comment=sg address=64.235.232.192/29} on-error {}
 :do {add list=$AddressList comment=sg address=64.235.232.232/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.232.44/30} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.232.48/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.232.64/26} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.236.112/28} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.236.180/30} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.236.48/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.236.64/28} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.238.0/26} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.238.128/30} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.238.192/26} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.16/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.160/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.200/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.208/30} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.216/29} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.224/28} on-error {}
-:do {add list=$AddressList comment=sg address=64.235.239.40/29} on-error {}

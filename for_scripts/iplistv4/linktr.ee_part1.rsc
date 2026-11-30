@@ -301,6 +301,10 @@
 :do {add list=$AddressList comment=linktr.ee address=13.32.27.5} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.32.27.72} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.32.27.98} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.32.28.114} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.32.28.117} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.32.28.42} on-error {}
+:do {add list=$AddressList comment=linktr.ee address=13.32.28.94} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.33.109.45} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.33.109.50} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.33.109.65} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=linktr.ee address=13.33.235.94} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.33.235.96} on-error {}
 :do {add list=$AddressList comment=linktr.ee address=13.35.198.110} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=13.35.198.15} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=13.35.198.27} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=13.35.198.39} on-error {}
-:do {add list=$AddressList comment=linktr.ee address=13.35.198.5} on-error {}

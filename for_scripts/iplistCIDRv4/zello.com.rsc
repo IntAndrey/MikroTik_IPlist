@@ -156,6 +156,7 @@
 :do {add list=$AddressList comment=zello.com address=34.205.222.215/32} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.207.23.16/32} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.224.182.196/32} on-error {}
+:do {add list=$AddressList comment=zello.com address=34.224.47.86/32} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.224.95.233/32} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.225.24.118/32} on-error {}
 :do {add list=$AddressList comment=zello.com address=34.226.187.198/32} on-error {}

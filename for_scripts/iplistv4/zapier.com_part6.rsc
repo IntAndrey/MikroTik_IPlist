@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=zapier.com address=52.222.214.98} on-error {}
+:do {add list=$AddressList comment=zapier.com address=52.84.106.108} on-error {}
+:do {add list=$AddressList comment=zapier.com address=52.84.106.114} on-error {}
 :do {add list=$AddressList comment=zapier.com address=52.84.106.125} on-error {}
 :do {add list=$AddressList comment=zapier.com address=52.84.106.16} on-error {}
 :do {add list=$AddressList comment=zapier.com address=52.84.106.23} on-error {}
@@ -251,6 +254,10 @@
 :do {add list=$AddressList comment=zapier.com address=65.8.202.59} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.8.202.81} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.8.202.98} on-error {}
+:do {add list=$AddressList comment=zapier.com address=65.9.106.119} on-error {}
+:do {add list=$AddressList comment=zapier.com address=65.9.106.30} on-error {}
+:do {add list=$AddressList comment=zapier.com address=65.9.106.61} on-error {}
+:do {add list=$AddressList comment=zapier.com address=65.9.106.63} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.130.123} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.130.14} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.130.69} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=zapier.com address=65.9.95.40} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.95.48} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.95.5} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.54} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.57} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.6} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.60} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.64} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.66} on-error {}
-:do {add list=$AddressList comment=zapier.com address=65.9.95.67} on-error {}

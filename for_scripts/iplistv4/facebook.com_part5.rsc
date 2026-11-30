@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=facebook.com address=2.23.154.41} on-error {}
+:do {add list=$AddressList comment=facebook.com address=2.23.154.42} on-error {}
+:do {add list=$AddressList comment=facebook.com address=2.23.154.58} on-error {}
+:do {add list=$AddressList comment=facebook.com address=2.23.154.74} on-error {}
+:do {add list=$AddressList comment=facebook.com address=2.23.154.8} on-error {}
 :do {add list=$AddressList comment=facebook.com address=2.23.154.9} on-error {}
 :do {add list=$AddressList comment=facebook.com address=2.23.154.97} on-error {}
 :do {add list=$AddressList comment=facebook.com address=2.23.155.227} on-error {}
@@ -104,6 +109,7 @@
 :do {add list=$AddressList comment=facebook.com address=23.194.190.141} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.194.190.142} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.194.190.143} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.194.190.144} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.194.190.145} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.194.190.146} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.194.190.147} on-error {}
@@ -154,8 +160,15 @@
 :do {add list=$AddressList comment=facebook.com address=23.2.13.217} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.2.13.27} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.2.13.96} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.137} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.153} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.200.147.155} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.159} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.161} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.200.147.174} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.185} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.186} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.200.147.209} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.200.86.234} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.200.86.250} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.200.87.14} on-error {}
@@ -214,6 +227,8 @@
 :do {add list=$AddressList comment=facebook.com address=23.215.2.105} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.215.2.109} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.215.2.113} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.215.2.118} on-error {}
+:do {add list=$AddressList comment=facebook.com address=23.215.2.119} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.215.2.14} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.215.2.15} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.215.2.21} on-error {}
@@ -335,18 +350,3 @@
 :do {add list=$AddressList comment=facebook.com address=23.34.62.130} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.34.62.138} on-error {}
 :do {add list=$AddressList comment=facebook.com address=23.34.62.140} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.34.62.142} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.34.62.198} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.34.62.201} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.34.62.204} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.120} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.137} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.146} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.147} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.155} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.177} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.195} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.210} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.25} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.250} on-error {}
-:do {add list=$AddressList comment=facebook.com address=23.35.104.251} on-error {}

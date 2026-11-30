@@ -34,7 +34,6 @@
 :do {add list=$AddressList comment=td address=104.29.202.176/32} on-error {}
 :do {add list=$AddressList comment=td address=140.248.34.224/31} on-error {}
 :do {add list=$AddressList comment=td address=140.248.37.44/31} on-error {}
-:do {add list=$AddressList comment=td address=140.248.56.214/32} on-error {}
 :do {add list=$AddressList comment=td address=140.248.57.214/32} on-error {}
 :do {add list=$AddressList comment=td address=140.248.58.214/32} on-error {}
 :do {add list=$AddressList comment=td address=140.248.59.214/32} on-error {}
@@ -86,7 +85,6 @@
 :do {add list=$AddressList comment=td address=196.60.106.0/24} on-error {}
 :do {add list=$AddressList comment=td address=197.149.128.0/22} on-error {}
 :do {add list=$AddressList comment=td address=213.156.255.4/32} on-error {}
-:do {add list=$AddressList comment=td address=41.180.149.0/24} on-error {}
 :do {add list=$AddressList comment=td address=41.242.152.0/21} on-error {}
 :do {add list=$AddressList comment=td address=45.83.138.0/24} on-error {}
 :do {add list=$AddressList comment=td address=5.62.60.81/32} on-error {}
@@ -97,6 +95,12 @@
 :do {add list=$AddressList comment=td address=74.244.68.0/23} on-error {}
 :do {add list=$AddressList comment=td address=79.135.105.176/30} on-error {}
 :do {add list=$AddressList comment=td address=85.255.21.96/28} on-error {}
+:do {add list=$AddressList comment=td address=87.81.254.190/31} on-error {}
+:do {add list=$AddressList comment=td address=90.96.186.213/32} on-error {}
+:do {add list=$AddressList comment=td address=94.192.64.190/31} on-error {}
+:do {add list=$AddressList comment=td address=94.192.66.190/31} on-error {}
+:do {add list=$AddressList comment=td address=94.192.68.190/31} on-error {}
+:do {add list=$AddressList comment=td address=94.192.70.190/31} on-error {}
 :do {add list=$AddressList comment=td address=94.192.72.192/31} on-error {}
 :do {add list=$AddressList comment=td address=94.192.74.192/31} on-error {}
 :do {add list=$AddressList comment=td address=94.192.76.192/31} on-error {}

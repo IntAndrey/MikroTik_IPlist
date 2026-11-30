@@ -124,6 +124,7 @@
 :do {add list=$AddressList comment=copilot address=13.107.213.60} on-error {}
 :do {add list=$AddressList comment=copilot address=13.107.213.61} on-error {}
 :do {add list=$AddressList comment=copilot address=13.107.213.67} on-error {}
+:do {add list=$AddressList comment=copilot address=13.107.213.69} on-error {}
 :do {add list=$AddressList comment=copilot address=13.107.22.237} on-error {}
 :do {add list=$AddressList comment=copilot address=13.107.22.239} on-error {}
 :do {add list=$AddressList comment=copilot address=13.107.226.38} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=copilot address=173.223.162.131} on-error {}
 :do {add list=$AddressList comment=copilot address=173.223.162.139} on-error {}
 :do {add list=$AddressList comment=copilot address=184.25.102.10} on-error {}
-:do {add list=$AddressList comment=copilot address=184.25.102.13} on-error {}

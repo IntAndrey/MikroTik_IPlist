@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=cloudflare address=194.36.49.0/24} on-error {}
+:do {add list=$AddressList comment=cloudflare address=194.36.55.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=194.39.112.0/21} on-error {}
 :do {add list=$AddressList comment=cloudflare address=194.41.114.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=194.59.5.0/24} on-error {}
@@ -21,6 +23,7 @@
 :do {add list=$AddressList comment=cloudflare address=196.13.241.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=196.207.45.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=197.234.240.0/22} on-error {}
+:do {add list=$AddressList comment=cloudflare address=198.102.236.0/22} on-error {}
 :do {add list=$AddressList comment=cloudflare address=198.148.174.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=198.177.56.0/23} on-error {}
 :do {add list=$AddressList comment=cloudflare address=198.200.167.0/24} on-error {}
@@ -42,6 +45,7 @@
 :do {add list=$AddressList comment=cloudflare address=200.218.32.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=200.69.28.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=200.73.67.0/24} on-error {}
+:do {add list=$AddressList comment=cloudflare address=201.15.212.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=201.4.29.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=202.27.69.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=202.49.114.0/24} on-error {}
@@ -232,6 +236,7 @@
 :do {add list=$AddressList comment=cloudflare address=5.226.179.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=5.226.181.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=5.226.183.0/24} on-error {}
+:do {add list=$AddressList comment=cloudflare address=5.230.162.0/23} on-error {}
 :do {add list=$AddressList comment=cloudflare address=5.252.81.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=5.83.149.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=51.194.144.0/22} on-error {}
@@ -263,6 +268,7 @@
 :do {add list=$AddressList comment=cloudflare address=66.80.5.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=66.81.247.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=66.81.255.0/24} on-error {}
+:do {add list=$AddressList comment=cloudflare address=66.92.62.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=66.93.178.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=66.94.32.0/20} on-error {}
 :do {add list=$AddressList comment=cloudflare address=68.169.48.0/20} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=cloudflare address=8.34.69.0/24} on-error {}
 :do {add list=$AddressList comment=cloudflare address=8.34.70.0/23} on-error {}
 :do {add list=$AddressList comment=cloudflare address=8.35.149.0/24} on-error {}
-:do {add list=$AddressList comment=cloudflare address=8.35.211.0/24} on-error {}
-:do {add list=$AddressList comment=cloudflare address=8.35.216.0/24} on-error {}
-:do {add list=$AddressList comment=cloudflare address=8.35.57.0/24} on-error {}
-:do {add list=$AddressList comment=cloudflare address=8.35.58.0/23} on-error {}
-:do {add list=$AddressList comment=cloudflare address=8.36.216.0/22} on-error {}
-:do {add list=$AddressList comment=cloudflare address=8.36.220.0/24} on-error {}
