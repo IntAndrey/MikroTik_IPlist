@@ -106,7 +106,6 @@
 :do {add list=$AddressList comment=gu address=192.149.202.0/24} on-error {}
 :do {add list=$AddressList comment=gu address=198.81.233.0/24} on-error {}
 :do {add list=$AddressList comment=gu address=199.127.236.0/22} on-error {}
-:do {add list=$AddressList comment=gu address=202.123.132.0/23} on-error {}
 :do {add list=$AddressList comment=gu address=202.123.136.0/21} on-error {}
 :do {add list=$AddressList comment=gu address=202.123.144.0/22} on-error {}
 :do {add list=$AddressList comment=gu address=202.123.152.0/22} on-error {}

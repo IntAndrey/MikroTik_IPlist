@@ -17,6 +17,10 @@
 :do {add list=$AddressList comment=AS9123 address=109.73.205.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=109.73.206.0/23} on-error {}
 :do {add list=$AddressList comment=AS9123 address=129.101.96.0/20} on-error {}
+:do {add list=$AddressList comment=AS9123 address=136.234.173.0/24} on-error {}
+:do {add list=$AddressList comment=AS9123 address=136.234.175.0/24} on-error {}
+:do {add list=$AddressList comment=AS9123 address=136.234.178.0/23} on-error {}
+:do {add list=$AddressList comment=AS9123 address=136.234.181.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=147.45.100.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=147.45.103.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=147.45.104.0/22} on-error {}
@@ -293,7 +297,7 @@
 :do {add list=$AddressList comment=AS9123 address=85.234.110.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=85.239.33.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=85.239.35.0/24} on-error {}
-:do {add list=$AddressList comment=AS9123 address=85.239.36.0/23} on-error {}
+:do {add list=$AddressList comment=AS9123 address=85.239.36.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=85.239.40.0/23} on-error {}
 :do {add list=$AddressList comment=AS9123 address=85.239.43.0/24} on-error {}
 :do {add list=$AddressList comment=AS9123 address=85.239.49.0/24} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=AS9123 address=92.53.104.0/22} on-error {}
 :do {add list=$AddressList comment=AS9123 address=92.53.112.0/20} on-error {}
 :do {add list=$AddressList comment=AS9123 address=92.53.96.0/22} on-error {}
-:do {add list=$AddressList comment=AS9123 address=92.63.176.0/22} on-error {}
-:do {add list=$AddressList comment=AS9123 address=93.183.80.0/22} on-error {}
-:do {add list=$AddressList comment=AS9123 address=93.190.244.0/24} on-error {}
-:do {add list=$AddressList comment=AS9123 address=93.93.207.0/24} on-error {}

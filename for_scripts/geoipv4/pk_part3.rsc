@@ -1,8 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=pk address=119.73.0.0/17} on-error {}
-:do {add list=$AddressList comment=pk address=121.46.64.0/22} on-error {}
-:do {add list=$AddressList comment=pk address=121.52.144.0/20} on-error {}
 :do {add list=$AddressList comment=pk address=121.91.32.0/19} on-error {}
 :do {add list=$AddressList comment=pk address=122.10.252.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=122.129.64.0/19} on-error {}
@@ -82,6 +79,7 @@
 :do {add list=$AddressList comment=pk address=140.248.61.177/32} on-error {}
 :do {add list=$AddressList comment=pk address=140.248.62.177/32} on-error {}
 :do {add list=$AddressList comment=pk address=140.248.63.177/32} on-error {}
+:do {add list=$AddressList comment=pk address=141.229.108.0/23} on-error {}
 :do {add list=$AddressList comment=pk address=141.229.50.0/23} on-error {}
 :do {add list=$AddressList comment=pk address=143.246.176.180/32} on-error {}
 :do {add list=$AddressList comment=pk address=144.125.10.128/25} on-error {}
@@ -172,9 +170,11 @@
 :do {add list=$AddressList comment=pk address=155.117.58.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=156.233.106.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=156.233.116.0/24} on-error {}
-:do {add list=$AddressList comment=pk address=156.238.64.0/20} on-error {}
+:do {add list=$AddressList comment=pk address=156.238.69.0/24} on-error {}
+:do {add list=$AddressList comment=pk address=156.238.71.0/24} on-error {}
+:do {add list=$AddressList comment=pk address=156.238.72.0/22} on-error {}
+:do {add list=$AddressList comment=pk address=156.238.76.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=156.238.80.0/24} on-error {}
-:do {add list=$AddressList comment=pk address=156.238.83.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=156.241.253.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=156.244.28.0/24} on-error {}
 :do {add list=$AddressList comment=pk address=156.246.168.0/22} on-error {}

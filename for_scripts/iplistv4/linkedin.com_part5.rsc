@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=linkedin.com address=23.62.182.99} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.63.84.160} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.63.84.161} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.64.12.176} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.64.12.178} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.65.29.163} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.65.29.169} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.72.249.18} on-error {}
@@ -7,6 +12,7 @@
 :do {add list=$AddressList comment=linkedin.com address=23.72.36.121} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.72.36.89} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.73.2.103} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.73.2.105} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.73.2.136} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.73.2.142} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.73.2.156} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=linkedin.com address=95.101.75.36} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=95.101.75.37} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=95.101.75.38} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=95.101.75.39} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=95.101.75.40} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=95.101.75.41} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=95.101.75.42} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=95.101.75.43} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=95.101.75.44} on-error {}

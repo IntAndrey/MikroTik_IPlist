@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=spotify.com address=23.196.236.11} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.112} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.113} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.114} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.120} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.121} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.122} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.123} on-error {}
+:do {add list=$AddressList comment=spotify.com address=23.196.236.129} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.196.236.131} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.196.236.136} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.196.236.137} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=spotify.com address=23.216.77.176} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.216.77.177} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.216.77.178} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.179} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.180} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.181} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.182} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.183} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.184} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.216.77.185} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.217.52.27} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.218.225.128} on-error {}

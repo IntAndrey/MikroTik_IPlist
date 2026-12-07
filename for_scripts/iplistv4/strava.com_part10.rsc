@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=strava.com address=52.6.106.3} on-error {}
+:do {add list=$AddressList comment=strava.com address=52.6.147.210} on-error {}
+:do {add list=$AddressList comment=strava.com address=52.6.191.227} on-error {}
+:do {add list=$AddressList comment=strava.com address=52.6.204.99} on-error {}
+:do {add list=$AddressList comment=strava.com address=52.6.94.194} on-error {}
 :do {add list=$AddressList comment=strava.com address=52.6.97.28} on-error {}
 :do {add list=$AddressList comment=strava.com address=52.7.112.69} on-error {}
 :do {add list=$AddressList comment=strava.com address=52.7.151.151} on-error {}
@@ -276,6 +281,7 @@
 :do {add list=$AddressList comment=strava.com address=54.163.73.66} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.164.134.121} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.164.168.249} on-error {}
+:do {add list=$AddressList comment=strava.com address=54.164.193.150} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.164.249.22} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.164.30.21} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.164.44.243} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=54.198.54.222} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.198.78.44} on-error {}
 :do {add list=$AddressList comment=strava.com address=54.200.42.36} on-error {}
-:do {add list=$AddressList comment=strava.com address=54.203.150.157} on-error {}
-:do {add list=$AddressList comment=strava.com address=54.204.68.247} on-error {}
-:do {add list=$AddressList comment=strava.com address=54.205.127.8} on-error {}
-:do {add list=$AddressList comment=strava.com address=54.205.143.174} on-error {}
-:do {add list=$AddressList comment=strava.com address=54.205.20.113} on-error {}
-:do {add list=$AddressList comment=strava.com address=54.205.211.78} on-error {}

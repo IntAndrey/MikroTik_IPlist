@@ -311,7 +311,7 @@
 :do {add list=$AddressList comment=at address=203.34.137.0/24} on-error {}
 :do {add list=$AddressList comment=at address=203.56.45.0/24} on-error {}
 :do {add list=$AddressList comment=at address=203.98.67.0/24} on-error {}
-:do {add list=$AddressList comment=at address=204.11.0.0/32} on-error {}
+:do {add list=$AddressList comment=at address=204.11.0.0/24} on-error {}
 :do {add list=$AddressList comment=at address=204.154.104.0/22} on-error {}
 :do {add list=$AddressList comment=at address=204.155.250.197/32} on-error {}
 :do {add list=$AddressList comment=at address=204.155.250.23/32} on-error {}

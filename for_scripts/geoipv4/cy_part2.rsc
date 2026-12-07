@@ -1,8 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=cy address=193.168.208.0/23} on-error {}
-:do {add list=$AddressList comment=cy address=193.168.210.0/24} on-error {}
-:do {add list=$AddressList comment=cy address=193.186.163.0/24} on-error {}
 :do {add list=$AddressList comment=cy address=193.188.134.168/29} on-error {}
 :do {add list=$AddressList comment=cy address=193.188.134.176/28} on-error {}
 :do {add list=$AddressList comment=cy address=193.188.134.192/29} on-error {}
@@ -100,6 +97,7 @@
 :do {add list=$AddressList comment=cy address=195.206.250.0/23} on-error {}
 :do {add list=$AddressList comment=cy address=195.219.197.117/32} on-error {}
 :do {add list=$AddressList comment=cy address=195.225.112.0/22} on-error {}
+:do {add list=$AddressList comment=cy address=195.226.89.0/24} on-error {}
 :do {add list=$AddressList comment=cy address=195.226.95.0/24} on-error {}
 :do {add list=$AddressList comment=cy address=195.242.240.0/24} on-error {}
 :do {add list=$AddressList comment=cy address=195.26.229.0/24} on-error {}
@@ -338,7 +336,6 @@
 :do {add list=$AddressList comment=cy address=45.88.181.0/24} on-error {}
 :do {add list=$AddressList comment=cy address=45.88.182.0/23} on-error {}
 :do {add list=$AddressList comment=cy address=45.89.105.0/24} on-error {}
-:do {add list=$AddressList comment=cy address=45.89.106.0/23} on-error {}
 :do {add list=$AddressList comment=cy address=45.89.108.0/22} on-error {}
 :do {add list=$AddressList comment=cy address=45.89.196.0/22} on-error {}
 :do {add list=$AddressList comment=cy address=45.89.23.0/24} on-error {}
@@ -350,3 +347,6 @@
 :do {add list=$AddressList comment=cy address=45.9.2.0/24} on-error {}
 :do {add list=$AddressList comment=cy address=45.92.140.0/22} on-error {}
 :do {add list=$AddressList comment=cy address=45.92.160.0/21} on-error {}
+:do {add list=$AddressList comment=cy address=46.16.140.0/24} on-error {}
+:do {add list=$AddressList comment=cy address=46.198.0.0/17} on-error {}
+:do {add list=$AddressList comment=cy address=46.199.0.0/16} on-error {}

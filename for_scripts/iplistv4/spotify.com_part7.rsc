@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=spotify.com address=2.23.231.144} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.145} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.146} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.147} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.148} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.149} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.150} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.151} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.23.231.152} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.153} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.154} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.155} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=spotify.com address=23.195.99.78} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.196.236.10} on-error {}
 :do {add list=$AddressList comment=spotify.com address=23.196.236.107} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.11} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.112} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.113} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.114} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.120} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.121} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.122} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.123} on-error {}
-:do {add list=$AddressList comment=spotify.com address=23.196.236.129} on-error {}

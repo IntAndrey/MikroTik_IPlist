@@ -1,11 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=cz address=81.22.236.0/22} on-error {}
-:do {add list=$AddressList comment=cz address=81.25.16.0/20} on-error {}
-:do {add list=$AddressList comment=cz address=81.27.192.0/20} on-error {}
-:do {add list=$AddressList comment=cz address=81.28.16.0/29} on-error {}
-:do {add list=$AddressList comment=cz address=81.28.16.11/32} on-error {}
-:do {add list=$AddressList comment=cz address=81.28.16.12/30} on-error {}
 :do {add list=$AddressList comment=cz address=81.28.16.128/25} on-error {}
 :do {add list=$AddressList comment=cz address=81.28.16.16/28} on-error {}
 :do {add list=$AddressList comment=cz address=81.28.16.32/27} on-error {}
@@ -154,7 +148,8 @@
 :do {add list=$AddressList comment=cz address=87.119.88.64/29} on-error {}
 :do {add list=$AddressList comment=cz address=87.232.101.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=87.232.102.0/23} on-error {}
-:do {add list=$AddressList comment=cz address=87.232.104.0/22} on-error {}
+:do {add list=$AddressList comment=cz address=87.232.104.0/23} on-error {}
+:do {add list=$AddressList comment=cz address=87.232.107.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=87.232.109.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=87.232.110.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=87.232.112.0/23} on-error {}
@@ -350,3 +345,8 @@
 :do {add list=$AddressList comment=cz address=91.217.96.0/23} on-error {}
 :do {add list=$AddressList comment=cz address=91.218.188.0/22} on-error {}
 :do {add list=$AddressList comment=cz address=91.218.232.0/22} on-error {}
+:do {add list=$AddressList comment=cz address=91.219.240.0/21} on-error {}
+:do {add list=$AddressList comment=cz address=91.219.44.0/22} on-error {}
+:do {add list=$AddressList comment=cz address=91.220.122.0/24} on-error {}
+:do {add list=$AddressList comment=cz address=91.220.20.0/24} on-error {}
+:do {add list=$AddressList comment=cz address=91.220.201.0/24} on-error {}

@@ -1,5 +1,14 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=spotify.com address=2.21.64.135} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.139} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.141} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.143} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.145} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.146} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.148} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.150} on-error {}
+:do {add list=$AddressList comment=spotify.com address=2.21.64.152} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.64.153} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.64.154} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.21.64.156} on-error {}
@@ -341,12 +350,3 @@
 :do {add list=$AddressList comment=spotify.com address=2.23.231.140} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.141} on-error {}
 :do {add list=$AddressList comment=spotify.com address=2.23.231.142} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.144} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.145} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.146} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.147} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.148} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.149} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.150} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.151} on-error {}
-:do {add list=$AddressList comment=spotify.com address=2.23.231.152} on-error {}

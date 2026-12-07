@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=zapier.com address=65.9.95.40} on-error {}
+:do {add list=$AddressList comment=zapier.com address=65.9.95.48} on-error {}
+:do {add list=$AddressList comment=zapier.com address=65.9.95.5} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.95.54} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.95.57} on-error {}
 :do {add list=$AddressList comment=zapier.com address=65.9.95.6} on-error {}

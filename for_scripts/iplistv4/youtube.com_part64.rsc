@@ -1,5 +1,16 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=youtube.com address=74.125.200.118} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.119} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.129} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.132} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.134} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.136} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.138} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.139} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.147} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.190} on-error {}
+:do {add list=$AddressList comment=youtube.com address=74.125.200.91} on-error {}
 :do {add list=$AddressList comment=youtube.com address=74.125.200.92} on-error {}
 :do {add list=$AddressList comment=youtube.com address=74.125.200.93} on-error {}
 :do {add list=$AddressList comment=youtube.com address=74.125.200.94} on-error {}
@@ -339,14 +350,3 @@
 :do {add list=$AddressList comment=youtube.com address=74.125.4.9} on-error {}
 :do {add list=$AddressList comment=youtube.com address=74.125.5.10} on-error {}
 :do {add list=$AddressList comment=youtube.com address=74.125.5.166} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.168} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.169} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.170} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.198} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.199} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.200} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.201} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.202} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.230} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.231} on-error {}
-:do {add list=$AddressList comment=youtube.com address=74.125.5.232} on-error {}

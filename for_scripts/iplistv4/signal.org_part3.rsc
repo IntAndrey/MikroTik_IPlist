@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=signal.org address=18.244.146.62} on-error {}
 :do {add list=$AddressList comment=signal.org address=18.244.87.120} on-error {}
 :do {add list=$AddressList comment=signal.org address=18.244.87.129} on-error {}
 :do {add list=$AddressList comment=signal.org address=18.244.87.28} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=signal.org address=3.214.228.54} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.214.98.228} on-error {}
 :do {add list=$AddressList comment=signal.org address=3.215.106.226} on-error {}
-:do {add list=$AddressList comment=signal.org address=3.215.129.36} on-error {}

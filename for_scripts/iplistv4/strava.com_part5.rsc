@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=strava.com address=18.239.94.6} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.239.94.76} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.239.94.92} on-error {}
 :do {add list=$AddressList comment=strava.com address=18.244.102.102} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=23.20.160.41} on-error {}
 :do {add list=$AddressList comment=strava.com address=23.21.53.156} on-error {}
 :do {add list=$AddressList comment=strava.com address=23.22.229.58} on-error {}
-:do {add list=$AddressList comment=strava.com address=23.22.234.161} on-error {}

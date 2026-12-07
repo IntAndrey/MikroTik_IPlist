@@ -207,6 +207,7 @@
 :do {add list=$AddressList comment=euronews.com address=54.229.198.157} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.246.137.165} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.247.137.4} on-error {}
+:do {add list=$AddressList comment=euronews.com address=54.247.181.134} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.247.2.56} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.247.72.82} on-error {}
 :do {add list=$AddressList comment=euronews.com address=54.72.12.67} on-error {}

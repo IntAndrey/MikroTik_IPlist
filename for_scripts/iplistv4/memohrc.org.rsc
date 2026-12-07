@@ -19,6 +19,7 @@
 :do {add list=$AddressList comment=memohrc.org address=104.26.11.34} on-error {}
 :do {add list=$AddressList comment=memohrc.org address=104.26.4.123} on-error {}
 :do {add list=$AddressList comment=memohrc.org address=104.26.5.123} on-error {}
+:do {add list=$AddressList comment=memohrc.org address=146.190.234.32} on-error {}
 :do {add list=$AddressList comment=memohrc.org address=172.66.146.196} on-error {}
 :do {add list=$AddressList comment=memohrc.org address=172.66.157.200} on-error {}
 :do {add list=$AddressList comment=memohrc.org address=172.66.160.113} on-error {}

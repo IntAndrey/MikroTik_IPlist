@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=naukri.com address=143.204.142.96} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.160.115} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.160.12} on-error {}
 :do {add list=$AddressList comment=naukri.com address=143.204.160.129} on-error {}
@@ -124,6 +125,7 @@
 :do {add list=$AddressList comment=naukri.com address=175.41.162.160} on-error {}
 :do {add list=$AddressList comment=naukri.com address=175.41.164.202} on-error {}
 :do {add list=$AddressList comment=naukri.com address=175.41.176.42} on-error {}
+:do {add list=$AddressList comment=naukri.com address=175.41.178.221} on-error {}
 :do {add list=$AddressList comment=naukri.com address=175.41.187.41} on-error {}
 :do {add list=$AddressList comment=naukri.com address=175.41.190.16} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.102.214.67} on-error {}
@@ -224,6 +226,7 @@
 :do {add list=$AddressList comment=naukri.com address=18.139.151.33} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.139.152.148} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.139.169.167} on-error {}
+:do {add list=$AddressList comment=naukri.com address=18.139.177.45} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.139.181.14} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.139.187.24} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.139.197.37} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=naukri.com address=18.154.144.91} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.154.161.101} on-error {}
 :do {add list=$AddressList comment=naukri.com address=18.154.161.115} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.161.12} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.161.127} on-error {}
-:do {add list=$AddressList comment=naukri.com address=18.154.161.14} on-error {}

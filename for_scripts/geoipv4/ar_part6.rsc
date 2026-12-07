@@ -1,7 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=ar address=190.151.160.0/20} on-error {}
-:do {add list=$AddressList comment=ar address=190.16.0.0/14} on-error {}
 :do {add list=$AddressList comment=ar address=190.172.0.0/14} on-error {}
 :do {add list=$AddressList comment=ar address=190.176.0.0/14} on-error {}
 :do {add list=$AddressList comment=ar address=190.180.152.0/21} on-error {}
@@ -236,6 +234,13 @@
 :do {add list=$AddressList comment=ar address=190.98.147.56/29} on-error {}
 :do {add list=$AddressList comment=ar address=190.98.147.64/27} on-error {}
 :do {add list=$AddressList comment=ar address=190.98.147.96/28} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.0/26} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.192/26} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.64/32} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.67/32} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.68/30} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.72/29} on-error {}
+:do {add list=$AddressList comment=ar address=190.98.148.80/28} on-error {}
 :do {add list=$AddressList comment=ar address=190.98.149.128/25} on-error {}
 :do {add list=$AddressList comment=ar address=190.98.151.0/24} on-error {}
 :do {add list=$AddressList comment=ar address=190.98.152.0/23} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=ar address=193.186.4.250/32} on-error {}
 :do {add list=$AddressList comment=ar address=193.200.61.0/24} on-error {}
 :do {add list=$AddressList comment=ar address=193.233.63.0/28} on-error {}
-:do {add list=$AddressList comment=ar address=193.233.63.128/25} on-error {}
-:do {add list=$AddressList comment=ar address=193.233.63.16/29} on-error {}
-:do {add list=$AddressList comment=ar address=193.233.63.24/31} on-error {}
-:do {add list=$AddressList comment=ar address=193.233.63.26/32} on-error {}
-:do {add list=$AddressList comment=ar address=193.233.63.28/30} on-error {}

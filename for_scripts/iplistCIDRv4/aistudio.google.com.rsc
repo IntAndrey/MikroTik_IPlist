@@ -5,6 +5,14 @@
 :do {add list=$AddressList comment=aistudio.google.com address=108.177.14.95/32} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.250.0.0/16} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.0.0/16} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.112.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.113.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.114.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.115.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.116.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.117.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.118.4/32} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.119.4/32} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.16.0/21} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.168.0/23} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.171.0/24} on-error {}

@@ -3,6 +3,7 @@
 :do {add list=$AddressList comment=zello.com address=100.24.169.189} on-error {}
 :do {add list=$AddressList comment=zello.com address=100.24.180.149} on-error {}
 :do {add list=$AddressList comment=zello.com address=100.25.133.182} on-error {}
+:do {add list=$AddressList comment=zello.com address=100.25.254.86} on-error {}
 :do {add list=$AddressList comment=zello.com address=100.27.126.29} on-error {}
 :do {add list=$AddressList comment=zello.com address=100.27.183.134} on-error {}
 :do {add list=$AddressList comment=zello.com address=100.28.244.103} on-error {}
@@ -290,6 +291,7 @@
 :do {add list=$AddressList comment=zello.com address=184.192.90.160} on-error {}
 :do {add list=$AddressList comment=zello.com address=184.193.130.0} on-error {}
 :do {add list=$AddressList comment=zello.com address=184.193.157.244} on-error {}
+:do {add list=$AddressList comment=zello.com address=184.196.21.141} on-error {}
 :do {add list=$AddressList comment=zello.com address=198.51.100.1} on-error {}
 :do {add list=$AddressList comment=zello.com address=199.60.103.228} on-error {}
 :do {add list=$AddressList comment=zello.com address=199.60.103.28} on-error {}
@@ -348,5 +350,3 @@
 :do {add list=$AddressList comment=zello.com address=3.165.232.55} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.165.232.80} on-error {}
 :do {add list=$AddressList comment=zello.com address=3.165.239.12} on-error {}
-:do {add list=$AddressList comment=zello.com address=3.165.239.54} on-error {}
-:do {add list=$AddressList comment=zello.com address=3.165.239.56} on-error {}

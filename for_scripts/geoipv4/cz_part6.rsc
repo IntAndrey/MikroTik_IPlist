@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=cz address=194.87.96.128/27} on-error {}
+:do {add list=$AddressList comment=cz address=194.87.96.160/29} on-error {}
+:do {add list=$AddressList comment=cz address=194.87.96.168/30} on-error {}
 :do {add list=$AddressList comment=cz address=194.87.96.172/32} on-error {}
 :do {add list=$AddressList comment=cz address=194.87.96.174/31} on-error {}
 :do {add list=$AddressList comment=cz address=194.87.96.176/29} on-error {}
@@ -67,7 +70,6 @@
 :do {add list=$AddressList comment=cz address=195.133.63.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=195.133.64.0/23} on-error {}
 :do {add list=$AddressList comment=cz address=195.133.66.0/24} on-error {}
-:do {add list=$AddressList comment=cz address=195.133.7.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=195.133.72.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=195.133.74.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=195.133.76.0/23} on-error {}
@@ -194,6 +196,7 @@
 :do {add list=$AddressList comment=cz address=201.67.18.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=201.7.30.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=201.8.94.0/24} on-error {}
+:do {add list=$AddressList comment=cz address=202.122.129.0/24} on-error {}
 :do {add list=$AddressList comment=cz address=202.181.128.18/31} on-error {}
 :do {add list=$AddressList comment=cz address=202.181.128.20/30} on-error {}
 :do {add list=$AddressList comment=cz address=203.21.66.0/24} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=cz address=212.221.15.40/29} on-error {}
 :do {add list=$AddressList comment=cz address=212.221.28.192/28} on-error {}
 :do {add list=$AddressList comment=cz address=212.221.28.240/30} on-error {}
-:do {add list=$AddressList comment=cz address=212.221.30.20/30} on-error {}
-:do {add list=$AddressList comment=cz address=212.221.30.56/29} on-error {}
-:do {add list=$AddressList comment=cz address=212.221.41.192/29} on-error {}

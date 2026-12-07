@@ -127,9 +127,7 @@
 :do {add list=$AddressList comment=de address=172.226.104.0/24} on-error {}
 :do {add list=$AddressList comment=de address=172.226.108.0/25} on-error {}
 :do {add list=$AddressList comment=de address=172.226.110.0/24} on-error {}
-:do {add list=$AddressList comment=de address=172.226.112.0/26} on-error {}
-:do {add list=$AddressList comment=de address=172.226.112.64/27} on-error {}
-:do {add list=$AddressList comment=de address=172.226.112.96/28} on-error {}
+:do {add list=$AddressList comment=de address=172.226.112.0/25} on-error {}
 :do {add list=$AddressList comment=de address=172.235.120.0/23} on-error {}
 :do {add list=$AddressList comment=de address=172.235.98.0/23} on-error {}
 :do {add list=$AddressList comment=de address=172.236.192.0/19} on-error {}
@@ -277,7 +275,6 @@
 :do {add list=$AddressList comment=de address=176.116.122.0/24} on-error {}
 :do {add list=$AddressList comment=de address=176.116.18.0/24} on-error {}
 :do {add list=$AddressList comment=de address=176.116.22.0/24} on-error {}
-:do {add list=$AddressList comment=de address=176.116.236.0/24} on-error {}
 :do {add list=$AddressList comment=de address=176.116.29.0/25} on-error {}
 :do {add list=$AddressList comment=de address=176.116.29.128/26} on-error {}
 :do {add list=$AddressList comment=de address=176.116.29.192/27} on-error {}
@@ -348,5 +345,8 @@
 :do {add list=$AddressList comment=de address=176.23.136.153/32} on-error {}
 :do {add list=$AddressList comment=de address=176.23.136.154/31} on-error {}
 :do {add list=$AddressList comment=de address=176.23.136.156/30} on-error {}
-:do {add list=$AddressList comment=de address=176.23.136.16/28} on-error {}
+:do {add list=$AddressList comment=de address=176.23.136.16/30} on-error {}
 :do {add list=$AddressList comment=de address=176.23.136.160/32} on-error {}
+:do {add list=$AddressList comment=de address=176.23.136.162/31} on-error {}
+:do {add list=$AddressList comment=de address=176.23.136.164/30} on-error {}
+:do {add list=$AddressList comment=de address=176.23.136.168/30} on-error {}

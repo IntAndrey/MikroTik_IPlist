@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=itch.io address=184.86.251.95} on-error {}
 :do {add list=$AddressList comment=itch.io address=193.108.153.141} on-error {}
 :do {add list=$AddressList comment=itch.io address=193.108.153.164} on-error {}
 :do {add list=$AddressList comment=itch.io address=193.108.153.175} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=itch.io address=2.16.63.26} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.16.63.40} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.16.63.8} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.16.88.12} on-error {}

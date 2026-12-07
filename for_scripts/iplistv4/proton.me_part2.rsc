@@ -92,6 +92,10 @@
 :do {add list=$AddressList comment=proton.me address=65.8.19.52} on-error {}
 :do {add list=$AddressList comment=proton.me address=65.8.19.70} on-error {}
 :do {add list=$AddressList comment=proton.me address=65.8.19.9} on-error {}
+:do {add list=$AddressList comment=proton.me address=65.9.106.101} on-error {}
+:do {add list=$AddressList comment=proton.me address=65.9.106.22} on-error {}
+:do {add list=$AddressList comment=proton.me address=65.9.106.40} on-error {}
+:do {add list=$AddressList comment=proton.me address=65.9.106.47} on-error {}
 :do {add list=$AddressList comment=proton.me address=65.9.189.10} on-error {}
 :do {add list=$AddressList comment=proton.me address=65.9.189.21} on-error {}
 :do {add list=$AddressList comment=proton.me address=65.9.189.61} on-error {}

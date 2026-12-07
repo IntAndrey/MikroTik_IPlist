@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=co address=32.118.74.138/32} on-error {}
 :do {add list=$AddressList comment=co address=32.118.74.198/32} on-error {}
 :do {add list=$AddressList comment=co address=32.59.144.0/29} on-error {}
 :do {add list=$AddressList comment=co address=32.59.144.40/29} on-error {}
@@ -112,6 +113,8 @@
 :do {add list=$AddressList comment=co address=38.159.176.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.159.183.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.159.184.0/22} on-error {}
+:do {add list=$AddressList comment=co address=38.16.159.0/24} on-error {}
+:do {add list=$AddressList comment=co address=38.16.184.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.17.96.0/22} on-error {}
 :do {add list=$AddressList comment=co address=38.172.216.0/22} on-error {}
 :do {add list=$AddressList comment=co address=38.172.220.0/24} on-error {}
@@ -195,7 +198,7 @@
 :do {add list=$AddressList comment=co address=38.224.149.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.224.172.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.224.177.0/24} on-error {}
-:do {add list=$AddressList comment=co address=38.224.18.0/24} on-error {}
+:do {add list=$AddressList comment=co address=38.224.18.0/23} on-error {}
 :do {add list=$AddressList comment=co address=38.224.21.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.224.211.0/24} on-error {}
 :do {add list=$AddressList comment=co address=38.224.216.0/22} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=co address=45.176.70.0/23} on-error {}
 :do {add list=$AddressList comment=co address=45.177.108.0/22} on-error {}
 :do {add list=$AddressList comment=co address=45.177.52.0/23} on-error {}
-:do {add list=$AddressList comment=co address=45.177.54.0/24} on-error {}
-:do {add list=$AddressList comment=co address=45.178.12.0/22} on-error {}
-:do {add list=$AddressList comment=co address=45.178.4.0/22} on-error {}

@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=itch.io address=2.20.134.217} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.20.134.27} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.20.242.128} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.20.242.130} on-error {}
@@ -145,6 +146,7 @@
 :do {add list=$AddressList comment=itch.io address=2.21.33.136} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.21.33.137} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.21.33.138} on-error {}
+:do {add list=$AddressList comment=itch.io address=2.21.33.146} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.21.33.152} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.21.33.153} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.21.33.162} on-error {}
@@ -222,6 +224,7 @@
 :do {add list=$AddressList comment=itch.io address=2.22.231.5} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.22.242.121} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.22.242.138} on-error {}
+:do {add list=$AddressList comment=itch.io address=2.22.250.102} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.22.250.110} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.22.250.119} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.22.255.132} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=itch.io address=2.23.210.96} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.23.231.155} on-error {}
 :do {add list=$AddressList comment=itch.io address=2.23.231.159} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.23.231.161} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.23.231.68} on-error {}
-:do {add list=$AddressList comment=itch.io address=2.23.231.77} on-error {}

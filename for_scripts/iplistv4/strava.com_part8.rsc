@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=strava.com address=3.175.86.11} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.175.86.112} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.175.86.115} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.175.86.23} on-error {}
@@ -45,6 +46,7 @@
 :do {add list=$AddressList comment=strava.com address=3.214.161.85} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.214.32.218} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.214.43.17} on-error {}
+:do {add list=$AddressList comment=strava.com address=3.215.124.123} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.215.164.0} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.215.35.3} on-error {}
 :do {add list=$AddressList comment=strava.com address=3.216.11.236} on-error {}
@@ -133,6 +135,7 @@
 :do {add list=$AddressList comment=strava.com address=32.194.213.187} on-error {}
 :do {add list=$AddressList comment=strava.com address=32.195.126.15} on-error {}
 :do {add list=$AddressList comment=strava.com address=32.196.175.243} on-error {}
+:do {add list=$AddressList comment=strava.com address=32.197.81.122} on-error {}
 :do {add list=$AddressList comment=strava.com address=32.199.150.76} on-error {}
 :do {add list=$AddressList comment=strava.com address=32.199.56.139} on-error {}
 :do {add list=$AddressList comment=strava.com address=32.200.202.226} on-error {}
@@ -332,6 +335,7 @@
 :do {add list=$AddressList comment=strava.com address=44.206.169.180} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.206.195.94} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.206.42.251} on-error {}
+:do {add list=$AddressList comment=strava.com address=44.206.53.210} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.207.217.113} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.208.129.57} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.208.150.60} on-error {}
@@ -346,7 +350,3 @@
 :do {add list=$AddressList comment=strava.com address=44.214.229.197} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.214.82.92} on-error {}
 :do {add list=$AddressList comment=strava.com address=44.215.167.193} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.215.64.11} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.216.103.154} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.216.224.145} on-error {}
-:do {add list=$AddressList comment=strava.com address=44.216.245.85} on-error {}

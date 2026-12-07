@@ -1,5 +1,19 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=br address=177.126.128.0/17} on-error {}
+:do {add list=$AddressList comment=br address=177.126.40.0/21} on-error {}
+:do {add list=$AddressList comment=br address=177.126.56.0/21} on-error {}
+:do {add list=$AddressList comment=br address=177.126.64.0/18} on-error {}
+:do {add list=$AddressList comment=br address=177.127.0.0/16} on-error {}
+:do {add list=$AddressList comment=br address=177.128.0.0/18} on-error {}
+:do {add list=$AddressList comment=br address=177.128.116.0/22} on-error {}
+:do {add list=$AddressList comment=br address=177.128.120.0/21} on-error {}
+:do {add list=$AddressList comment=br address=177.128.128.0/18} on-error {}
+:do {add list=$AddressList comment=br address=177.128.192.0/21} on-error {}
+:do {add list=$AddressList comment=br address=177.128.200.0/23} on-error {}
+:do {add list=$AddressList comment=br address=177.128.204.0/22} on-error {}
+:do {add list=$AddressList comment=br address=177.128.208.0/20} on-error {}
+:do {add list=$AddressList comment=br address=177.128.224.0/19} on-error {}
 :do {add list=$AddressList comment=br address=177.128.64.0/19} on-error {}
 :do {add list=$AddressList comment=br address=177.128.96.0/20} on-error {}
 :do {add list=$AddressList comment=br address=177.129.0.0/16} on-error {}
@@ -77,11 +91,10 @@
 :do {add list=$AddressList comment=br address=177.201.211.0/24} on-error {}
 :do {add list=$AddressList comment=br address=177.201.240.0/20} on-error {}
 :do {add list=$AddressList comment=br address=177.202.0.0/18} on-error {}
-:do {add list=$AddressList comment=br address=177.202.102.0/23} on-error {}
+:do {add list=$AddressList comment=br address=177.202.100.0/22} on-error {}
 :do {add list=$AddressList comment=br address=177.202.128.0/18} on-error {}
 :do {add list=$AddressList comment=br address=177.202.208.0/20} on-error {}
 :do {add list=$AddressList comment=br address=177.202.224.0/20} on-error {}
-:do {add list=$AddressList comment=br address=177.202.98.0/24} on-error {}
 :do {add list=$AddressList comment=br address=177.203.0.0/19} on-error {}
 :do {add list=$AddressList comment=br address=177.203.128.0/19} on-error {}
 :do {add list=$AddressList comment=br address=177.203.176.0/20} on-error {}
@@ -330,23 +343,10 @@
 :do {add list=$AddressList comment=br address=178.212.226.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.253.250.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.255.219.0/24} on-error {}
+:do {add list=$AddressList comment=br address=178.83.102.0/23} on-error {}
 :do {add list=$AddressList comment=br address=178.83.118.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.83.14.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.83.141.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.83.17.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.92.158.0/24} on-error {}
 :do {add list=$AddressList comment=br address=178.92.162.0/23} on-error {}
-:do {add list=$AddressList comment=br address=178.92.188.0/23} on-error {}
-:do {add list=$AddressList comment=br address=178.92.192.0/23} on-error {}
-:do {add list=$AddressList comment=br address=178.92.195.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.92.204.0/23} on-error {}
-:do {add list=$AddressList comment=br address=178.92.209.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.92.216.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.92.219.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.92.246.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.93.122.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.93.84.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.94.165.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.95.22.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.95.25.0/24} on-error {}
-:do {add list=$AddressList comment=br address=178.95.26.0/23} on-error {}

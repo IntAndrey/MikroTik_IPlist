@@ -1,24 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=AS6128 address=68.197.154.192/26} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.155.0/24} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.156.0/22} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.16.0/21} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.160.0/20} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.176.0/22} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.180.0/23} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.182.0/24} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.0/27} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.128/25} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.32/28} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.48/30} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.53/32} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.54/31} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.56/29} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.183.64/26} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.184.0/21} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.192.0/24} on-error {}
-:do {add list=$AddressList comment=AS6128 address=68.197.193.0/25} on-error {}
 :do {add list=$AddressList comment=AS6128 address=68.197.193.128/26} on-error {}
 :do {add list=$AddressList comment=AS6128 address=68.197.193.192/29} on-error {}
 :do {add list=$AddressList comment=AS6128 address=68.197.193.200/30} on-error {}
@@ -268,6 +249,18 @@
 :do {add list=$AddressList comment=AS6128 address=69.112.253.96/27} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.112.254.0/23} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.113.0.0/21} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.104.0/24} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.0/25} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.128/26} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.192/28} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.208/31} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.211/32} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.212/30} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.216/29} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.105.224/27} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.106.0/23} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.108.0/22} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.112.0/20} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.113.12.0/23} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.113.128.0/22} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.113.132.0/27} on-error {}
@@ -350,3 +343,10 @@
 :do {add list=$AddressList comment=AS6128 address=69.113.32.128/26} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.113.32.192/28} on-error {}
 :do {add list=$AddressList comment=AS6128 address=69.113.32.208/29} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.32.217/32} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.32.218/31} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.32.220/30} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.32.224/27} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.33.0/24} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.34.0/23} on-error {}
+:do {add list=$AddressList comment=AS6128 address=69.113.36.0/22} on-error {}

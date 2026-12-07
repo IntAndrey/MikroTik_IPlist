@@ -65,6 +65,7 @@
 :do {add list=$AddressList comment=themoviedb.org address=54.230.0.0/16} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=54.239.0.0/16} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=54.240.0.0/16} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=57.0.0.0/8} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=65.8.0.0/14} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=79.127.134.0/24} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=79.127.204.0/24} on-error {}

@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS14618 address=208.84.160.0/24} on-error {}
+:do {add list=$AddressList comment=AS14618 address=208.85.48.0/21} on-error {}
+:do {add list=$AddressList comment=AS14618 address=208.88.33.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=208.92.128.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=208.93.103.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=208.95.132.0/22} on-error {}
@@ -232,7 +235,6 @@
 :do {add list=$AddressList comment=AS14618 address=64.252.66.0/23} on-error {}
 :do {add list=$AddressList comment=AS14618 address=64.252.68.0/23} on-error {}
 :do {add list=$AddressList comment=AS14618 address=64.28.144.0/21} on-error {}
-:do {add list=$AddressList comment=AS14618 address=64.28.43.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=64.35.160.0/23} on-error {}
 :do {add list=$AddressList comment=AS14618 address=64.35.167.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=64.35.169.0/24} on-error {}
@@ -315,7 +317,6 @@
 :do {add list=$AddressList comment=AS14618 address=68.71.239.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=69.164.100.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=69.164.68.0/24} on-error {}
-:do {add list=$AddressList comment=AS14618 address=69.166.222.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=69.173.148.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=69.194.145.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=69.196.242.0/24} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=AS14618 address=74.115.3.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=74.117.138.0/24} on-error {}
 :do {add list=$AddressList comment=AS14618 address=74.117.149.0/24} on-error {}
-:do {add list=$AddressList comment=AS14618 address=74.121.48.0/23} on-error {}

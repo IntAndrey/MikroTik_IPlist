@@ -1,15 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=gb address=104.29.198.72/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.18/31} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.20/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.220/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.224/31} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.226/32} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.24/32} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.84/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.88/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.29.200.92/32} on-error {}
 :do {add list=$AddressList comment=gb address=104.29.201.247/32} on-error {}
 :do {add list=$AddressList comment=gb address=104.29.201.248/30} on-error {}
 :do {add list=$AddressList comment=gb address=104.29.201.252/31} on-error {}
@@ -350,3 +340,13 @@
 :do {add list=$AddressList comment=gb address=104.30.176.225/32} on-error {}
 :do {add list=$AddressList comment=gb address=104.30.176.230/32} on-error {}
 :do {add list=$AddressList comment=gb address=104.30.176.244/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.176.35/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.176.36/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.176.52/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.176.55/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.176.60/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.177.10/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.177.110/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.177.116/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.177.120/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.30.177.122/32} on-error {}

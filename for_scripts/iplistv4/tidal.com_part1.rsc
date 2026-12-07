@@ -3,6 +3,8 @@
 :do {add list=$AddressList comment=tidal.com address=100.24.221.57} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.25.89.252} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.26.129.133} on-error {}
+:do {add list=$AddressList comment=tidal.com address=100.27.62.222} on-error {}
+:do {add list=$AddressList comment=tidal.com address=100.27.71.54} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.29.108.98} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.29.128.33} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.48.229.55} on-error {}
@@ -12,6 +14,7 @@
 :do {add list=$AddressList comment=tidal.com address=100.51.49.48} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.55.186.119} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.56.182.45} on-error {}
+:do {add list=$AddressList comment=tidal.com address=100.56.85.11} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.61.97.3} on-error {}
 :do {add list=$AddressList comment=tidal.com address=100.63.138.166} on-error {}
 :do {add list=$AddressList comment=tidal.com address=104.18.38.43} on-error {}
@@ -347,6 +350,3 @@
 :do {add list=$AddressList comment=tidal.com address=13.224.185.91} on-error {}
 :do {add list=$AddressList comment=tidal.com address=13.224.185.93} on-error {}
 :do {add list=$AddressList comment=tidal.com address=13.224.186.103} on-error {}
-:do {add list=$AddressList comment=tidal.com address=13.224.186.107} on-error {}
-:do {add list=$AddressList comment=tidal.com address=13.224.186.113} on-error {}
-:do {add list=$AddressList comment=tidal.com address=13.224.186.114} on-error {}

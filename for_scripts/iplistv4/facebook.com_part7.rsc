@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=facebook.com address=31.13.95.37} on-error {}
 :do {add list=$AddressList comment=facebook.com address=31.13.95.38} on-error {}
 :do {add list=$AddressList comment=facebook.com address=31.13.95.39} on-error {}
 :do {add list=$AddressList comment=facebook.com address=31.13.95.48} on-error {}
@@ -344,9 +345,8 @@
 :do {add list=$AddressList comment=facebook.com address=57.145.2.141} on-error {}
 :do {add list=$AddressList comment=facebook.com address=57.145.2.5} on-error {}
 :do {add list=$AddressList comment=facebook.com address=57.145.20.5} on-error {}
+:do {add list=$AddressList comment=facebook.com address=57.145.22.5} on-error {}
 :do {add list=$AddressList comment=facebook.com address=57.145.24.5} on-error {}
 :do {add list=$AddressList comment=facebook.com address=57.145.28.5} on-error {}
 :do {add list=$AddressList comment=facebook.com address=57.145.4.1} on-error {}
 :do {add list=$AddressList comment=facebook.com address=57.145.4.128} on-error {}
-:do {add list=$AddressList comment=facebook.com address=57.145.4.129} on-error {}
-:do {add list=$AddressList comment=facebook.com address=57.145.4.136} on-error {}

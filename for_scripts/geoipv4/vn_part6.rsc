@@ -1,5 +1,10 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=vn address=178.93.147.0/24} on-error {}
+:do {add list=$AddressList comment=vn address=178.93.152.0/24} on-error {}
+:do {add list=$AddressList comment=vn address=178.93.155.0/24} on-error {}
+:do {add list=$AddressList comment=vn address=178.93.162.0/24} on-error {}
+:do {add list=$AddressList comment=vn address=178.94.104.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=179.65.122.0/23} on-error {}
 :do {add list=$AddressList comment=vn address=179.65.166.0/23} on-error {}
 :do {add list=$AddressList comment=vn address=180.148.0.0/21} on-error {}
@@ -28,6 +33,7 @@
 :do {add list=$AddressList comment=vn address=185.24.232.40/29} on-error {}
 :do {add list=$AddressList comment=vn address=185.24.234.144/29} on-error {}
 :do {add list=$AddressList comment=vn address=185.24.235.144/29} on-error {}
+:do {add list=$AddressList comment=vn address=186.241.179.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=186.243.158.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=186.243.232.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=186.246.97.0/24} on-error {}
@@ -73,6 +79,7 @@
 :do {add list=$AddressList comment=vn address=2.56.186.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=2.58.232.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=2.59.0.0/23} on-error {}
+:do {add list=$AddressList comment=vn address=201.4.18.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=201.50.102.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=201.50.107.0/24} on-error {}
 :do {add list=$AddressList comment=vn address=201.50.110.0/24} on-error {}
@@ -343,10 +350,3 @@
 :do {add list=$AddressList comment=vn address=43.239.184.0/21} on-error {}
 :do {add list=$AddressList comment=vn address=43.239.220.0/22} on-error {}
 :do {add list=$AddressList comment=vn address=43.239.224.0/22} on-error {}
-:do {add list=$AddressList comment=vn address=43.240.116.0/23} on-error {}
-:do {add list=$AddressList comment=vn address=43.241.42.47/32} on-error {}
-:do {add list=$AddressList comment=vn address=43.252.210.0/24} on-error {}
-:do {add list=$AddressList comment=vn address=45.10.215.0/24} on-error {}
-:do {add list=$AddressList comment=vn address=45.115.16.0/23} on-error {}
-:do {add list=$AddressList comment=vn address=45.117.156.0/22} on-error {}
-:do {add list=$AddressList comment=vn address=45.117.160.0/20} on-error {}

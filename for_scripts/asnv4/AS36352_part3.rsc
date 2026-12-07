@@ -1,5 +1,7 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS36352 address=198.44.36.0/24} on-error {}
+:do {add list=$AddressList comment=AS36352 address=198.44.38.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=198.44.42.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=198.44.45.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=198.44.46.0/24} on-error {}
@@ -170,7 +172,6 @@
 :do {add list=$AddressList comment=AS36352 address=23.236.251.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.236.252.0/23} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.1.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.10.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.100.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.102.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.109.0/24} on-error {}
@@ -179,7 +180,6 @@
 :do {add list=$AddressList comment=AS36352 address=23.238.114.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.117.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.118.0/23} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.12.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.122.0/23} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.124.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.2.0/23} on-error {}
@@ -187,20 +187,19 @@
 :do {add list=$AddressList comment=AS36352 address=23.238.26.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.28.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.31.0/24} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.32.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.36.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.39.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.4.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.44.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.46.0/23} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.50.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.54.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.57.0/24} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.4.0/22} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.44.0/22} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.50.0/23} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.52.0/22} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.56.0/22} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.60.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.64.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.67.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.7.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.70.0/24} on-error {}
-:do {add list=$AddressList comment=AS36352 address=23.238.8.0/23} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.238.8.0/21} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.80.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.82.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.238.86.0/24} on-error {}
@@ -350,3 +349,4 @@
 :do {add list=$AddressList comment=AS36352 address=23.95.68.0/22} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.95.78.0/24} on-error {}
 :do {add list=$AddressList comment=AS36352 address=23.95.80.0/23} on-error {}
+:do {add list=$AddressList comment=AS36352 address=23.95.82.0/24} on-error {}

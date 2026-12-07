@@ -1,5 +1,27 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS19108 address=75.109.10.184/29} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.10.192/26} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.11.0/24} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.12.0/22} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.128.0/19} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.16.0/21} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.160.0/22} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.164.0/24} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.0/26} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.128/25} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.64/28} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.80/29} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.88/30} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.92/31} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.94/32} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.165.96/27} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.166.0/23} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.168.0/21} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.176.0/20} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.192.0/18} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.24.0/22} on-error {}
+:do {add list=$AddressList comment=AS19108 address=75.109.28.0/23} on-error {}
 :do {add list=$AddressList comment=AS19108 address=75.109.30.0/27} on-error {}
 :do {add list=$AddressList comment=AS19108 address=75.109.30.128/25} on-error {}
 :do {add list=$AddressList comment=AS19108 address=75.109.30.32/28} on-error {}

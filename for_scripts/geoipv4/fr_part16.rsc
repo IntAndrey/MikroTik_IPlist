@@ -1,5 +1,20 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=fr address=151.80.185.208/28} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.185.224/28} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.185.240/29} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.185.252/30} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.186.0/26} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.186.128/25} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.186.64/28} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.186.80/29} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.186.92/30} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.186.96/27} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.187.0/27} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.187.128/25} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.187.32/31} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.187.35/32} on-error {}
+:do {add list=$AddressList comment=fr address=151.80.187.36/30} on-error {}
 :do {add list=$AddressList comment=fr address=151.80.187.40/29} on-error {}
 :do {add list=$AddressList comment=fr address=151.80.187.48/28} on-error {}
 :do {add list=$AddressList comment=fr address=151.80.187.64/26} on-error {}
@@ -335,18 +350,3 @@
 :do {add list=$AddressList comment=fr address=154.14.108.192/27} on-error {}
 :do {add list=$AddressList comment=fr address=154.14.109.32/28} on-error {}
 :do {add list=$AddressList comment=fr address=154.14.109.48/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.11.108/30} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.11.120/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.11.92/30} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.11.96/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.110.232/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.111.16/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.111.240/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.111.48/28} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.112.96/28} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.113.0/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.114.19/32} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.114.24/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.114.64/26} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.115.32/29} on-error {}
-:do {add list=$AddressList comment=fr address=154.14.116.80/28} on-error {}

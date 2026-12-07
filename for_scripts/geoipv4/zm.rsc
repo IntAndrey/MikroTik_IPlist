@@ -174,7 +174,7 @@
 :do {add list=$AddressList comment=zm address=41.63.0.0/18} on-error {}
 :do {add list=$AddressList comment=zm address=41.72.96.0/19} on-error {}
 :do {add list=$AddressList comment=zm address=41.77.0.0/21} on-error {}
-:do {add list=$AddressList comment=zm address=41.77.144.0/21} on-error {}
+:do {add list=$AddressList comment=zm address=41.77.144.0/24} on-error {}
 :do {add list=$AddressList comment=zm address=45.212.0.0/14} on-error {}
 :do {add list=$AddressList comment=zm address=45.39.106.64/28} on-error {}
 :do {add list=$AddressList comment=zm address=57.82.54.0/23} on-error {}

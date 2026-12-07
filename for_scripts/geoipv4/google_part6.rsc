@@ -1,5 +1,17 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=google address=136.58.14.152/30} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.157/32} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.158/31} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.160/27} on-error {}
+:do {add list=$AddressList comment=google address=136.58.14.192/26} on-error {}
+:do {add list=$AddressList comment=google address=136.58.140.0/22} on-error {}
+:do {add list=$AddressList comment=google address=136.58.144.0/20} on-error {}
+:do {add list=$AddressList comment=google address=136.58.15.0/24} on-error {}
+:do {add list=$AddressList comment=google address=136.58.16.0/21} on-error {}
+:do {add list=$AddressList comment=google address=136.58.160.0/19} on-error {}
+:do {add list=$AddressList comment=google address=136.58.192.0/18} on-error {}
+:do {add list=$AddressList comment=google address=136.58.24.0/22} on-error {}
 :do {add list=$AddressList comment=google address=136.58.28.0/24} on-error {}
 :do {add list=$AddressList comment=google address=136.58.29.0/25} on-error {}
 :do {add list=$AddressList comment=google address=136.58.29.128/26} on-error {}
@@ -338,15 +350,3 @@
 :do {add list=$AddressList comment=google address=136.60.55.48/28} on-error {}
 :do {add list=$AddressList comment=google address=136.60.55.64/26} on-error {}
 :do {add list=$AddressList comment=google address=136.60.56.0/21} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.0/25} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.128/26} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.192/29} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.200/30} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.204/31} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.207/32} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.208/28} on-error {}
-:do {add list=$AddressList comment=google address=136.60.64.224/27} on-error {}
-:do {add list=$AddressList comment=google address=136.60.65.0/24} on-error {}
-:do {add list=$AddressList comment=google address=136.60.66.0/23} on-error {}
-:do {add list=$AddressList comment=google address=136.60.68.0/25} on-error {}
-:do {add list=$AddressList comment=google address=136.60.68.128/26} on-error {}

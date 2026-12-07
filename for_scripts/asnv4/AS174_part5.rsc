@@ -1,5 +1,6 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=AS174 address=154.60.116.0/22} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.60.120.0/21} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.60.128.0/18} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.60.193.0/24} on-error {}
@@ -74,7 +75,6 @@
 :do {add list=$AddressList comment=AS174 address=154.62.132.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.62.140.0/22} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.62.16.0/20} on-error {}
-:do {add list=$AddressList comment=AS174 address=154.62.160.0/23} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.62.174.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.62.181.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.62.182.0/24} on-error {}
@@ -165,6 +165,7 @@
 :do {add list=$AddressList comment=AS174 address=154.9.8.0/21} on-error {}
 :do {add list=$AddressList comment=AS174 address=154.9.80.0/20} on-error {}
 :do {add list=$AddressList comment=AS174 address=156.46.0.0/16} on-error {}
+:do {add list=$AddressList comment=AS174 address=156.9.172.0/22} on-error {}
 :do {add list=$AddressList comment=AS174 address=157.15.106.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=158.51.203.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=159.148.131.0/24} on-error {}
@@ -221,7 +222,6 @@
 :do {add list=$AddressList comment=AS174 address=181.41.202.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=181.41.206.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=185.11.218.0/24} on-error {}
-:do {add list=$AddressList comment=AS174 address=185.112.241.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=185.112.242.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=185.118.105.0/24} on-error {}
 :do {add list=$AddressList comment=AS174 address=185.122.186.0/24} on-error {}

@@ -152,6 +152,7 @@
 :do {add list=$AddressList comment=claude.ai address=34.228.34.152/32} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.229.136.198/32} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.229.255.54/32} on-error {}
+:do {add list=$AddressList comment=claude.ai address=34.229.27.225/32} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.230.106.194/32} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.230.135.29/32} on-error {}
 :do {add list=$AddressList comment=claude.ai address=34.230.168.68/32} on-error {}

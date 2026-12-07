@@ -1,5 +1,21 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=soundcloud.com address=99.84.91.92} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.84.91.98} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.84.91.99} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.101} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.11} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.124} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.128} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.52} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.72} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.82} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.109.91} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.114.106} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.114.122} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.114.32} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.114.64} on-error {}
+:do {add list=$AddressList comment=soundcloud.com address=99.86.159.12} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=99.86.159.14} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=99.86.159.18} on-error {}
 :do {add list=$AddressList comment=soundcloud.com address=99.86.159.24} on-error {}

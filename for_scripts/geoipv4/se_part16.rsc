@@ -349,4 +349,4 @@
 :do {add list=$AddressList comment=se address=213.155.156.208/29} on-error {}
 :do {add list=$AddressList comment=se address=213.155.156.216/30} on-error {}
 :do {add list=$AddressList comment=se address=213.155.156.220/32} on-error {}
-:do {add list=$AddressList comment=se address=213.156.252.1/32} on-error {}
+:do {add list=$AddressList comment=se address=213.155.159.80/28} on-error {}

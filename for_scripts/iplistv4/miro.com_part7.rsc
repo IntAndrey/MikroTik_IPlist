@@ -1,5 +1,8 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=miro.com address=3.162.3.114} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.3.14} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.162.3.2} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.162.3.67} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.162.38.100} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.162.38.101} on-error {}
@@ -47,8 +50,10 @@
 :do {add list=$AddressList comment=miro.com address=3.164.206.114} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.118} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.120} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.164.206.124} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.126} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.129} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.164.206.19} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.24} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.3} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.30} on-error {}
@@ -57,6 +62,7 @@
 :do {add list=$AddressList comment=miro.com address=3.164.206.38} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.46} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.68} on-error {}
+:do {add list=$AddressList comment=miro.com address=3.164.206.70} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.78} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.206.83} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.164.230.101} on-error {}
@@ -344,9 +350,3 @@
 :do {add list=$AddressList comment=miro.com address=3.171.100.79} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.171.100.9} on-error {}
 :do {add list=$AddressList comment=miro.com address=3.171.214.126} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.171.214.52} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.171.214.84} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.171.214.99} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.171.61.112} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.171.61.26} on-error {}
-:do {add list=$AddressList comment=miro.com address=3.171.61.6} on-error {}

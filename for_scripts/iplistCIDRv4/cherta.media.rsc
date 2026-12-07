@@ -2,3 +2,4 @@
 /ip firewall address-list
 :do {add list=$AddressList comment=cherta.media address=51.15.0.0/18} on-error {}
 :do {add list=$AddressList comment=cherta.media address=65.108.0.0/15} on-error {}
+:do {add list=$AddressList comment=cherta.media address=85.10.192.0/20} on-error {}

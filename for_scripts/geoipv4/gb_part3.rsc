@@ -1,15 +1,5 @@
 :global AddressList
 /ip firewall address-list
-:do {add list=$AddressList comment=gb address=104.28.192.0/32} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.137/32} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.138/31} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.140/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.144/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.148/31} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.51/32} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.52/30} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.56/29} on-error {}
-:do {add list=$AddressList comment=gb address=104.28.192.64/30} on-error {}
 :do {add list=$AddressList comment=gb address=104.28.194.22/31} on-error {}
 :do {add list=$AddressList comment=gb address=104.28.194.24/29} on-error {}
 :do {add list=$AddressList comment=gb address=104.28.194.32/30} on-error {}
@@ -350,3 +340,13 @@
 :do {add list=$AddressList comment=gb address=104.29.198.4/31} on-error {}
 :do {add list=$AddressList comment=gb address=104.29.198.69/32} on-error {}
 :do {add list=$AddressList comment=gb address=104.29.198.70/31} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.198.72/30} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.18/31} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.20/30} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.220/30} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.224/31} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.226/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.24/32} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.84/30} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.88/30} on-error {}
+:do {add list=$AddressList comment=gb address=104.29.200.92/32} on-error {}

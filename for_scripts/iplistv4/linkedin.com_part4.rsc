@@ -1,5 +1,9 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=linkedin.com address=23.216.134.106} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.216.134.108} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.216.134.110} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.216.134.114} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.216.134.68} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.216.134.71} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.216.134.76} on-error {}
@@ -99,6 +103,7 @@
 :do {add list=$AddressList comment=linkedin.com address=23.32.238.139} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.32.238.146} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.32.238.162} on-error {}
+:do {add list=$AddressList comment=linkedin.com address=23.32.238.163} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.32.238.178} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.32.238.184} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.32.238.194} on-error {}
@@ -345,8 +350,3 @@
 :do {add list=$AddressList comment=linkedin.com address=23.61.11.66} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.61.11.76} on-error {}
 :do {add list=$AddressList comment=linkedin.com address=23.62.182.98} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=23.62.182.99} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=23.63.84.160} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=23.63.84.161} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=23.64.12.176} on-error {}
-:do {add list=$AddressList comment=linkedin.com address=23.64.12.178} on-error {}

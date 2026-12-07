@@ -1,5 +1,21 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=themoviedb.org address=18.66.26.90} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.26.91} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.26.99} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.106} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.116} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.121} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.123} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.37} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.4} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.44} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.47} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.5} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.53} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.55} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.58} on-error {}
+:do {add list=$AddressList comment=themoviedb.org address=18.66.27.59} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=18.66.27.62} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=18.66.27.69} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=18.66.27.78} on-error {}
@@ -334,19 +350,3 @@
 :do {add list=$AddressList comment=themoviedb.org address=3.165.102.121} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=3.165.102.45} on-error {}
 :do {add list=$AddressList comment=themoviedb.org address=3.165.102.47} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.102.80} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.113.32} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.113.51} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.113.58} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.113.88} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.102} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.112} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.116} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.12} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.29} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.44} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.90} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.136.95} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.190.104} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.190.109} on-error {}
-:do {add list=$AddressList comment=themoviedb.org address=3.165.190.111} on-error {}

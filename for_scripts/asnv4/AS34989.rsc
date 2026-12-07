@@ -6,7 +6,6 @@
 :do {add list=$AddressList comment=AS34989 address=151.246.179.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=167.148.123.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=168.222.26.0/24} on-error {}
-:do {add list=$AddressList comment=AS34989 address=178.83.167.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=178.94.232.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=185.101.32.0/22} on-error {}
 :do {add list=$AddressList comment=AS34989 address=185.117.97.0/24} on-error {}
@@ -14,10 +13,9 @@
 :do {add list=$AddressList comment=AS34989 address=185.225.8.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=188.220.222.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=188.220.226.0/24} on-error {}
-:do {add list=$AddressList comment=AS34989 address=191.44.86.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=194.242.10.0/23} on-error {}
+:do {add list=$AddressList comment=AS34989 address=2.27.117.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=217.170.192.0/20} on-error {}
-:do {add list=$AddressList comment=AS34989 address=46.202.81.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=46.251.249.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=80.173.230.0/23} on-error {}
 :do {add list=$AddressList comment=AS34989 address=81.168.96.0/24} on-error {}
@@ -38,7 +36,4 @@
 :do {add list=$AddressList comment=AS34989 address=83.143.80.0/21} on-error {}
 :do {add list=$AddressList comment=AS34989 address=85.136.80.0/23} on-error {}
 :do {add list=$AddressList comment=AS34989 address=85.137.228.0/22} on-error {}
-:do {add list=$AddressList comment=AS34989 address=89.30.167.0/24} on-error {}
-:do {add list=$AddressList comment=AS34989 address=89.30.180.0/24} on-error {}
 :do {add list=$AddressList comment=AS34989 address=91.189.176.0/21} on-error {}
-:do {add list=$AddressList comment=AS34989 address=92.113.112.0/24} on-error {}

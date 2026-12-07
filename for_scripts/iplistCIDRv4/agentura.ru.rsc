@@ -4,3 +4,4 @@
 :do {add list=$AddressList comment=agentura.ru address=213.239.216.0/22} on-error {}
 :do {add list=$AddressList comment=agentura.ru address=51.15.0.0/18} on-error {}
 :do {add list=$AddressList comment=agentura.ru address=65.108.0.0/15} on-error {}
+:do {add list=$AddressList comment=agentura.ru address=85.10.192.0/20} on-error {}

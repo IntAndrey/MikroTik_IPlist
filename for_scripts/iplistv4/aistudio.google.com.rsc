@@ -80,6 +80,14 @@
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.39.138} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.39.42} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=142.251.39.74} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.112.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.113.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.114.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.115.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.116.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.117.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.118.4} on-error {}
+:do {add list=$AddressList comment=aistudio.google.com address=172.217.119.4} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.16.138} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.16.170} on-error {}
 :do {add list=$AddressList comment=aistudio.google.com address=172.217.16.234} on-error {}

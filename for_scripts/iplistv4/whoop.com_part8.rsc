@@ -95,6 +95,7 @@
 :do {add list=$AddressList comment=whoop.com address=2.23.6.38} on-error {}
 :do {add list=$AddressList comment=whoop.com address=2.23.6.45} on-error {}
 :do {add list=$AddressList comment=whoop.com address=2.23.6.59} on-error {}
+:do {add list=$AddressList comment=whoop.com address=2.23.7.10} on-error {}
 :do {add list=$AddressList comment=whoop.com address=2.23.7.33} on-error {}
 :do {add list=$AddressList comment=whoop.com address=2.23.7.41} on-error {}
 :do {add list=$AddressList comment=whoop.com address=2.23.7.43} on-error {}
@@ -349,4 +350,3 @@
 :do {add list=$AddressList comment=whoop.com address=23.223.245.102} on-error {}
 :do {add list=$AddressList comment=whoop.com address=23.223.245.103} on-error {}
 :do {add list=$AddressList comment=whoop.com address=23.223.245.167} on-error {}
-:do {add list=$AddressList comment=whoop.com address=23.223.245.170} on-error {}

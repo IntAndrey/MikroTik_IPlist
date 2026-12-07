@@ -35,5 +35,6 @@
 :do {add list=$AddressList comment=pornolab.net address=185.61.148.21} on-error {}
 :do {add list=$AddressList comment=pornolab.net address=199.59.243.228} on-error {}
 :do {add list=$AddressList comment=pornolab.net address=54.169.253.230} on-error {}
+:do {add list=$AddressList comment=pornolab.net address=94.140.112.195} on-error {}
 :do {add list=$AddressList comment=pornolab.net address=94.140.112.80} on-error {}
 :do {add list=$AddressList comment=pornolab.net address=95.215.46.63} on-error {}

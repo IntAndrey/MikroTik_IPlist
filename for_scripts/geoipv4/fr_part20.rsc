@@ -1,5 +1,18 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=fr address=162.158.20.0/22} on-error {}
+:do {add list=$AddressList comment=fr address=162.159.122.0/23} on-error {}
+:do {add list=$AddressList comment=fr address=162.159.124.0/23} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.0.0/18} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.128.0/24} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.129.0/25} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.129.136/29} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.129.144/29} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.129.160/27} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.129.192/26} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.130.128/25} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.130.16/28} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.130.32/27} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.130.64/26} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.130.8/29} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.131.0/24} on-error {}
@@ -92,7 +105,13 @@
 :do {add list=$AddressList comment=fr address=162.19.189.80/28} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.189.96/27} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.190.0/23} on-error {}
-:do {add list=$AddressList comment=fr address=162.19.192.0/21} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.192.0/26} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.192.128/25} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.192.64/28} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.192.96/27} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.193.0/24} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.194.0/23} on-error {}
+:do {add list=$AddressList comment=fr address=162.19.196.0/22} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.200.0/23} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.202.0/24} on-error {}
 :do {add list=$AddressList comment=fr address=162.19.203.0/25} on-error {}
@@ -331,22 +350,3 @@
 :do {add list=$AddressList comment=fr address=163.116.174.74/32} on-error {}
 :do {add list=$AddressList comment=fr address=163.116.174.77/32} on-error {}
 :do {add list=$AddressList comment=fr address=163.116.174.78/31} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.174.8/31} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.174.80/29} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.174.88/30} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.174.92/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.174.94/31} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.174.96/29} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.0/28} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.100/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.105/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.106/31} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.108/30} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.112/31} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.114/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.117/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.118/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.121/32} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.122/31} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.124/30} on-error {}
-:do {add list=$AddressList comment=fr address=163.116.176.128/25} on-error {}

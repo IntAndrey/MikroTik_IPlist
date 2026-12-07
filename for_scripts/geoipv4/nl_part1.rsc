@@ -1,6 +1,7 @@
 :global AddressList
 /ip firewall address-list
 :do {add list=$AddressList comment=nl address=1.118.32.0/24} on-error {}
+:do {add list=$AddressList comment=nl address=101.1.17.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=101.44.208.0/22} on-error {}
 :do {add list=$AddressList comment=nl address=102.129.246.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=102.222.157.254/32} on-error {}
@@ -22,7 +23,6 @@
 :do {add list=$AddressList comment=nl address=103.13.210.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=103.136.41.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=103.136.42.0/23} on-error {}
-:do {add list=$AddressList comment=nl address=103.136.70.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=103.137.162.0/23} on-error {}
 :do {add list=$AddressList comment=nl address=103.137.193.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=103.137.248.0/22} on-error {}
@@ -158,7 +158,6 @@
 :do {add list=$AddressList comment=nl address=103.75.36.0/22} on-error {}
 :do {add list=$AddressList comment=nl address=103.78.188.0/22} on-error {}
 :do {add list=$AddressList comment=nl address=103.80.86.0/23} on-error {}
-:do {add list=$AddressList comment=nl address=103.86.36.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=103.90.72.0/22} on-error {}
 :do {add list=$AddressList comment=nl address=103.95.118.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=103.97.88.0/23} on-error {}
@@ -229,6 +228,7 @@
 :do {add list=$AddressList comment=nl address=104.164.32.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=104.164.47.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=104.164.55.0/24} on-error {}
+:do {add list=$AddressList comment=nl address=104.164.96.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=104.165.1.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=104.165.127.0/24} on-error {}
 :do {add list=$AddressList comment=nl address=104.165.166.0/24} on-error {}

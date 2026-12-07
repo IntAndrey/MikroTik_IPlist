@@ -1,5 +1,15 @@
 :global AddressList
 /ip firewall address-list
+:do {add list=$AddressList comment=it address=212.221.6.167/32} on-error {}
+:do {add list=$AddressList comment=it address=212.221.6.212/30} on-error {}
+:do {add list=$AddressList comment=it address=212.221.6.40/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.6.96/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.62.104/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.62.112/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.62.16/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.62.40/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.62.56/29} on-error {}
+:do {add list=$AddressList comment=it address=212.221.63.128/29} on-error {}
 :do {add list=$AddressList comment=it address=212.221.63.16/29} on-error {}
 :do {add list=$AddressList comment=it address=212.221.63.208/29} on-error {}
 :do {add list=$AddressList comment=it address=212.221.63.232/29} on-error {}
@@ -340,13 +350,3 @@
 :do {add list=$AddressList comment=it address=212.56.9.200/29} on-error {}
 :do {add list=$AddressList comment=it address=212.56.9.236/30} on-error {}
 :do {add list=$AddressList comment=it address=212.56.9.80/28} on-error {}
-:do {add list=$AddressList comment=it address=212.6.50.0/24} on-error {}
-:do {add list=$AddressList comment=it address=212.6.55.0/24} on-error {}
-:do {add list=$AddressList comment=it address=212.6.59.0/24} on-error {}
-:do {add list=$AddressList comment=it address=212.6.60.0/24} on-error {}
-:do {add list=$AddressList comment=it address=212.66.224.0/19} on-error {}
-:do {add list=$AddressList comment=it address=212.66.96.0/19} on-error {}
-:do {add list=$AddressList comment=it address=212.69.136.0/21} on-error {}
-:do {add list=$AddressList comment=it address=212.7.64.0/19} on-error {}
-:do {add list=$AddressList comment=it address=212.70.224.0/19} on-error {}
-:do {add list=$AddressList comment=it address=212.70.3.0/24} on-error {}
